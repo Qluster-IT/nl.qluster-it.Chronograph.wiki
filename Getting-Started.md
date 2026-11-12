@@ -1,6 +1,6 @@
 # Getting started
 
-[Home](Home) · [Flow actions](Flow-Actions) · [Widgets](Widgets)
+[Home](Home) · [Flow actions](Flow-Actions) · [Devices](Devices) · [Widgets](Widgets)
 
 ## Choose the right chronograph
 
@@ -23,7 +23,8 @@ listen for its steps and use the emitted value in the device action.
    an action such as switching off the fan.
 
 Check the timer under **Chronograph app settings → Chronographs**. To display it
-on a dashboard, add a timer widget and select the same name. See [Widgets](Widgets).
+as a Homey device or on a dashboard, add a timer device or widget for the same
+name. See [Devices](Devices) and [Widgets](Widgets).
 
 ## Names and the picker
 

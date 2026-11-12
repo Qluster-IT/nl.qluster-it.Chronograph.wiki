@@ -2,7 +2,8 @@
 
 Chronograph adds named timers, stopwatches and transitions to Homey. Use them in
 Flows to schedule actions, measure elapsed time, or gradually change a value.
-You can monitor and control them from the app settings or a dashboard widget.
+You can monitor and control them from app settings, a Homey device, or a
+dashboard widget.
 
 | I want to… | Start here |
 | --- | --- |
@@ -11,6 +12,7 @@ You can monitor and control them from the app settings or a dashboard widget.
 | Test whether something is running or has passed a duration | [Flow conditions](Flow-Conditions) |
 | Start, pause, adjust, resume or stop a chronograph | [Flow actions](Flow-Actions) |
 | Monitor chronographs or change app settings | [App settings](App-Settings) |
+| Add a Homey device to monitor and control a chronograph | [Devices](Devices) |
 | Add and configure a dashboard widget | [Widgets](Widgets) |
 | Create a widget design or color scheme | [Widget designer](Widget-Designer) |
 

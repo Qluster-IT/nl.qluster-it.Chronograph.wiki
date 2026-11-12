@@ -1,10 +1,12 @@
 # Dashboard widgets
 
-[Home](Home) · [App settings](App-Settings) · [Widget designer](Widget-Designer)
+[Home](Home) · [App settings](App-Settings) · [Devices](Devices) · [Widget designer](Widget-Designer)
 
 Chronograph provides separate **Timer**, **Stopwatch**, and **Transition**
 widgets for monitoring and controlling a selected chronograph. Homey software
 **12.3.0 or later** is required; Homey Cloud does not support these widgets.
+Widgets are separate from optional [Chronograph devices](Devices); neither
+needs the other to monitor the same named chronograph.
 
 ## Add a widget
 
