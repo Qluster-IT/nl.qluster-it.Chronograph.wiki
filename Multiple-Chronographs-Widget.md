@@ -18,6 +18,11 @@ explicitly selected design, including Default, takes precedence.
 Small and Tiny reserve space for start fields in Normal and Large layouts;
 Compact can grow when the start form opens.
 
+When no layout size is selected, or **Automatic** is selected, an entry uses
+Compact when it spans fewer columns than the widget and Normal when it spans
+the full width. Selecting Compact, Normal, or Larger overrides this choice.
+An unset column span uses one column.
+
 **Row separation** can be off, show each row as a widget-style card, or draw a
 line between rows. See [Dashboard widgets](Widgets#multiple-chronographs) for
 the complete setting descriptions.

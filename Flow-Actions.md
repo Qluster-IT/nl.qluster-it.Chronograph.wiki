@@ -76,6 +76,7 @@ an error if the requested chronograph does not exist.
 ## Expressions
 
 The current start, start-or-resume and adjust duration fields accept numeric
-expressions and Flow tokens. See [MathJS expressions in Flow cards](Math-Expressions).
-Some Flow fields are also marked **BLL supported**; see
-[BLL coding](BLL-Coding) for syntax and examples.
+expressions and Flow tokens. See
+[MathJS expressions in Flow cards](Math-Expressions). Some Flow fields are
+also marked **BLL supported**; see [BLL coding](BLL-Coding) for syntax and
+examples.
