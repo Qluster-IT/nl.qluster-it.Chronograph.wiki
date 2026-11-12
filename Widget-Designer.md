@@ -1,0 +1,91 @@
+# Widget designer
+
+[Home](Home) · [App settings](App-Settings) · [Widgets](Widgets)
+
+The **Widgets** tab in Chronograph app settings lets you build reusable
+designs and color schemes. A design controls the arrangement of elements;
+a scheme controls their colors. They are separate, so you can mix and match
+them on individual dashboard widgets.
+
+## Create and save your own
+
+1. Open **Chronograph app settings → Widgets**.
+2. Select **Design Styles** or **Color Schemes**.
+3. Select a built-in preset and copy it, or create a custom item.
+4. Give your custom item a meaningful name, adjust it and inspect the preview.
+5. Press **Save** to persist changes.
+6. In each dashboard widget's settings, select your design and/or scheme.
+
+Built-in designs and schemes are read-only on Homey. Their preview controls
+still work, but editing-only fields are hidden. Built-ins cannot be deleted.
+Deleting a custom item requires confirmation and takes effect immediately;
+it does not save other pending edits. Deleting a design does not delete a
+color scheme, or vice versa.
+
+## Preview
+
+Select the chronograph **type**, widget **size**, and **state** to inspect
+the design. In design mode, choose a color scheme to preview with it; in color
+mode, choose a design. The preview buttons simulate starting, pausing, resuming
+and stopping, and the inputs accept sample values. They do not operate real
+chronographs or save sample values.
+
+If visibility settings hide a preview control, use the state selector to
+change or reset the preview. Layouts are shared by widget types, but the
+preview shows only elements applicable to the selected type; stopwatches do
+not have a progress bar or duration start form.
+
+## Arrange a design
+
+Each size has its own layout, organized into up to five rows and groups of
+columns. Select the Widget bar, a row, column, or element to see its options.
+**Select the item first before dragging it.** Drag a row label to reorder rows,
+the top line of a column to reorder columns within its row, or an element to
+move it into a group. An insertion indicator shows where an element will land.
+Move an element to **Unused** to remove it from that layout; drag it back to
+restore it.
+
+- Set each column's horizontal or vertical element arrangement, alignment,
+  vertical alignment, width mode, and span.
+- A row has four span units, including any units occupied by columns spanning
+  down from earlier rows. Increasing a column span can reduce or remove other
+  columns; reducing it adds empty one-unit columns at the row's end.
+- A column can span multiple rows. It is shown across those rows in the
+  editor, fits its content, and leaves fewer span units for their other
+  columns. When space is needed, wider columns in affected rows are reduced
+  before extra columns are merged. Review the affected rows after changing
+  spans or row order.
+- Fit-to-content columns take their natural width where space permits; other
+  columns share remaining width according to their spans. Narrow content may
+  be truncated.
+- Set row alignment, top padding and visibility for inactive, paused, running
+  and start-form-open states. A start-form timeout on a visible row can close
+  the form automatically; the earliest configured timeout applies.
+- Select an element to set an optional per-size size override. Leave it empty
+  to use the app default. Configure start-field rows independently for timers
+  and transitions, and optionally allow some elements to shrink on narrow widgets.
+- Set the size's height mode to **Auto**, **Minimum including input fields**,
+  or **Minimum excluding input fields**. The latter can grow when the start
+  form appears.
+
+Rows and columns are configured per size and shared across states. Each size
+also has a base element layout; state-specific element positions override the
+base only where explicitly changed. Start-form positions inherit the inactive
+layout before their own overrides. Check all relevant states and sizes after
+editing. Start and Play / Resume are separate elements.
+
+## Status bar
+
+Timer and transition designs can include a status bar. Configure its direction,
+timer fill/empty behavior and optional transition step markers in the design;
+set its background and fill colors in the color scheme. The preview uses sample
+progress. The real widget uses the active chronograph's progress and, for
+transitions, its actual step count. The bar is not displayed on stopwatches.
+
+## Color schemes
+
+Select the widget background or an element to edit its colors. Buttons have
+separate background and text/icon colors. Set the base colors in the inactive
+state; other states inherit those colors unless you override them. Choose
+**Inherit** to remove an individual override. Colors are shared across widget
+sizes. Preview combinations with different designs and states before saving.

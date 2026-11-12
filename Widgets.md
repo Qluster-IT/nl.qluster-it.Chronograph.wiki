@@ -1,0 +1,82 @@
+# Dashboard widgets
+
+[Home](Home) · [App settings](App-Settings) · [Widget designer](Widget-Designer)
+
+Chronograph provides separate **Timer**, **Stopwatch**, and **Transition**
+widgets for monitoring and controlling a selected chronograph. Homey software
+**12.3.0 or later** is required; Homey Cloud does not support these widgets.
+
+## Add a widget
+
+1. Create and save an enabled Flow containing the chronograph name you want to use.
+2. Add the appropriate Chronograph widget to your Homey dashboard.
+3. Open its settings and select the timer, stopwatch or transition by name.
+4. Choose a layout and, optionally, a design, color scheme and icon. Save the widget settings.
+5. Start the chronograph with your Flow or use the widget's start control.
+
+The widget name must correspond to the same **type and name** used in the Flow.
+The optional **Alternative name** changes the displayed label, not the
+chronograph being controlled. If a name is missing from the picker, save and
+enable the relevant Flow and check again.
+
+## Controls
+
+Depending on the chosen design and state, the widget can show:
+
+- **Play / Resume:** continue a paused chronograph or open the start form.
+- **Start:** start an inactive chronograph using the form values.
+- **Pause:** pause a running chronograph.
+- **Stop:** remove the active chronograph.
+- **Cancel:** close the start form without starting.
+
+Some designs place start fields directly in the inactive view rather than
+behind Play. A design can hide controls or elements in particular states; if
+you cannot see a control, check the selected design and its visibility rules.
+The stopwatch starts without a duration form. Widget controls operate the
+selected chronograph, not all chronographs.
+
+## Widget settings
+
+| Setting | Purpose |
+| --- | --- |
+| Chronograph | Select the configured name of the widget's type. |
+| Alternative name | Display a shorter or friendlier label. |
+| Design Style | Select a built-in or custom layout. |
+| Color Scheme | Select a built-in or custom set of colors independently of the design. |
+| Layout | Choose Compact, Normal, or Larger. Each size can have its own layout. |
+| Icon | Search for a Font Awesome Free icon, or select None. |
+| Show milliseconds | Include milliseconds in the displayed time. |
+| Default duration and unit | Timer and transition start-form defaults. |
+| Default transition start, end and steps | Transition start-form defaults. |
+
+An empty design or color selector uses the corresponding built-in Default.
+Create custom choices in **Chronograph app settings → Widgets** and save them
+before selecting them in the widget.
+
+## Start-form defaults
+
+For timers and transitions, a default duration of `0` uses the last available
+duration saved by a Flow or API start. **Automatic** unit uses its saved unit,
+or minutes if none is available. If no usable duration is available, enter
+one in the form. A widget start needs a duration of at least `1` in its
+selected unit.
+
+For transitions, an empty or `0` default start/end value uses the last saved
+Flow or API value. Empty or `0` steps similarly use the saved step count; a
+valid step count is at least `2`. Check the values shown in the form before
+starting.
+
+Starting from a widget does not overwrite the saved Flow/API defaults. A
+start-or-resume Flow action saves its supplied defaults when it creates a new
+chronograph; resuming an existing one does not replace them.
+
+## Troubleshooting
+
+- **The widget asks for a chronograph:** select one in the widget settings and
+  verify the type and name.
+- **Start fails:** check the duration and unit, and for transitions the start
+  value, end value and step count.
+- **A control or field is missing:** try another widget size or the Default
+  design, then inspect the design's state and row visibility.
+- **A transition runs but no device changes:** create and enable a Flow that
+  uses its step trigger and value token in the device action.

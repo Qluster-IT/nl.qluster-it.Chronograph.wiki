@@ -1,0 +1,70 @@
+# Flow cards: triggers
+
+[Home](Home) · [Conditions](Flow-Conditions) · [Actions](Flow-Actions)
+
+Triggers are the **When** part of a Flow. Choose a chronograph name using the
+picker or name field; supported triggers also accept `*` in the name field.
+See [names and wildcards](Getting-Started#names-and-the-picker).
+
+## Lifecycle triggers
+
+| Card | Types | When it fires |
+| --- | --- | --- |
+| **… is started** | Timer, stopwatch, transition | A new chronograph is started. Resuming a paused one does not trigger it. |
+| **… is paused** | Timer, stopwatch, transition | The running chronograph is paused. |
+| **… is stopped** | Timer, stopwatch, transition | It is explicitly stopped. |
+| **… is finished** | Timer, transition | It reaches its target duration. |
+
+Stopwatches do not finish automatically. A timer that finishes fires the
+finished trigger, not the explicit stop trigger.
+
+**Example — fan shutdown**
+
+1. Start a timer named `Bathroom fan` for 10 minutes in one Flow.
+2. In another Flow, use **Timer is finished** for `Bathroom fan`.
+3. Add your fan's **Turn off** action.
+
+## Duration and step triggers
+
+| Card | Meaning |
+| --- | --- |
+| **Timer reached a remaining time** | Fires when the specified time remains on the countdown. |
+| **Timer reached an elapsed duration** | Fires when the specified time has elapsed since the timer started. |
+| **Stopwatch reached a duration** | Fires at a specified elapsed stopwatch duration. |
+| **Transition reached a step** | Fires at the start, intermediate steps, and the end of a transition. |
+
+For a 10-minute timer, a **2-minute remaining** trigger occurs around minute 8;
+a **2-minute elapsed** trigger occurs around minute 2. Configure and save the
+enabled threshold Flow **before starting** the timer or stopwatch: the app
+attaches the saved thresholds when the chronograph starts. If you change a
+threshold, start a new chronograph to use the updated configuration.
+
+**Example — early warning:** Use **Timer reached a remaining time**, name
+`Oven`, time `2` minutes, followed by a notification action. Use a separate
+**Timer is finished** Flow for the final notification.
+
+## Transition steps and tokens
+
+The transition step trigger supplies **name**, elapsed **seconds**, the
+interpolated **value**, and **first** / **last** flags. It fires at the initial
+value, intermediate steps and final value. Use the **value** token in a device
+action that accepts the corresponding numeric range; check that your device
+uses the same scale before using it.
+
+For example:
+
+1. Create a Flow triggered by **Transition reached a step** for `Living room dim`.
+2. Set a compatible light's dim level to the trigger's **value** token. Save and enable the Flow.
+3. In another Flow, start transition `Living room dim`, from `0` to `1`, in
+   `10` steps over `5` minutes.
+
+The first and last flags can distinguish the endpoints. Very short transitions
+may use fewer steps than requested because step intervals are limited.
+
+## Other trigger tokens
+
+Lifecycle and threshold triggers provide the chronograph name and, where
+offered, a seconds token. Its meaning depends on the card: start cards report
+the target duration; elapsed/remaining threshold cards report their configured
+threshold. Timer pause and stop cards report remaining time. Inspect the token
+labels in Homey when building the Flow, as meanings differ by type and card.
