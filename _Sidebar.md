@@ -6,6 +6,7 @@
   - [Triggers](Flow-Triggers)
   - [Conditions](Flow-Conditions)
   - [Actions](Flow-Actions)
+  - [Math expressions](Math-Expressions)
 - [App settings](App-Settings)
 - [Devices](Devices)
 - [Widgets](Widgets)

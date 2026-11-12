@@ -61,8 +61,9 @@ trigger cards are not interchangeable with stopped.
 
 ## Duration expressions
 
-Duration fields on the current start, start-or-resume and adjust cards support
-simple arithmetic and selected functions. Examples:
+Supported duration fields on the current start, start-or-resume and adjust
+cards use a restricted subset of MathJS for arithmetic and selected functions.
+Examples:
 
 ```text
 ceil(99.5) / 5
@@ -75,4 +76,6 @@ Available functions are `abs`, `ceil`, `floor`, `round`, `random`, `min`,
 `max` and `pick`. `random(min, max)` includes the lower bound but excludes
 the upper bound. The selected unit applies to the evaluated result. You can
 also use Flow tokens in these fields. Use the current text-duration cards
-rather than older deprecated numeric-duration variants for expressions.
+rather than older deprecated numeric-duration variants for expressions. See
+[MathJS expressions in Flow cards](Math-Expressions) for supported cards,
+functions, limitations and practical examples.
