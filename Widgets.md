@@ -21,6 +21,22 @@ The optional **Alternative name** changes the displayed label, not the
 chronograph being controlled. If a name is missing from the picker, save and
 enable the relevant Flow and check again.
 
+## Multiple Chronographs
+
+The **Multiple Chronographs** widget can display up to ten timers, stopwatches
+and transitions together. Select each chronograph in its numbered setting and
+choose its own alternative name, design, color scheme, layout, icon and
+millisecond display. Empty slots are skipped.
+
+Choose one to three columns for the widget, then set the column span for each
+selected chronograph. An entry spans at most the available number of columns;
+entries wrap to the next row when they do not fit. Each tile's controls affect
+only its selected chronograph.
+
+Unlike the individual widgets, the multiple widget has no settings for default
+start values. Its start forms use the last saved Flow or API values when
+available; otherwise enter the missing values before starting.
+
 ## Controls
 
 Depending on the chosen design and state, the widget can show:
