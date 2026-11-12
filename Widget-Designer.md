@@ -36,9 +36,10 @@ preview shows only elements applicable to the selected type; stopwatches do
 not have a progress bar or duration start form.
 
 The designer separates layout editing from color editing. These dark-mode
-screenshots are kept at their full capture size for readability. The design
-screenshot shows the complete row and column grid; the color screenshot uses
-a 500-pixel-wide widget preview.
+screenshots were captured in a 500-pixel-wide browser viewport and enlarged to
+1000 pixels for Wiki display. The design screenshot shows the complete row and
+column grid; the color screenshot shows the preview and color controls. Open
+either image to view it at full resolution.
 
 ### Design styles
 
@@ -46,14 +47,14 @@ Select **Design Styles** to arrange widget elements and choose the preview
 type, size, state, and color scheme. The full grid, including all rows and the
 Unused area, is shown below.
 
-![Complete widget design editor grid in dark mode](images/widgets/widget-designer-design-dark.png)
+[![Complete widget design editor grid in dark mode](images/widgets/widget-designer-design-dark.png)](images/widgets/widget-designer-design-dark.png)
 
 ### Color schemes
 
 Select **Color Schemes** to preview and edit colors independently of the
 design. Choose a design and widget type for the preview.
 
-![Widget color scheme editor in dark mode](images/widgets/widget-designer-colors-dark.png)
+[![Widget color scheme editor in dark mode](images/widgets/widget-designer-colors-dark.png)](images/widgets/widget-designer-colors-dark.png)
 
 ## Arrange a design
 
