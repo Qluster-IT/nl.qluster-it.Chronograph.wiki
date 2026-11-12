@@ -8,6 +8,10 @@ widgets for monitoring and controlling a selected chronograph. Homey software
 Widgets are separate from optional [Chronograph devices](Devices); neither
 needs the other to monitor the same named chronograph.
 
+For type-specific design and color previews, see the [Timer](Timer-Widget),
+[Stopwatch](Stopwatch-Widget), and [Transition](Transition-Widget) guides.
+There is also a guide to the [Multiple Chronographs widget](Multiple-Chronographs-Widget).
+
 ## Add a widget
 
 1. Create and save an enabled Flow containing the chronograph name you want to use.

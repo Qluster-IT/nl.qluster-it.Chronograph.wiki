@@ -10,6 +10,10 @@
 - [App settings](App-Settings)
 - [Devices](Devices)
 - [Widgets](Widgets)
+  - [Timer widget](Timer-Widget)
+  - [Stopwatch widget](Stopwatch-Widget)
+  - [Transition widget](Transition-Widget)
+  - [Multiple Chronographs](Multiple-Chronographs-Widget)
 - [Widget designer](Widget-Designer)
 - [API reference](API)
 
