@@ -75,7 +75,6 @@ abs(-10)
 Available functions are `abs`, `ceil`, `floor`, `round`, `random`, `min`,
 `max` and `pick`. `random(min, max)` includes the lower bound but excludes
 the upper bound. The selected unit applies to the evaluated result. You can
-also use Flow tokens in these fields. Use the current text-duration cards
-rather than older deprecated numeric-duration variants for expressions. See
+also use Flow tokens in these fields. See
 [MathJS expressions in Flow cards](Math-Expressions) for supported cards,
 functions, limitations and practical examples.

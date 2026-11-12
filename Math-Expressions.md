@@ -17,10 +17,8 @@ Use the **duration** field of these current action cards:
 | Start or resume | Timer and transition |
 | Adjust | Timer, stopwatch and transition |
 
-Use the current text-duration card rather than an older deprecated numeric
-timer start/resume or timer/stopwatch adjust variant. Stopwatch start has no
-duration field. Other fields, including transition start/end values and step
-count, are not MathJS expression fields.
+Stopwatch start has no duration field. Other fields, including transition
+start/end values and step count, are not MathJS expression fields.
 
 The expression evaluates to a number in the **unit selected on the card**.
 For example, `2 * 5` with **minutes** selected gives 10 minutes. A start-or-resume
@@ -41,7 +39,7 @@ does not replace that instance's duration with the expression result.
 
 Spaces and uppercase or lowercase function names are allowed. Use a period
 for decimal numbers in expressions, for example `1.5 * 2`. A standalone
-decimal number such as `1,5` is also accepted for older cards, but a comma
+decimal number such as `1,5` is also accepted, but a comma
 inside an expression separates function arguments; do not write `1,5 * 2`
 to mean one and a half times two.
 

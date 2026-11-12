@@ -73,9 +73,7 @@ Use the action's output tokens in later steps, for example to send a
 notification showing how long a stopwatch has been running. The card reports
 an error if the requested chronograph does not exist.
 
-## Expressions and older cards
+## Expressions
 
 The current start, start-or-resume and adjust duration fields accept numeric
 expressions and Flow tokens. See [MathJS expressions in Flow cards](Math-Expressions).
-Older numeric timer start/resume and timer/stopwatch adjust variants are
-deprecated; prefer the current cards when creating new Flows.

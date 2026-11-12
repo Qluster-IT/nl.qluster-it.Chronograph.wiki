@@ -2,22 +2,24 @@
 
 [Home](Home) · [Flow actions](Flow-Actions) · [Widgets](Widgets)
 
-Chronograph exposes a Homey app API for listing, inspecting, pausing, resuming
-and stopping active timers, stopwatches and transitions. This page also
-describes the separate widget-scoped API used by Chronograph's widgets.
+Chronograph exposes an app API to list, start, inspect, pause, resume and stop
+timers, stopwatches and transitions. Calls address a chronograph by its **type
+and name**. A timer and stopwatch can have the same name without being the
+same chronograph.
 
-The app ID is **`nl.fellownet.chronograph`**. Paths in this reference are
-relative to the relevant Homey API client, not standalone internet URLs. The
-app's API endpoints are not public: callers must use Homey's authorized API
-mechanisms. Keep credentials private; do not put tokens in scripts shared
-with others. Homey's Apps SDK documentation states that apps on Homey Cloud
-cannot expose a Web API.
+> **Breaking change:** individual app API endpoints now use names instead of
+> IDs. Generic individual endpoints also require a type. Update existing
+> HomeyScript and other integrations; the old ID-based paths no longer work.
 
-## Calling the app API
+The app ID is `nl.fellownet.chronograph`. The app API is **not public**:
+callers must use Homey's authorized API mechanisms. Keep credentials and
+tokens private. Homey Cloud does not support apps exposing a Web API; see
+Homey's [Web API documentation](https://apps.developer.homey.app/advanced/web-api).
 
-### From HomeyScript
+## Calling from HomeyScript
 
-Install HomeyScript on your Homey and run a script such as:
+Install HomeyScript and use its HomeyAPI app object. Methods take an options
+object and return promises. The response is already parsed:
 
 ```javascript
 const app = await Homey.apps.getApp({ id: 'nl.fellownet.chronograph' });
@@ -25,240 +27,157 @@ const timers = await app.get({ path: '/timers/' });
 console.log(timers);
 ```
 
-The result contains active timer instances, not all configured timer names.
-For example, list the running timers and their remaining seconds:
+Start a previously configured timer and then pause it:
 
 ```javascript
 const app = await Homey.apps.getApp({ id: 'nl.fellownet.chronograph' });
-const timers = await app.get({ path: '/timers/' });
-
-for (const timer of timers) {
-  if (timer.running) {
-    console.log(timer.name, (timer.targetDuration - timer.duration) / 1000);
-  }
-}
+const name = 'Kitchen fan';
+await app.post({
+  path: '/timers/',
+  body: { name, time: 10, unit: 'minutes' }
+});
+await app.put({
+  path: '/timers/' + encodeURIComponent(name),
+  body: { running: false }
+});
 ```
 
-Elapsed and target durations are snapshots taken when the request runs; a
-running timer continues advancing after the response. A paused timer also
-appears in the list, but `running` is `false`.
-
-The app object returned by HomeyScript's `Homey.apps.getApp` is a HomeyAPI app
-object. Its methods take an options object:
-
-| Method | Options | Purpose |
-| --- | --- | --- |
-| `app.get` | `{ path }` | GET an endpoint. |
-| `app.put` | `{ path, body }` | PUT JSON data to an endpoint. |
-| `app.delete` | `{ path }` | DELETE an endpoint. |
-| `app.post` | `{ path, body }` | POST data where an endpoint supports it. |
-| `app.call` | `{ method, path, body }` | Call an endpoint using an explicit HTTP method. |
-
-These methods return promises. Chronograph's app API does not expose a POST
-endpoint. See the [HomeyAPI app reference](https://athombv.github.io/node-homey-api/HomeyAPIV3Local.ManagerApps.App.html).
-Older examples using `apiGet` or `apiDelete` are obsolete; the returned
-collection is already an array, so it does not need `JSON.parse`.
-
-For example, pause the first running timer, then resume it:
+This fails if the timer is already active. Add `replace: true` to the start
+body only when you intend to reset it. Resume with `{ running: true }`, or
+stop it with:
 
 ```javascript
 const app = await Homey.apps.getApp({ id: 'nl.fellownet.chronograph' });
-const timers = await app.get({ path: '/timers/' });
-const timer = timers.find(item => item.running);
-if (timer) {
-  const path = '/timers/' + encodeURIComponent(timer.id);
-  await app.put({ path, body: { running: false } });
-  await app.put({ path, body: { running: true } });
-}
+await app.delete({ path: '/timers/' + encodeURIComponent('Kitchen fan') });
 ```
 
-To stop a specific active timer using its ID, use
-`await app.delete({ path: '/timers/' + encodeURIComponent(id) })`. For
-example, `app.call({ method: 'GET', path: '/timers/' })` is the general
-equivalent of `app.get({ path: '/timers/' })`. A timer can finish between
-the list request and a later operation, so callers should handle errors.
+The HomeyAPI app object supports `get({ path })`, `put({ path, body })`,
+`post({ path, body })`, `delete({ path })`, and
+`call({ method, path, body })`. See the
+[HomeyAPI app reference](https://athombv.github.io/node-homey-api/HomeyAPIV3Local.ManagerApps.App.html).
+Old `apiGet` and `apiDelete` examples are obsolete.
 
-### From another Homey app
+## Calling from another Homey app
 
-Declare the permission `homey:app:nl.fellownet.chronograph` in the calling
-app's manifest, then use the Homey Apps SDK's app API client. This client is
-different from the HomeyAPI app object used by HomeyScript and takes a path
-string rather than an options object:
+Declare `homey:app:nl.fellownet.chronograph` in the calling app's manifest.
+The Homey Apps SDK client uses a path string, unlike HomeyScript's HomeyAPI
+options object:
 
 ```javascript
-const chronographApi = this.homey.api.getApiApp('nl.fellownet.chronograph');
-if (!await chronographApi.getInstalled()) {
-  throw new Error('Chronograph is not installed');
-}
-const timers = await chronographApi.get('/timers/');
+const api = this.homey.api.getApiApp('nl.fellownet.chronograph');
+if (!await api.getInstalled()) throw new Error('Chronograph is not installed');
+const timers = await api.get('/timers/');
 this.log(timers);
 ```
 
-See Homey's [Web API documentation](https://apps.developer.homey.app/advanced/web-api)
-for permissions, client methods and authentication. API availability depends
-on the installed Chronograph version.
+The SDK client also provides `post(path, body)`, `put(path, body)`, and
+`delete(path)`. See [Homey's Web API guide](https://apps.developer.homey.app/advanced/web-api)
+for permissions and client details.
 
-## App API endpoint reference
+## App API reference
 
-All collection endpoints below return **active instances**, including paused
-instances. Stopped or finished instances are no longer active.
+Use the **exact configured name**, including case, and URL-encode it when it
+appears in a path: `encodeURIComponent(name)`. Wildcards are not supported by
+these endpoints. Collections contain active instances, including paused ones;
+finished and stopped instances are removed.
 
-| Method | Path | Description | Result |
-| --- | --- | --- | --- |
-| `GET` | `/timers/` | List active timers. | Array of chronograph objects. |
-| `GET` | `/timers/:id` | Get one active timer by ID. | Chronograph object. |
-| `PUT` | `/timers/:id` | Pause or resume by ID. | Updated chronograph object. |
-| `DELETE` | `/timers/:id` | Stop by ID. | `true`. |
-| `GET` | `/stopwatches/` | List active stopwatches. | Array of chronograph objects. |
-| `GET` | `/stopwatches/:id` | Get one active stopwatch by ID. | Chronograph object. |
-| `PUT` | `/stopwatches/:id` | Pause or resume by ID. | Updated chronograph object. |
-| `DELETE` | `/stopwatches/:id` | Stop by ID. | `true`. |
-| `GET` | `/transitions/` | List active transitions. | Array of chronograph objects. |
-| `GET` | `/transitions/:id` | Get one active transition by ID. | Chronograph object. |
-| `PUT` | `/transitions/:id` | Pause or resume by ID. | Updated chronograph object. |
-| `DELETE` | `/transitions/:id` | Stop by ID. | `true`. |
-| `GET` | `/chronographs/` | List all active instances of all three types. | Array of chronograph objects. |
-| `GET` | `/chronographs/:id` | Get one active instance by ID. | Chronograph object. |
-| `PUT` | `/chronographs/:id` | Pause or resume by ID. | Updated chronograph object. |
-| `DELETE` | `/chronographs/:id` | Stop by ID. | `true`. |
-| `GET` | `/allchronographs/` | List configured names grouped by type, whether currently active or not. | Object of name arrays. |
+| Method | Path | Operation |
+| --- | --- | --- |
+| `GET` | `/timers/` | List active timers. |
+| `POST` | `/timers/` | Start a configured timer. |
+| `GET` | `/timers/:name` | Get an active timer. |
+| `PUT` | `/timers/:name` | Pause or resume an active timer. |
+| `DELETE` | `/timers/:name` | Stop an active timer. |
+| `GET` | `/stopwatches/` | List active stopwatches. |
+| `POST` | `/stopwatches/` | Start a configured stopwatch. |
+| `GET` | `/stopwatches/:name` | Get an active stopwatch. |
+| `PUT` | `/stopwatches/:name` | Pause or resume an active stopwatch. |
+| `DELETE` | `/stopwatches/:name` | Stop an active stopwatch. |
+| `GET` | `/transitions/` | List active transitions. |
+| `POST` | `/transitions/` | Start a configured transition. |
+| `GET` | `/transitions/:name` | Get an active transition. |
+| `PUT` | `/transitions/:name` | Pause or resume an active transition. |
+| `DELETE` | `/transitions/:name` | Stop an active transition. |
+| `GET` | `/chronographs/` | List all active instances. |
+| `GET` | `/chronographs/:type/:name` | Get an active instance. |
+| `PUT` | `/chronographs/:type/:name` | Pause or resume an active instance. |
+| `DELETE` | `/chronographs/:type/:name` | Stop an active instance. |
+| `GET` | `/allchronographs/` | List configured names grouped by type. |
 
-Use the ID returned by a collection request as `:id`; it is not the displayed
-name. URL-encode the ID when constructing a path. Type-specific collection
-endpoints filter by type, but the individual app API endpoints look up by ID
-without independently checking the type. Always use an ID obtained from the
-matching collection, or use `/chronographs/:id` for a type-independent lookup.
+For generic paths `:type` is `timer`, `stopwatch`, or `transition` (singular,
+lowercase). `GET /allchronographs/` returns an object of name arrays, not
+active states; keys reflect the app's configuration. Names can come from saved
+Flow cards or saved start values. Configure a name in an enabled, saved Flow
+before starting it through the API. A configured name is not necessarily active.
 
-`GET /allchronographs/` returns names, **not IDs or active-state objects**.
-Its keys depend on the app's configuration; for example:
+### Start request
 
-```json
-{
-  "timer": ["Kitchen fan"],
-  "stopwatch": ["Workout"],
-  "transition": ["Living room dim"]
-}
-```
+`POST` returns the started chronograph object. A start uses the same lifecycle
+and Flow triggers as a Flow start and saves the values used by widget defaults.
 
-Names may come from saved Flow card arguments or saved start values. This
-listing is not a guarantee that a chronograph is currently running or that
-the name has an active ID in the other collection endpoints.
+| Field | Applies to | Meaning |
+| --- | --- | --- |
+| `name` | All | Required, exact configured name; it must not be blank or contain `*`. |
+| `replace` | All | Optional boolean; defaults to `false`. Set `true` to replace an active or paused instance. |
+| `time` | Timer, transition | Required number or supported [Math expression](Math-Expressions). Timer duration must be positive; transition duration must be non-negative. |
+| `unit` | Timer, transition | Required: `milliseconds`, `seconds`, `minutes`, `hours`, or `days`. |
+| `from`, `to` | Transition | Required numeric start and end values. |
+| `steps` | Transition | Required integer of at least 2. Short transitions may use fewer effective steps. |
 
-### Chronograph object
+Example stopwatch request: `{ "name": "Workout" }`.
 
-An active-instance response contains these fields:
-
-| Field | Meaning |
-| --- | --- |
-| `id` | Identifier for the active instance's type and name. |
-| `name` | Chronograph name. |
-| `data` | Type-specific data. `type` identifies the type; transitions also contain `from`, `to` and effective `steps`. Saved `flowValues` may be present. |
-| `duration` | Elapsed time in **milliseconds**, including for timers. |
-| `targetDuration` | Target duration in **milliseconds** for timers and transitions. Stopwatches have no target; non-finite numeric values can appear as `null` in JSON. |
-| `running` | `true` when running, `false` when paused. |
-
-For a timer or transition, subtract `duration` from `targetDuration` to find
-remaining milliseconds. A transition's `steps` may be lower than the requested
-count for very short durations. The contents of `data` are implementation
-details and can vary by type, creation method and app version.
-
-### Pause and resume
-
-Send a JSON body containing an explicit boolean:
+Example transition request:
 
 ```json
-{ "running": false }
+{ "name": "Living room dim", "time": 5, "unit": "minutes", "from": 0, "to": 1, "steps": 10, "replace": false }
 ```
 
-Use `false` to pause and `true` to resume. The updated object is returned.
-Sending the current state leaves it unchanged. Always supply a boolean:
-the app API uses the value's JavaScript truthiness, so omitting it or sending
-a string such as `"false"` can cause an unintended action.
+Start rejects unknown names, invalid parameters and existing instances unless
+`replace` is `true`. A failed validation does not replace the active instance.
+A transition produces values; use a [step-trigger Flow](Flow-Triggers#transition-steps-and-tokens)
+to apply them to a device.
 
-For example, in the Chronograph app's own settings page, Homey's API bridge
-uses the following callback form:
+### Pause, resume and stop
 
-```javascript
-Homey.api('PUT', '/chronographs/' + encodeURIComponent(id),
-  { running: false }, (error, updated) => {
-    if (error) {
-      console.error(error);
-      return;
-    }
-    console.log(updated);
-  });
-```
+Send `{ "running": false }` to pause or `{ "running": true }` to resume.
+`running` must be a boolean. The response is the updated chronograph object.
+`DELETE` stops the instance and returns `true`. An operation on a missing or
+finished instance fails; a timer can finish between a list and a later call,
+so handle errors.
 
-Here `id` must be an ID from an active collection response. The settings-page
-bridge is not the same client as HomeyScript or the widget API.
+### Response fields
 
-### Stop and errors
-
-`DELETE` stops the instance and returns `true`. An individual `GET`, `PUT` or
-`DELETE` for an ID that is no longer active throws an `entity not found`
-error. An instance can finish or be stopped between listing and updating it,
-so handle errors in your caller. Treat a stop as a destructive operation:
-it removes the active instance rather than pausing it.
-
-The app API has no `POST` start or adjust endpoint. Start or adjust an instance
-using [Flow actions](Flow-Actions). The widget-only start endpoint below is a
-different API and is not an app API route.
+An active or newly started object contains `name`, `data`, `duration`,
+`targetDuration`, and `running`. `data.type` identifies the type. Transition
+data includes `from`, `to`, and effective `steps`; saved `flowValues` may be
+present. Durations are in **milliseconds**: `duration` is elapsed time, and
+timer/transition remaining time is `targetDuration - duration`. Stopwatches
+have no target; a non-finite target may be represented as `null` in JSON.
+Running values are snapshots and continue to change after the response.
 
 ## Widget-scoped API
 
-Each Chronograph widget has its own Homey widget API. These endpoints are
-called from the widget with its own `Homey.api` bridge; they are **not**
-interchangeable with the similarly named app API endpoints above. Each widget
-is restricted to its own type and configured names.
+Chronograph widgets use a **separate widget-scoped API**, not the app API.
+Each widget is restricted to configured names of its own type. Widget
+operations use names in their paths, URL-encoded as above.
 
-| Widget | Get configured instance | Start | Pause / resume | Stop |
+| Widget | Get | Start | Pause / resume | Stop |
 | --- | --- | --- | --- | --- |
-| Timer | `GET /timer/:id` | `POST /timer/:id/start` | `PUT /timers/:id` | `DELETE /timers/:id` |
-| Stopwatch | `GET /stopwatch/:id` | `POST /stopwatch/:id/start` | `PUT /stopwatches/:id` | `DELETE /stopwatches/:id` |
-| Transition | `GET /transition/:id` | `POST /transition/:id/start` | `PUT /transitions/:id` | `DELETE /transitions/:id` |
+| Timer | `GET /timer/:name` | `POST /timer/:name/start` | `PUT /timers/:name` | `DELETE /timers/:name` |
+| Stopwatch | `GET /stopwatch/:name` | `POST /stopwatch/:name/start` | `PUT /stopwatches/:name` | `DELETE /stopwatches/:name` |
+| Transition | `GET /transition/:name` | `POST /transition/:name/start` | `PUT /transitions/:name` | `DELETE /transitions/:name` |
 
-Each widget also exposes `GET /widget-styles`, returning the saved design and
-color-scheme collection. An ID must identify a configured chronograph of the
-widget's type, even for an inactive instance.
+`GET /widget-styles` returns saved designs and color schemes. A widget GET
+returns `name`, `type`, `active`, `running`, `duration`, `targetDuration`,
+and `defaults`; active transitions also include `steps`. An inactive
+configured instance has zero duration and a null target. Defaults may include
+`time`, `unit`, `from`, `to`, and `steps`.
 
-### Widget GET response
-
-The response contains `id`, `name`, `type`, `active`, `running`, `duration`,
-`targetDuration` and `defaults`. Durations are in milliseconds. An inactive
-configured instance has `active: false`, `running: false`, `duration: 0` and
-`targetDuration: null`; an active transition also includes its effective
-`steps`. `defaults` can contain `time`, `unit`, `from`, `to` and `steps`
-from saved Flow/API start values or a saved start card. Values may be absent.
-As with the app API, stopwatches have no target duration.
-
-### Widget start body
-
-| Field | Types | Meaning |
-| --- | --- | --- |
-| `time` | Timer, transition | Required number or numeric string, at least `1` in the selected unit. |
-| `unit` | Timer, transition | `milliseconds`, `seconds`, `minutes`, `hours`, or `days`. Defaults to `seconds` when omitted. |
-| `from` | Transition | Required numeric start value. |
-| `to` | Transition | Required numeric end value. |
-| `steps` | Transition | Required step count, at least `2`; effective steps may be limited for short durations. |
-
-The stopwatch start needs no fields; send an empty object. For example, from
-a timer widget, with `id` set to the selected configured timer's ID:
-
-```javascript
-const started = await Homey.api(
-  'POST', '/timer/' + encodeURIComponent(id) + '/start',
-  { time: 10, unit: 'minutes' }
-);
-console.log(started);
-```
-
-The start response is `true`. The instance must not already be active; an
-active or paused instance must be stopped before a new widget start. A widget
-start does not overwrite the saved Flow/API defaults. The widget API expects
-a numeric duration, not a math expression.
-
-Widget `PUT` requires a JSON body with a **boolean** `running` property; it
-rejects missing or non-boolean values. `DELETE` stops the active instance and
-returns `true`. Both operations require an active instance. Unknown configured
-IDs, wrong types, inactive operations, already-active starts and invalid
-input produce errors; handle them in the widget.
+Widget start takes `time` and `unit` for timers, and additionally `from`,
+`to`, and `steps` for transitions. Its numeric duration must be at least
+1 in the chosen unit; unlike the app API, it defaults to seconds and does
+not accept Math expressions. A stopwatch uses an empty object. Widget start
+returns `true`, rejects active instances, and does not overwrite saved
+Flow/API defaults. Widget PUT requires boolean `running`; DELETE returns
+`true`. Unknown names, invalid input and operations requiring a missing
+instance produce errors.
