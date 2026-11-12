@@ -33,9 +33,22 @@ selected chronograph. An entry spans at most the available number of columns;
 entries wrap to the next row when they do not fit. Each tile's controls affect
 only its selected chronograph.
 
+When no design is selected, each chronograph uses **Default** when it spans the
+full widget width. In a two-column widget, a one-column chronograph uses
+**Small**. In a three-column widget, a two-column chronograph uses **Small**
+and a one-column chronograph uses **Tiny**. Spans are limited to the available
+number of columns. An explicitly selected design always takes precedence,
+including Default. Small and Tiny are also available in the design picker and
+the widget designer.
+In Small and Tiny, the progress bar appears below the controls so the other
+elements can align with a stopwatch displayed alongside them.
+Each chronograph uses its selected design's height mode independently. A grid
+row is as tall as its tallest chronograph.
+
 Use **Row separation** to leave rows unseparated, display each row as a
-widget-style card, or place a line between rows. **Line color** chooses the
-line's color and applies only when line separation is selected.
+widget-style card, or place a line between rows. In card mode the space between
+the full-width cards is transparent. **Line color** chooses the line's color
+and applies only when line separation is selected.
 
 Unlike the individual widgets, the multiple widget has no settings for default
 start values. Its start forms use the last saved Flow or API values when
@@ -71,7 +84,9 @@ selected chronograph, not all chronographs.
 | Default duration and unit | Timer and transition start-form defaults. |
 | Default transition start, end and steps | Transition start-form defaults. |
 
-An empty design or color selector uses the corresponding built-in Default.
+An empty color selector uses the built-in Default. An empty design selector
+uses Default for individual widgets; the multiple widget uses the
+column-dependent defaults described above.
 Create custom choices in **Chronograph app settings → Widgets** and save them
 before selecting them in the widget.
 
