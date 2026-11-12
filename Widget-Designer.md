@@ -36,22 +36,24 @@ preview shows only elements applicable to the selected type; stopwatches do
 not have a progress bar or duration start form.
 
 The designer separates layout editing from color editing. These dark-mode
-screenshots show both modes with a widget preview sized to about 350 pixels,
-similar to a Homey dashboard column.
+screenshots are 500 pixels wide for compact display. The design screenshot
+shows the complete row and column grid; the color screenshot shows its preview
+and color controls.
 
 ### Design styles
 
 Select **Design Styles** to arrange widget elements and choose the preview
-type, size, state, and color scheme.
+type, size, state, and color scheme. The full grid, including all rows and the
+Unused area, is shown below.
 
-![Widget designer design styles in dark mode](images/widgets/widget-designer-design-dark.png)
+![Complete widget design editor grid in dark mode](images/widgets/widget-designer-design-dark.png)
 
 ### Color schemes
 
 Select **Color Schemes** to preview and edit colors independently of the
 design. Choose a design and widget type for the preview.
 
-![Widget designer color schemes in dark mode](images/widgets/widget-designer-colors-dark.png)
+![Widget color scheme editor in dark mode](images/widgets/widget-designer-colors-dark.png)
 
 ## Arrange a design
 

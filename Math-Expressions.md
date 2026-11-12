@@ -25,6 +25,21 @@ For example, `2 * 5` with **minutes** selected gives 10 minutes. A start-or-resu
 card evaluates its parameters even when an existing instance is resumed; it
 does not replace that instance's duration with the expression result.
 
+## Better Logic Library coding
+
+Install the Better Logic Library app to use BLL coding in Flow fields marked
+**BLL supported**. For example, a duration can contain `{[3 + 2]} * 2`:
+BLL resolves its expression first, then Chronograph evaluates the resulting
+duration. Name text fields also support BLL coding; the picker still takes
+precedence when both fields are filled.
+
+Expressions in split-trigger names are resolved when the chronograph starts
+or is restored, and again when the trigger matches an event. If the expression
+changes in between, it may no longer match the scheduled split. A name
+resolved by a start action becomes available to the chronograph pickers after
+the action runs. Without the Better Logic Library app, BLL coding is left
+unchanged.
+
 ## Arithmetic
 
 | Expression | Result | Meaning |
