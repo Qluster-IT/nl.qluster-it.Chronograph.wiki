@@ -33,6 +33,10 @@ selected chronograph. An entry spans at most the available number of columns;
 entries wrap to the next row when they do not fit. Each tile's controls affect
 only its selected chronograph.
 
+Use **Row separation** to leave rows unseparated, display each row as a
+widget-style card, or place a line between rows. **Line color** chooses the
+line's color and applies only when line separation is selected.
+
 Unlike the individual widgets, the multiple widget has no settings for default
 start values. Its start forms use the last saved Flow or API values when
 available; otherwise enter the missing values before starting.
