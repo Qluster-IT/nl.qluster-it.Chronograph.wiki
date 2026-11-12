@@ -15,6 +15,7 @@ dashboard widget.
 | Add a Homey device to monitor and control a chronograph | [Devices](Devices) |
 | Add and configure a dashboard widget | [Widgets](Widgets) |
 | Create a widget design or color scheme | [Widget designer](Widget-Designer) |
+| Integrate with scripts or another Homey app | [API reference](API) |
 
 ## What can I build?
 

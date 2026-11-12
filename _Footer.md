@@ -2,5 +2,5 @@
 continued development through [GitHub Sponsors](https://github.com/sponsors/XeroxQ),
 [Patreon](https://www.patreon.com/QlusterIT),
 [PayPal](https://www.paypal.com/paypalme/qlusterit), or
-[bunq](https://bunq.me/QlusterIT).
+[bunq](https://bunq.me/QlusterIT).<br>
 Thank you!

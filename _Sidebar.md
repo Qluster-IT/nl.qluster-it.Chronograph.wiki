@@ -10,3 +10,4 @@
 - [Devices](Devices)
 - [Widgets](Widgets)
 - [Widget designer](Widget-Designer)
+- [API reference](API)
