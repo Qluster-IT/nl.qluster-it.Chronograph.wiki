@@ -27,17 +27,44 @@ An unset column span uses one column.
 line between rows. See [Dashboard widgets](Widgets#multiple-chronographs) for
 the complete setting descriptions.
 
-### Example entries
+### Example layouts
 
-These dark-mode designer previews show the Default design and color scheme for
-each type. Their arrangement illustrates a one-column Multiple Chronographs
-widget; spacing and separation in the dashboard depend on its settings.
+These dark-mode examples use the default color scheme and automatic design
+selection. The first image arranges designer previews in one column. In the
+two-column layout the third entry wraps to a second row; in three columns all
+three fit on one row. Since each entry spans one column, the automatic design
+is **Small** in two columns and **Tiny** in three.
 
-![Multiple Chronographs example in dark mode](images/widgets/multiple-chronographs-dark.png)
+**One column**
+
+![Multiple Chronographs widget in one column](images/widgets/multiple-chronographs-dark.png)
+
+**Two columns**
+
+![Multiple Chronographs widget in two columns](images/widgets/multiple-chronographs-2-columns-dark.png)
+
+**Three columns**
+
+![Multiple Chronographs widget in three columns](images/widgets/multiple-chronographs-3-columns-dark.png)
 
 Each entry can use any design and color scheme shown on its type's page:
 [Timer](Timer-Widget), [Stopwatch](Stopwatch-Widget), or
 [Transition](Transition-Widget).
+
+### Mixed designs and color schemes
+
+These dark-mode examples use **Cards** row separation, with a different
+built-in design and color scheme for each chronograph.
+
+The first stack uses Timer: **Centered / Ocean**, Stopwatch: **Dashboard /
+Forest**, and Transition: **Vertical / Sunset**.
+
+![Three chronographs stacked with different designs and color schemes](images/widgets/multiple-chronographs-mixed-1-dark.png)
+
+The second stack uses Timer: **Focus / Twilight**, Stopwatch: **Centered /
+Amber**, and Transition: **Dashboard / Blossom**.
+
+![Another stack of chronographs with different designs and color schemes](images/widgets/multiple-chronographs-mixed-2-dark.png)
 
 ## Add and configure
 
