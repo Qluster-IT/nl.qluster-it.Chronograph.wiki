@@ -11,7 +11,8 @@ dashboard widget.
 | React when something starts, finishes or reaches a point | [Flow triggers](Flow-Triggers) |
 | Test whether something is running or has passed a duration | [Flow conditions](Flow-Conditions) |
 | Start, pause, adjust, resume or stop a chronograph | [Flow actions](Flow-Actions) |
-| Use MathJS expressions or Better Logic Library coding | [Math expressions and BLL coding](Math-Expressions) |
+| Calculate a duration using MathJS expressions and Flow tokens | [Math expressions](Math-Expressions) |
+| Use Better Logic Library code in supported Flow fields | [BLL coding](BLL-Coding) |
 | Monitor chronographs or change app settings | [App settings](App-Settings) |
 | Add a Homey device to monitor and control a chronograph | [Devices](Devices) |
 | Add and configure a dashboard widget | [Widgets](Widgets) |

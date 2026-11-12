@@ -2,9 +2,25 @@
 
 [Home](Home) · [Conditions](Flow-Conditions) · [Actions](Flow-Actions)
 
-Triggers are the **When** part of a Flow. Choose a chronograph name using the
-picker or name field; supported triggers also accept `*` in the name field.
-See [names and wildcards](Getting-Started#names-and-the-picker).
+Triggers are the **When** part of a Flow. For chronograph-specific triggers,
+choose a name using the picker or name field; supported triggers also accept
+`*` in the name field. See [names and wildcards](Getting-Started#names-and-the-picker).
+
+## Every interval
+
+Use **Every interval** to start a Flow repeatedly without creating a timer,
+stopwatch or additional Flow. Enter a fixed whole number and choose seconds,
+minutes, hours or days. The shortest interval is one second. For example,
+**Every 5 minutes** runs its Flow every five minutes.
+
+Flows with equivalent intervals share a schedule, so a newly added Flow joins
+the existing schedule. Homey runs only enabled matching Flows. Intervals are
+measured from the schedule's start, not aligned to the clock.
+
+The next deadline is saved across app and Homey restarts. If it has not passed,
+the remaining time is preserved. If it passed while the app was stopped, the
+trigger fires once after startup and begins a fresh interval; missed runs are
+not replayed. Timing is best-effort and may be delayed when Homey is busy.
 
 ## Lifecycle triggers
 
