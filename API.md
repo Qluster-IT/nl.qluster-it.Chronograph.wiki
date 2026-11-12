@@ -10,7 +10,8 @@ The app ID is **`nl.fellownet.chronograph`**. Paths in this reference are
 relative to the relevant Homey API client, not standalone internet URLs. The
 app's API endpoints are not public: callers must use Homey's authorized API
 mechanisms. Keep credentials private; do not put tokens in scripts shared
-with others.
+with others. Homey's Apps SDK documentation states that apps on Homey Cloud
+cannot expose a Web API.
 
 ## Calling the app API
 
@@ -20,9 +21,7 @@ Install HomeyScript on your Homey and run a script such as:
 
 ```javascript
 const app = await Homey.apps.getApp({ id: 'nl.fellownet.chronograph' });
-const response = await app.apiGet('/timers/');
-// Some Homey API clients return JSON text; others return parsed data.
-const timers = typeof response === 'string' ? JSON.parse(response) : response;
+const timers = await app.get({ path: '/timers/' });
 console.log(timers);
 ```
 
@@ -31,8 +30,7 @@ For example, list the running timers and their remaining seconds:
 
 ```javascript
 const app = await Homey.apps.getApp({ id: 'nl.fellownet.chronograph' });
-const response = await app.apiGet('/timers/');
-const timers = typeof response === 'string' ? JSON.parse(response) : response;
+const timers = await app.get({ path: '/timers/' });
 
 for (const timer of timers) {
   if (timer.running) {
@@ -45,10 +43,47 @@ Elapsed and target durations are snapshots taken when the request runs; a
 running timer continues advancing after the response. A paused timer also
 appears in the list, but `running` is `false`.
 
+The app object returned by HomeyScript's `Homey.apps.getApp` is a HomeyAPI app
+object. Its methods take an options object:
+
+| Method | Options | Purpose |
+| --- | --- | --- |
+| `app.get` | `{ path }` | GET an endpoint. |
+| `app.put` | `{ path, body }` | PUT JSON data to an endpoint. |
+| `app.delete` | `{ path }` | DELETE an endpoint. |
+| `app.post` | `{ path, body }` | POST data where an endpoint supports it. |
+| `app.call` | `{ method, path, body }` | Call an endpoint using an explicit HTTP method. |
+
+These methods return promises. Chronograph's app API does not expose a POST
+endpoint. See the [HomeyAPI app reference](https://athombv.github.io/node-homey-api/HomeyAPIV3Local.ManagerApps.App.html).
+Older examples using `apiGet` or `apiDelete` are obsolete; the returned
+collection is already an array, so it does not need `JSON.parse`.
+
+For example, pause the first running timer, then resume it:
+
+```javascript
+const app = await Homey.apps.getApp({ id: 'nl.fellownet.chronograph' });
+const timers = await app.get({ path: '/timers/' });
+const timer = timers.find(item => item.running);
+if (timer) {
+  const path = '/timers/' + encodeURIComponent(timer.id);
+  await app.put({ path, body: { running: false } });
+  await app.put({ path, body: { running: true } });
+}
+```
+
+To stop a specific active timer using its ID, use
+`await app.delete({ path: '/timers/' + encodeURIComponent(id) })`. For
+example, `app.call({ method: 'GET', path: '/timers/' })` is the general
+equivalent of `app.get({ path: '/timers/' })`. A timer can finish between
+the list request and a later operation, so callers should handle errors.
+
 ### From another Homey app
 
 Declare the permission `homey:app:nl.fellownet.chronograph` in the calling
-app's manifest, then use Homey's app API client:
+app's manifest, then use the Homey Apps SDK's app API client. This client is
+different from the HomeyAPI app object used by HomeyScript and takes a path
+string rather than an options object:
 
 ```javascript
 const chronographApi = this.homey.api.getApiApp('nl.fellownet.chronograph');
