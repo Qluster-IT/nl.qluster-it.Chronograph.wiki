@@ -36,9 +36,9 @@ preview shows only elements applicable to the selected type; stopwatches do
 not have a progress bar or duration start form.
 
 The designer separates layout editing from color editing. These dark-mode
-screenshots are 500 pixels wide for compact display. The design screenshot
-shows the complete row and column grid; the color screenshot shows its preview
-and color controls.
+screenshots are kept at their full capture size for readability. The design
+screenshot shows the complete row and column grid; the color screenshot uses
+a 500-pixel-wide widget preview.
 
 ### Design styles
 
