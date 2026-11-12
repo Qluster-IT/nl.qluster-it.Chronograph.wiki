@@ -11,8 +11,8 @@
 - [Devices](Devices)
 - [Widgets](Widgets)
 - [Widget designer](Widget-Designer)
+- [API reference](API)
 
 ## For developers
 
 - [Chronograph NPM package](https://www.npmjs.com/package/chronograph-npm)
-- [API reference](API)
