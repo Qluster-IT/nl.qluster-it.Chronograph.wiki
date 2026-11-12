@@ -3,4 +3,5 @@ continued development through [GitHub Sponsors](https://github.com/sponsors/Xero
 [Patreon](https://www.patreon.com/QlusterIT),
 [PayPal](https://www.paypal.com/paypalme/qlusterit), or
 [bunq](https://bunq.me/QlusterIT).
+
 Thank you!
