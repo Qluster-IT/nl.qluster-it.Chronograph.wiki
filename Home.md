@@ -24,6 +24,15 @@ dashboard widget.
 - **A stopwatch:** measure how long an activity takes, or react when it reaches a threshold.
 - **A transition:** gradually change a light's brightness using values produced at each step.
 
+## For Homey app developers
+
+The `chronograph-npm` package helps another Homey app retrieve Chronograph
+data and listen for realtime updates. Install it with
+`npm install chronograph-npm` and add the
+`homey:app:nl.fellownet.chronograph` permission to your app. See the
+[package on npm](https://www.npmjs.com/package/chronograph-npm) and its
+[documentation and examples](https://github.com/Qluster-IT/nl.qluster-it.ChronographNPM#readme).
+
 Chronographs are identified by their **type and name**. For example, a timer and
 a stopwatch can both be called `Kitchen` without being the same chronograph.
 They are created by Flow actions; a separate setup step is not required.

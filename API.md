@@ -155,6 +155,17 @@ timer/transition remaining time is `targetDuration - duration`. Stopwatches
 have no target; a non-finite target may be represented as `null` in JSON.
 Running values are snapshots and continue to change after the response.
 
+### Realtime events
+
+The `chronograph_event` lifecycle event and periodic `chronograph_event_multi`
+updates omit `data.flowValues`. When saved Flow/API start values actually
+change, `chronograph_flow_values_changed` sends `type`, `name`, and
+`flowValues`. Widget starts do not change these saved values.
+
+In a lifecycle event, `removed` means the active instance has ended. It can
+mean it was stopped explicitly, or that a timer or transition finished
+naturally; it does not mean the configured chronograph was deleted.
+
 ## Widget-scoped API
 
 Chronograph widgets use a **separate widget-scoped API**, not the app API.
