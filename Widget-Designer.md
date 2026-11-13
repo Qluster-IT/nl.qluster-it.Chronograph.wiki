@@ -81,8 +81,13 @@ design. Choose a design and widget type for the preview.
 
 ## Arrange a design
 
-Each size has its own layout, organized into up to five rows and groups of
-columns. Select the Widget bar, a row, column, or element to see its options.
+Each size has its own layout, organized into 1–10 rows and groups of columns.
+Select **Widget** to choose the number of rows for the current size. Reducing
+the number requires confirmation: removed rows lose their settings, their
+elements move to Unused, and spanning columns are shortened. Undo restores
+the previous layout.
+
+Select the Widget bar, a row, column, or element to see its options.
 **Select the item first before dragging it.** Drag a row label to reorder rows,
 the top line of a column to reorder columns within its row, or an element to
 move it into a group. An insertion indicator shows where an element will land.
@@ -122,11 +127,16 @@ base only where explicitly changed. Start-form positions inherit the inactive
 layout before their own overrides. Check all relevant states and sizes after
 editing. Start and Play / Resume are separate elements.
 
-Use **Copy layout from** to copy another size's layout and positioning into
-the selected size. This replaces its layout after confirmation, but leaves
-other size-specific settings, such as button text and element sizes, unchanged.
+Use **Copy layout from** to copy another size's row count, layout and
+positioning into the selected size. This replaces its layout after
+confirmation, but leaves other size-specific settings, such as button text
+and element sizes, unchanged.
 
-## Button text
+## Button appearance
+
+Select a button element to choose a round or square shape. The shape applies
+to all widget sizes unless **Override for this size** is enabled. Disabling
+the override restores the shared shape for that size.
 
 Select a button element to configure its text separately for each widget size.
 With **Use default text** checked, the translated default appears as a
@@ -144,7 +154,13 @@ transitions, its actual step count. The bar is not displayed on stopwatches.
 ## Color schemes
 
 Select the widget background or an element to edit its colors. Buttons have
-separate background and text/icon colors. Set the base colors in the inactive
+separate background, border and text/icon colors. Select **None** for a
+transparent background or no border. Set the base colors in the inactive
 state; other states inherit those colors unless you override them. Choose
 **Inherit** to remove an individual override. Colors are shared across widget
 sizes. Preview combinations with different designs and states before saving.
+The Cancel button retains its original theme border unless you choose a
+specific border color or **None**.
+
+Choose the built-in **Settings** design and **Settings** color scheme together
+for an appearance inspired by the chronograph list in app settings.

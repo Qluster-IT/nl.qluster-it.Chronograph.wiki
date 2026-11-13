@@ -73,7 +73,8 @@ Some designs place start fields directly in the inactive view rather than
 behind Play. A design can hide controls or elements in particular states; if
 you cannot see a control, check the selected design and its visibility rules.
 The stopwatch starts without a duration form. Widget controls operate the
-selected chronograph, not all chronographs.
+selected chronograph, not all chronographs. Focusing a start-form field shows
+its label near the field, including when a default value is already filled in.
 
 ## Widget settings
 

@@ -30,6 +30,11 @@ copying layouts between sizes. Its preview can show three sample tiles in up
 to three columns. The fixed footer places **Save** between **Undo** and
 **Redo**.
 
+Layouts support 1–10 rows per size. Button shapes can be shared across sizes
+or overridden for an individual size, and color schemes can set button
+borders. Button text and hidden-space reservation are also configured per
+design size; see the [widget designer](Widget-Designer) for details.
+
 The preview's buttons and inputs simulate a chronograph; they do not control
 your real stopwatches, timers or transitions. See the [widget designer](Widget-Designer)
 for the editor and [widgets](Widgets) for dashboard setup.
@@ -41,7 +46,5 @@ values returned by **Get the duration** Flow actions. Choose from 0 to 10.
 This setting does not change how a chronograph measures time or the widget's
 separate **Show milliseconds** option.
 
-Button text and the option to reserve hidden Duration or Status bar space are
-configured per design size; see the [widget designer](Widget-Designer) for
-details. Use **Save** to persist settings changes. Preview interactions are
-not real chronograph actions.
+Use **Save** to persist settings changes. Preview interactions are not real
+chronograph actions.
