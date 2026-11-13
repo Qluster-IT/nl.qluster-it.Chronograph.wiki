@@ -22,6 +22,11 @@ Deleting a custom item requires confirmation and takes effect immediately;
 it does not save other pending edits. Deleting a design does not delete a
 color scheme, or vice versa.
 
+Use **Undo** and **Redo** beside **Save** for changes to the currently
+selected design or scheme. Switching to another item or editing mode with
+unsaved changes asks whether to discard those changes. Save first to keep them.
+Your browser may also warn when you leave settings with unsaved changes.
+
 ## Preview
 
 Select the chronograph **type**, widget **size**, and **state** to inspect
@@ -34,6 +39,10 @@ If visibility settings hide a preview control, use the state selector to
 change or reset the preview. Layouts are shared by widget types, but the
 preview shows only elements applicable to the selected type; stopwatches do
 not have a progress bar or duration start form.
+
+Choose a multi-widget column count to preview three sample tiles. Each tile's
+chronograph type can be selected independently; the design, size, state and
+color scheme are shared. The preview does not change actual dashboard widgets.
 
 The designer separates layout editing from color editing. These dark-mode
 screenshots were captured in a 500-pixel-wide browser viewport and enlarged to
@@ -94,6 +103,10 @@ also has a base element layout; state-specific element positions override the
 base only where explicitly changed. Start-form positions inherit the inactive
 layout before their own overrides. Check all relevant states and sizes after
 editing. Start and Play / Resume are separate elements.
+
+Use **Copy layout from** to copy another size's layout and positioning into
+the selected size. This replaces its layout after confirmation, but leaves
+other size-specific settings, such as button text and element sizes, unchanged.
 
 ## Status bar
 
