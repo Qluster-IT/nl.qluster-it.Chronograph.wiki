@@ -33,23 +33,23 @@ the complete setting descriptions.
 
 ### Example layouts
 
-These dark-mode examples use the default color scheme and automatic design
-selection. The first image arranges designer previews in one column. In the
-two-column layout the third entry wraps to a second row; in three columns all
-three fit on one row. Since each entry spans one column, the automatic design
-is **Small** in two columns and **Tiny** in three.
+These dark-mode examples each show six chronographs in this order: Stopwatches,
+then Timers, then Transitions. The one-column layout uses the normal default
+design without row separation. In two columns, the widget automatically uses
+**Small** designs and teal lines between rows. In three columns, it automatically
+uses **Tiny** designs and separates rows into cards.
 
-**One column**
+**One column — default design**
 
-![Multiple Chronographs widget in one column](images/widgets/multiple-chronographs-dark.png)
+![Six chronographs in one column with the default design](images/widgets/multiple-chronographs-dark.png)
 
-**Two columns**
+**Two columns — automatic Small design and line separation**
 
-![Multiple Chronographs widget in two columns](images/widgets/multiple-chronographs-2-columns-dark.png)
+![Six chronographs in two columns with Small designs and teal row separators](images/widgets/multiple-chronographs-2-columns-dark.png)
 
-**Three columns**
+**Three columns — automatic Tiny design and card separation**
 
-![Multiple Chronographs widget in three columns](images/widgets/multiple-chronographs-3-columns-dark.png)
+![Six chronographs in three columns with Tiny designs and card row separation](images/widgets/multiple-chronographs-3-columns-dark.png)
 
 Each entry can use any design and color scheme shown on its type's page:
 [Stopwatch](Stopwatch-Widget), [Timer](Timer-Widget), or
@@ -57,18 +57,22 @@ Each entry can use any design and color scheme shown on its type's page:
 
 ### Mixed designs and color schemes
 
-These dark-mode examples use **Cards** row separation, with a different
-built-in design and color scheme for each chronograph.
+Each dark-mode example shows two Stopwatches, then two Timers, then two
+Transitions. The first uses **Cards** row separation and a different built-in
+design and color scheme for each entry.
 
-The first stack uses Stopwatch: **Dashboard / Forest**, Timer: **Centered /
-Ocean**, and Transition: **Vertical / Sunset**.
+The entries use Stopwatch: **Dashboard / Forest** and **Centered / Amber**;
+Timer: **Focus / Ocean** and **Settings / Blossom**; and Transition:
+**Vertical / Sunset** and **Dashboard / Twilight**.
 
-![Three chronographs stacked with different designs and color schemes](images/widgets/multiple-chronographs-mixed-1-dark.png)
+![Six chronographs with different designs and color schemes, separated into cards](images/widgets/multiple-chronographs-mixed-1-dark.png)
 
-The second stack uses Stopwatch: **Centered / Amber**, Timer: **Focus /
-Twilight**, and Transition: **Dashboard / Blossom**.
+The second example mixes full-width, two-column, and one-column entries in a
+three-column layout. It shows the default design at full width, automatic
+**Small** and **Tiny** designs for narrower entries, and orange row-separation
+lines.
 
-![Another stack of chronographs with different designs and color schemes](images/widgets/multiple-chronographs-mixed-2-dark.png)
+![Six chronographs with mixed column spans, automatic designs, and orange row-separation lines](images/widgets/multiple-chronographs-mixed-2-dark.png)
 
 ## Add and configure
 
