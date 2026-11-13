@@ -26,9 +26,9 @@ not replayed. Timing is best-effort and may be delayed when Homey is busy.
 
 | Card | Types | When it fires |
 | --- | --- | --- |
-| **… is started** | Timer, stopwatch, transition | A new chronograph is started. Resuming a paused one does not trigger it. |
-| **… is paused** | Timer, stopwatch, transition | The running chronograph is paused. |
-| **… is stopped** | Timer, stopwatch, transition | It is explicitly stopped. |
+| **… is started** | Stopwatch, timer, transition | A new chronograph is started. Resuming a paused one does not trigger it. |
+| **… is paused** | Stopwatch, timer, transition | The running chronograph is paused. |
+| **… is stopped** | Stopwatch, timer, transition | It is explicitly stopped. |
 | **… is finished** | Timer, transition | It reaches its target duration. |
 
 Stopwatches do not finish automatically. A timer that finishes fires the
@@ -44,9 +44,9 @@ finished trigger, not the explicit stop trigger.
 
 | Card | Meaning |
 | --- | --- |
+| **Stopwatch reached a duration** | Fires at a specified elapsed stopwatch duration. |
 | **Timer reached a remaining time** | Fires when the specified time remains on the countdown. |
 | **Timer reached an elapsed duration** | Fires when the specified time has elapsed since the timer started. |
-| **Stopwatch reached a duration** | Fires at a specified elapsed stopwatch duration. |
 | **Transition reached a step** | Fires at the start, intermediate steps, and the end of a transition. |
 
 For a 10-minute timer, a **2-minute remaining** trigger occurs around minute 8;

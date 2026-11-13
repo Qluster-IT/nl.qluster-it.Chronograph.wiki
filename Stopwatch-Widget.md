@@ -9,12 +9,10 @@ no duration start form or progress bar.
 
 ## Built-in designs
 
-Choose a design independently of the color scheme. The gallery compares every
-built-in design in the designer's **Normal** size and **Running** state, using
-the Default color scheme. Built-in designs are **Default**, **Centered**,
-**Dashboard**, **Focus**, **Vertical**, **Small**, and **Tiny**. Small and Tiny
-are compact arrangements, useful when stopwatches are displayed in a narrow
-column of the Multiple Chronographs widget.
+Choose a design independently of the color scheme. The gallery compares the
+built-in designs intended for **Normal**-size widgets in the designer's
+**Running** state, using the Default color scheme: **Default**, **Centered**,
+**Dashboard**, **Focus**, and **Vertical**.
 
 ![Stopwatch widget built-in designs in dark mode](images/widgets/stopwatch-design-dark.png)
 

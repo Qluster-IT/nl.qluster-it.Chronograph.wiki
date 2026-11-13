@@ -1,6 +1,6 @@
 # Chronograph manual
 
-Chronograph adds named timers, stopwatches and transitions to Homey. Use them in
+Chronograph adds named stopwatches, timers and transitions to Homey. Use them in
 Flows to schedule actions, measure elapsed time, or gradually change a value.
 You can monitor and control them from app settings, a Homey device, or a
 dashboard widget.
@@ -21,8 +21,8 @@ dashboard widget.
 
 ## What can I build?
 
-- **A timer:** turn on a fan for 10 minutes and notify yourself when it finishes.
 - **A stopwatch:** measure how long an activity takes, or react when it reaches a threshold.
+- **A timer:** turn on a fan for 10 minutes and notify yourself when it finishes.
 - **A transition:** gradually change a light's brightness using values produced at each step.
 
 ## For Homey app developers

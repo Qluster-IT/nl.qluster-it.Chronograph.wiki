@@ -1,7 +1,7 @@
 # Transition widget
 
-[Dashboard widgets](Widgets) · [Timer widget](Timer-Widget) ·
-[Stopwatch widget](Stopwatch-Widget) · [Widget designer](Widget-Designer)
+[Dashboard widgets](Widgets) · [Stopwatch widget](Stopwatch-Widget) ·
+[Timer widget](Timer-Widget) · [Widget designer](Widget-Designer)
 
 The Transition widget monitors and controls one configured transition. A
 transition progresses from a start value to an end value over its duration.
@@ -11,12 +11,10 @@ device; see [Flow triggers](Flow-Triggers#transition-steps-and-tokens).
 
 ## Built-in designs
 
-Choose a design independently of the color scheme. The gallery compares every
-built-in design in the designer's **Normal** size and **Running** state, using
-the Default color scheme. Built-in designs are **Default**, **Centered**,
-**Dashboard**, **Focus**, **Vertical**, **Small**, and **Tiny**. Small and Tiny
-are compact arrangements, useful when transitions are displayed in a narrow
-column of the Multiple Chronographs widget.
+Choose a design independently of the color scheme. The gallery compares the
+built-in designs intended for **Normal**-size widgets in the designer's
+**Running** state, using the Default color scheme: **Default**, **Centered**,
+**Dashboard**, **Focus**, and **Vertical**.
 
 ![Transition widget built-in designs in dark mode](images/widgets/transition-design-dark.png)
 

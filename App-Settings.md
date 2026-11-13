@@ -7,7 +7,7 @@ three tabs: **Chronographs**, **Widgets**, and **General**.
 
 ## Chronographs
 
-The page groups timers, stopwatches and transitions separately. Running or
+The page groups stopwatches, timers and transitions separately. Running or
 paused chronographs show their name, status and duration. Use the controls
 beside an active entry to **pause**, **resume**, or **stop** it. Stopping removes
 the current instance; starting a new one is done through a Flow or a widget.
@@ -25,7 +25,7 @@ it, then save. A design and a color scheme can be chosen independently for
 each widget.
 
 The preview's buttons and inputs simulate a chronograph; they do not control
-your real timers, stopwatches or transitions. See the [widget designer](Widget-Designer)
+your real stopwatches, timers or transitions. See the [widget designer](Widget-Designer)
 for the editor and [widgets](Widgets) for dashboard setup.
 
 ## General

@@ -15,7 +15,7 @@ Use the **duration** field of these current action cards:
 | --- | --- |
 | Start or replace | Timer and transition |
 | Start or resume | Timer and transition |
-| Adjust | Timer, stopwatch and transition |
+| Adjust | Stopwatch, timer and transition |
 
 Stopwatch start has no duration field. Other fields, including transition
 start/end values and step count, are not MathJS expression fields.

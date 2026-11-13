@@ -6,8 +6,8 @@
 
 | Type | How it works | Example |
 | --- | --- | --- |
-| **Timer** | Counts down from a duration. When it reaches the end, it finishes. | Run a fan for 10 minutes. |
 | **Stopwatch** | Counts elapsed time upwards until you stop it. | Measure a workout. |
+| **Timer** | Counts down from a duration. When it reaches the end, it finishes. | Run a fan for 10 minutes. |
 | **Transition** | Advances through time from a start value to an end value, producing step values for Flows. | Gradually change a light setting. |
 
 A transition does **not** operate a device by itself. A separate Flow must

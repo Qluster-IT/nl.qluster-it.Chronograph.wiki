@@ -2,21 +2,22 @@
 
 [Home](Home) · [App settings](App-Settings) · [Devices](Devices) · [Widget designer](Widget-Designer)
 
-Chronograph provides separate **Timer**, **Stopwatch**, and **Transition**
+Chronograph provides separate **Stopwatch**, **Timer**, and **Transition**
 widgets for monitoring and controlling a selected chronograph. Homey software
 **12.3.0 or later** is required; Homey Cloud does not support these widgets.
 Widgets are separate from optional [Chronograph devices](Devices); neither
 needs the other to monitor the same named chronograph.
 
-For type-specific design and color previews, see the [Timer](Timer-Widget),
-[Stopwatch](Stopwatch-Widget), and [Transition](Transition-Widget) guides.
+For type-specific design and color previews, see the
+[Stopwatch](Stopwatch-Widget), [Timer](Timer-Widget), and
+[Transition](Transition-Widget) guides.
 There is also a guide to the [Multiple Chronographs widget](Multiple-Chronographs-Widget).
 
 ## Add a widget
 
 1. Create and save an enabled Flow containing the chronograph name you want to use.
 2. Add the appropriate Chronograph widget to your Homey dashboard.
-3. Open its settings and select the timer, stopwatch or transition by name.
+3. Open its settings and select the stopwatch, timer or transition by name.
 4. Choose a layout and, optionally, a design, color scheme and icon. Save the widget settings.
 5. Start the chronograph with your Flow or use the widget's start control.
 
@@ -27,7 +28,7 @@ enable the relevant Flow and check again.
 
 ## Multiple Chronographs
 
-The **Multiple Chronographs** widget can display up to ten timers, stopwatches
+The **Multiple Chronographs** widget can display up to ten stopwatches, timers
 and transitions together. Select each chronograph in its numbered setting and
 choose its own alternative name, design, color scheme, layout, icon and
 millisecond display. Empty slots are skipped.

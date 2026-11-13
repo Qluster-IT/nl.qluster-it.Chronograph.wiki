@@ -3,7 +3,7 @@
 [Home](Home) · [Flow actions](Flow-Actions) · [Widgets](Widgets)
 
 Chronograph exposes an app API to list, start, inspect, pause, resume and stop
-timers, stopwatches and transitions. Calls address a chronograph by its **type
+stopwatches, timers and transitions. Calls address a chronograph by its **type
 and name**. A timer and stopwatch can have the same name without being the
 same chronograph.
 
@@ -83,16 +83,16 @@ finished and stopped instances are removed.
 
 | Method | Path | Operation |
 | --- | --- | --- |
-| `GET` | `/timers/` | List active timers. |
-| `POST` | `/timers/` | Start a configured timer. |
-| `GET` | `/timers/:name` | Get an active timer. |
-| `PUT` | `/timers/:name` | Pause or resume an active timer. |
-| `DELETE` | `/timers/:name` | Stop an active timer. |
 | `GET` | `/stopwatches/` | List active stopwatches. |
 | `POST` | `/stopwatches/` | Start a configured stopwatch. |
 | `GET` | `/stopwatches/:name` | Get an active stopwatch. |
 | `PUT` | `/stopwatches/:name` | Pause or resume an active stopwatch. |
 | `DELETE` | `/stopwatches/:name` | Stop an active stopwatch. |
+| `GET` | `/timers/` | List active timers. |
+| `POST` | `/timers/` | Start a configured timer. |
+| `GET` | `/timers/:name` | Get an active timer. |
+| `PUT` | `/timers/:name` | Pause or resume an active timer. |
+| `DELETE` | `/timers/:name` | Stop an active timer. |
 | `GET` | `/transitions/` | List active transitions. |
 | `POST` | `/transitions/` | Start a configured transition. |
 | `GET` | `/transitions/:name` | Get an active transition. |
@@ -104,7 +104,7 @@ finished and stopped instances are removed.
 | `DELETE` | `/chronographs/:type/:name` | Stop an active instance. |
 | `GET` | `/allchronographs/` | List configured names grouped by type. |
 
-For generic paths `:type` is `timer`, `stopwatch`, or `transition` (singular,
+For generic paths `:type` is `stopwatch`, `timer`, or `transition` (singular,
 lowercase). `GET /allchronographs/` returns an object of name arrays, not
 active states; keys reflect the app's configuration. Names can come from saved
 Flow cards or saved start values. Configure a name in an enabled, saved Flow

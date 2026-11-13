@@ -10,12 +10,12 @@ value takes precedence over a name entered in the text field.
 
 | Action | What happens |
 | --- | --- |
-| **Start or replace** timer, stopwatch or transition | Starts a new chronograph. An existing chronograph of the same type and name is replaced. |
-| **Resume timer**, **Resume stopwatch**, or **Resume transition** | Resumes a paused matching chronograph; leaves a running one running. Reports an error if none exists. |
-| **Start or resume** timer, stopwatch or transition | Starts it if absent, resumes it if paused, and leaves it running if already running. |
+| **Start or replace** stopwatch, timer or transition | Starts a new chronograph. An existing chronograph of the same type and name is replaced. |
+| **Resume stopwatch**, **Resume timer**, or **Resume transition** | Resumes a paused matching chronograph; leaves a running one running. Reports an error if none exists. |
+| **Start or resume** stopwatch, timer or transition | Starts it if absent, resumes it if paused, and leaves it running if already running. |
 
-Timer start actions need a duration and unit. Stopwatch start actions need only
-a name. Transition start actions need a duration and unit, start value, end
+Stopwatch start actions need only a name. Timer start actions need a duration
+and unit. Transition start actions need a duration and unit, start value, end
 value and a step count of at least two. The app limits the effective step count
 for short durations. See [transition steps](Flow-Triggers#transition-steps-and-tokens)
 for an example that applies the values to a device.
@@ -40,9 +40,9 @@ it to include its elapsed time in a notification. You can also save a
 
 | Action | What happens |
 | --- | --- |
-| **Pause** | Pauses a running timer, stopwatch or transition. |
+| **Pause** | Pauses a running stopwatch, timer or transition. |
 | **Adjust** | Adds the specified amount to elapsed time; a negative amount subtracts it. Elapsed time cannot go below zero. |
-| **Stop** | Removes the named timer, stopwatch or transition. |
+| **Stop** | Removes the named stopwatch, timer or transition. |
 | **Stop all** | Stops all chronographs of that type. |
 
 Pause, adjust, stop and resume-existing support wildcard names in the name
@@ -63,8 +63,9 @@ least 2 minutes have elapsed, its remaining time increases by 2 minutes.
 Each type has a **Get the duration** action. It returns Flow tokens for the
 named existing chronograph:
 
-- Timers and transitions expose **remaining** and **elapsed** durations.
 - Stopwatches expose **elapsed** duration.
+- Timers expose **remaining** and **elapsed** durations.
+- Transitions expose **remaining** and **elapsed** durations.
 - Values include milliseconds, converted seconds/minutes/hours and formatted
   time strings. The **General** settings tab controls the decimal places used
   for converted Flow-card values.

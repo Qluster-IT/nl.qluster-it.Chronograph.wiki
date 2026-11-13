@@ -1,10 +1,10 @@
 # Multiple Chronographs widget
 
-[Dashboard widgets](Widgets) · [Timer widget](Timer-Widget) ·
-[Stopwatch widget](Stopwatch-Widget) · [Transition widget](Transition-Widget)
+[Dashboard widgets](Widgets) · [Stopwatch widget](Stopwatch-Widget) ·
+[Timer widget](Timer-Widget) · [Transition widget](Transition-Widget)
 
-The Multiple Chronographs widget displays up to ten configured timers,
-stopwatches, and transitions in one dashboard widget. Each entry has its own
+The Multiple Chronographs widget displays up to ten configured stopwatches,
+timers, and transitions in one dashboard widget. Each entry has its own
 name, design, color scheme, size, and controls.
 
 ## Layout and appearance
@@ -48,7 +48,7 @@ is **Small** in two columns and **Tiny** in three.
 ![Multiple Chronographs widget in three columns](images/widgets/multiple-chronographs-3-columns-dark.png)
 
 Each entry can use any design and color scheme shown on its type's page:
-[Timer](Timer-Widget), [Stopwatch](Stopwatch-Widget), or
+[Stopwatch](Stopwatch-Widget), [Timer](Timer-Widget), or
 [Transition](Transition-Widget).
 
 ### Mixed designs and color schemes
@@ -56,13 +56,13 @@ Each entry can use any design and color scheme shown on its type's page:
 These dark-mode examples use **Cards** row separation, with a different
 built-in design and color scheme for each chronograph.
 
-The first stack uses Timer: **Centered / Ocean**, Stopwatch: **Dashboard /
-Forest**, and Transition: **Vertical / Sunset**.
+The first stack uses Stopwatch: **Dashboard / Forest**, Timer: **Centered /
+Ocean**, and Transition: **Vertical / Sunset**.
 
 ![Three chronographs stacked with different designs and color schemes](images/widgets/multiple-chronographs-mixed-1-dark.png)
 
-The second stack uses Timer: **Focus / Twilight**, Stopwatch: **Centered /
-Amber**, and Transition: **Dashboard / Blossom**.
+The second stack uses Stopwatch: **Centered / Amber**, Timer: **Focus /
+Twilight**, and Transition: **Dashboard / Blossom**.
 
 ![Another stack of chronographs with different designs and color schemes](images/widgets/multiple-chronographs-mixed-2-dark.png)
 

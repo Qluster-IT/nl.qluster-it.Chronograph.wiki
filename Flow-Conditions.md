@@ -8,7 +8,7 @@ chronograph you started.
 
 ## Is running
 
-**Timer is running or not**, **Stopwatch is running or not**, and **Transition
+**Stopwatch is running or not**, **Timer is running or not**, and **Transition
 is running or not** test whether the named chronograph is currently running.
 A paused chronograph exists but is not running. A nonexistent one is also not
 running.
@@ -26,8 +26,8 @@ Flow if you need to treat paused timers separately.
 
 | Condition | Duration compared |
 | --- | --- |
-| **Timer longer or shorter than** | Remaining countdown time. |
 | **Stopwatch longer or shorter than** | Elapsed time. |
+| **Timer longer or shorter than** | Remaining countdown time. |
 | **Transition longer or shorter than** | Elapsed time. |
 
 Select the name, threshold and unit. The underlying comparison is strictly

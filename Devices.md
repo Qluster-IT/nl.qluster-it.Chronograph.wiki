@@ -2,7 +2,7 @@
 
 [Home](Home) · [Getting started](Getting-Started) · [Flow actions](Flow-Actions) · [Widgets](Widgets)
 
-Chronograph provides **Timer**, **Stopwatch**, and **Transition** devices for
+Chronograph provides **Stopwatch**, **Timer**, and **Transition** devices for
 Homey. A device represents one named chronograph of the corresponding type:
 it lets you see its status and duration and control it from Homey's device
 interface. It is a virtual device; no physical timer or sensor is required.
@@ -17,8 +17,8 @@ their type and name match.
 1. Create a Flow with a **Start or replace** or **Start or resume** action for
    the desired type. Enter a fixed name, such as `Kitchen fan`, then save and
    enable the Flow.
-2. In Homey, choose **Add device**, select Chronograph, and choose **Timer**,
-   **Stopwatch**, or **Transition**.
+2. In Homey, choose **Add device**, select Chronograph, and choose
+   **Stopwatch**, **Timer**, or **Transition**.
 3. Select the corresponding name in the list and complete the add-device steps.
    The displayed name may be formatted for readability.
 4. Run the Flow to start the chronograph. Open the added device to monitor and
@@ -34,8 +34,8 @@ the name for selection; it does not itself start the chronograph.
 
 | Device | Duration shown | When it ends |
 | --- | --- | --- |
-| Timer | Time **remaining**, in seconds | Finishes at its target duration or is stopped. |
 | Stopwatch | **Elapsed** time, in seconds | Continues until stopped. |
+| Timer | Time **remaining**, in seconds | Finishes at its target duration or is stopped. |
 | Transition | **Elapsed** time, in seconds | Finishes at its target duration or is stopped. |
 
 The **Started** indicator means the chronograph exists, including when it is
