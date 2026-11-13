@@ -22,10 +22,21 @@ Deleting a custom item requires confirmation and takes effect immediately;
 it does not save other pending edits. Deleting a design does not delete a
 color scheme, or vice versa.
 
-Use **Undo** and **Redo** beside **Save** for changes to the currently
-selected design or scheme. Switching to another item or editing mode with
-unsaved changes asks whether to discard those changes. Save first to keep them.
-Your browser may also warn when you leave settings with unsaved changes.
+The fixed footer places **Undo** and **Redo** on either side of **Save**.
+Undo and Redo apply to the currently selected design or scheme. Switching to
+another item or editing mode with unsaved changes asks whether to discard
+those changes. Save first to keep them. Your browser may also warn when you
+leave settings with unsaved changes.
+
+## Import and export
+
+Select a design or color scheme and choose **Export** to download it as a
+JSON file named after the item, including its current edits. Choose **Import**
+and select a supported Chronograph JSON file to create a new editable copy.
+Its type is detected automatically; existing designs and schemes are never
+overwritten. Name collisions receive a numbered suffix. Review the imported
+item and press **Save** to keep it. Switching away from an unsaved item during
+import asks whether to discard it.
 
 ## Preview
 
@@ -35,14 +46,17 @@ mode, choose a design. The preview buttons simulate starting, pausing, resuming
 and stopping, and the inputs accept sample values. They do not operate real
 chronographs or save sample values.
 
+The size selector stays at the top while scrolling through the designer.
+
 If visibility settings hide a preview control, use the state selector to
 change or reset the preview. Layouts are shared by widget types, but the
 preview shows only elements applicable to the selected type; stopwatches do
 not have a progress bar or duration start form.
 
-Choose a multi-widget column count to preview three sample tiles. Each tile's
-chronograph type can be selected independently; the design, size, state and
-color scheme are shared. The preview does not change actual dashboard widgets.
+Choose **Single widget** or a one-, two-, or three-column multi-widget preview.
+Multi-widget mode shows three sample tiles. Each tile's chronograph type can
+be selected independently; the design, size, state and color scheme are
+shared. The preview does not change actual dashboard widgets.
 
 The designer separates layout editing from color editing. These dark-mode
 screenshots were captured in a 500-pixel-wide browser viewport and enlarged to
@@ -94,6 +108,10 @@ restore it.
 - Select an element to set an optional per-size size override. Leave it empty
   to use the app default. Configure start-field rows independently for timers
   and transitions, and optionally allow some elements to shrink on narrow widgets.
+- For a **Duration** or **Status bar** element, enable **Reserve space when
+  hidden** to keep its space in that size's layout when it is hidden or not
+  applicable to the selected type. This helps keep other elements aligned
+  across chronograph types and states.
 - Set the size's height mode to **Auto**, **Minimum including input fields**,
   or **Minimum excluding input fields**. The latter can grow when the start
   form appears.
@@ -107,6 +125,13 @@ editing. Start and Play / Resume are separate elements.
 Use **Copy layout from** to copy another size's layout and positioning into
 the selected size. This replaces its layout after confirmation, but leaves
 other size-specific settings, such as button text and element sizes, unchanged.
+
+## Button text
+
+Select a button element to configure its text separately for each widget size.
+With **Use default text** checked, the translated default appears as a
+placeholder. Uncheck it to enter custom text; custom text is the same in every
+language. Leave it empty to show only the button icon.
 
 ## Status bar
 

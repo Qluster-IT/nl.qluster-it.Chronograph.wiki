@@ -81,7 +81,7 @@ selected chronograph, not all chronographs.
 | --- | --- |
 | Chronograph | Select the configured name of the widget's type. |
 | Alternative name | Display a shorter or friendlier label. |
-| Design Style | Select a built-in or custom layout. |
+| Design Style | Select a built-in or custom layout; customize button text per size in the [Widget designer](Widget-Designer). |
 | Color Scheme | Select a built-in or custom set of colors independently of the design. |
 | Layout | Choose Compact, Normal, or Larger. Each size can have its own layout. |
 | Icon | Search for a Font Awesome Free icon, or select None. |

@@ -18,6 +18,10 @@ explicitly selected design, including Default, takes precedence.
 Small and Tiny reserve space for start fields in Normal and Large layouts;
 Compact can grow when the start form opens.
 
+To keep elements aligned when a chronograph type lacks a **Duration** or
+**Status bar**, enable **Reserve space when hidden** for that element in the
+design size. See [Widget designer](Widget-Designer#arrange-a-design).
+
 When no layout size is selected, or **Automatic** is selected, an entry uses
 Compact when it spans fewer columns than the widget and Normal when it spans
 the full width. Selecting Compact, Normal, or Larger overrides this choice.

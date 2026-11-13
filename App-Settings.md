@@ -24,6 +24,12 @@ Built-in choices are read-only on Homey. Copy one to make your own, preview
 it, then save. A design and a color scheme can be chosen independently for
 each widget.
 
+The editor supports per-design and per-scheme **Undo** and **Redo** with
+unsaved-change prompts, JSON import and export for individual items, and
+copying layouts between sizes. Its preview can show three sample tiles in up
+to three columns. The fixed footer places **Save** between **Undo** and
+**Redo**.
+
 The preview's buttons and inputs simulate a chronograph; they do not control
 your real stopwatches, timers or transitions. See the [widget designer](Widget-Designer)
 for the editor and [widgets](Widgets) for dashboard setup.
@@ -35,5 +41,7 @@ values returned by **Get the duration** Flow actions. Choose from 0 to 10.
 This setting does not change how a chronograph measures time or the widget's
 separate **Show milliseconds** option.
 
-Use **Save** to persist settings changes. Preview interactions are not real
-chronograph actions.
+Button text and the option to reserve hidden Duration or Status bar space are
+configured per design size; see the [widget designer](Widget-Designer) for
+details. Use **Save** to persist settings changes. Preview interactions are
+not real chronograph actions.
