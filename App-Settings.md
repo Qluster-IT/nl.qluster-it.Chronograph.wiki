@@ -27,8 +27,10 @@ each widget.
 The editor supports per-design and per-scheme **Undo** and **Redo** with
 unsaved-change prompts, JSON import and export for individual items, and
 copying layouts between sizes. Its preview can show three sample tiles in up
-to three columns. The fixed footer places **Save** between **Undo** and
-**Redo**.
+to three columns. In one- or two-column mode, it can also preview row
+separation as none, cards or a line, with a selectable line color. Selecting
+the widget, a row, column or visible element highlights it in the preview.
+The fixed footer places **Save** between **Undo** and **Redo**.
 
 Layouts support 1–10 rows per size. Button shapes can be shared across sizes
 or overridden for an individual size, and color schemes can set button

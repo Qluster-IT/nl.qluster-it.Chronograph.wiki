@@ -56,7 +56,13 @@ not have a progress bar or duration start form.
 Choose **Single widget** or a one-, two-, or three-column multi-widget preview.
 Multi-widget mode shows three sample tiles. Each tile's chronograph type can
 be selected independently; the design, size, state and color scheme are
-shared. The preview does not change actual dashboard widgets.
+shared. For one or two columns, preview row separation as none, widget-style
+cards or a line, and choose the line color. The preview does not change actual
+dashboard widgets or save these preview choices.
+
+Selecting the widget, a row, a column or an element highlights it in the
+preview when it is visible. In a multi-widget preview, the selection is
+highlighted in each tile where it appears.
 
 The designer separates layout editing from color editing. These dark-mode
 screenshots were captured in a 500-pixel-wide browser viewport and enlarged to
