@@ -165,30 +165,3 @@ change, `chronograph_flow_values_changed` sends `type`, `name`, and
 In a lifecycle event, `removed` means the active instance has ended. It can
 mean it was stopped explicitly, or that a timer or transition finished
 naturally; it does not mean the configured chronograph was deleted.
-
-## Widget-scoped API
-
-Chronograph widgets use a **separate widget-scoped API**, not the app API.
-Each widget is restricted to configured names of its own type. Widget
-operations use names in their paths, URL-encoded as above.
-
-| Widget | Get | Start | Pause / resume | Stop |
-| --- | --- | --- | --- | --- |
-| Timer | `GET /timer/:name` | `POST /timer/:name/start` | `PUT /timers/:name` | `DELETE /timers/:name` |
-| Stopwatch | `GET /stopwatch/:name` | `POST /stopwatch/:name/start` | `PUT /stopwatches/:name` | `DELETE /stopwatches/:name` |
-| Transition | `GET /transition/:name` | `POST /transition/:name/start` | `PUT /transitions/:name` | `DELETE /transitions/:name` |
-
-`GET /widget-styles` returns saved designs and color schemes. A widget GET
-returns `name`, `type`, `active`, `running`, `duration`, `targetDuration`,
-and `defaults`; active transitions also include `steps`. An inactive
-configured instance has zero duration and a null target. Defaults may include
-`time`, `unit`, `from`, `to`, and `steps`.
-
-Widget start takes `time` and `unit` for timers, and additionally `from`,
-`to`, and `steps` for transitions. Its numeric duration must be at least
-1 in the chosen unit; unlike the app API, it defaults to seconds and does
-not accept Math expressions. A stopwatch uses an empty object. Widget start
-returns `true`, rejects active instances, and does not overwrite saved
-Flow/API defaults. Widget PUT requires boolean `running`; DELETE returns
-`true`. Unknown names, invalid input and operations requiring a missing
-instance produce errors.
