@@ -30,8 +30,9 @@ leave settings with unsaved changes.
 
 ## Import and export
 
-Select a design or color scheme and choose **Export** to download it as a
-JSON file named after the item, including its current edits. Choose **Import**
+Select a custom design or color scheme and choose **Export** to download it as a
+JSON file named after the item, including its current edits. Built-in designs and
+schemes cannot be exported; copy one first if needed. Choose **Import**
 and select a supported Chronograph JSON file to create a new editable copy.
 Its type is detected automatically; existing designs and schemes are never
 overwritten. Name collisions receive a numbered suffix. Review the imported
@@ -94,6 +95,7 @@ elements move to Unused, and spanning columns are shortened. Undo restores
 the previous layout.
 
 Select the Widget bar, a row, column, or element to see its options.
+Tap or click the selected item again to deselect it.
 **Select the item first before dragging it.** Drag a row label to reorder rows,
 the top line of a column to reorder columns within its row, or an element to
 move it into a group. An insertion indicator shows where an element will land.

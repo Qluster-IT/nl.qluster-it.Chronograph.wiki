@@ -11,12 +11,12 @@ device; see [Flow triggers](Flow-Triggers#transition-steps-and-tokens).
 
 ## Built-in designs
 
-Choose a design independently of the color scheme. The gallery compares five
+Choose a design independently of the color scheme. The gallery compares six
 built-in designs intended for **Normal**-size widgets in the designer's
 **Running** state, using the Default color scheme: **Default**, **Centered**,
-**Dashboard**, **Focus**, and **Vertical**. The **Settings** design is also
-available; pair it with the Settings color scheme for an appearance inspired
-by the chronograph list in app settings. See the [Widget designer](Widget-Designer).
+**Dashboard**, **Focus**, **Vertical**, and **Settings**. The Settings design
+is inspired by the chronograph list in app settings and pairs well with the
+Settings color scheme. See the [Widget designer](Widget-Designer).
 
 ![Transition widget built-in designs in dark mode](images/widgets/transition-design-dark.png)
 
@@ -24,9 +24,8 @@ by the chronograph list in app settings. See the [Widget designer](Widget-Design
 
 Color schemes change the accent colors without changing the layout. The
 gallery shows the **Default**, **Ocean**, **Forest**, **Sunset**, **Twilight**,
-**Blossom**, **Sky**, and **Amber** schemes with the **Default** design. The
-**Settings** color scheme is also available and is intended to pair with the
-Settings design.
+**Blossom**, **Sky**, **Amber**, and **Settings** schemes with the **Default**
+design. The Settings color scheme pairs well with the Settings design.
 
 ![Transition widget built-in color schemes in dark mode](images/widgets/transition-scheme-dark.png)
 

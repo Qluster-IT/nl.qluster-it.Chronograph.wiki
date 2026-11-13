@@ -42,5 +42,4 @@ than 2 minutes remaining before showing an early reminder.
 
 **A delay has passed** waits for the selected duration before the condition
 resolves. It is not a named timer and does not check the state of a chronograph.
-Use it when the Flow itself needs to wait; use a named timer when you need to
-monitor, pause, resume or stop the countdown separately.
+Use it when the Flow itself needs to wait.
