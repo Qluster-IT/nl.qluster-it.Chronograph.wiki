@@ -25,6 +25,8 @@ gallery shows the **Default**, **Ocean**, **Forest**, **Sunset**, **Twilight**,
 
 ![Timer widget built-in color schemes in dark mode](images/widgets/timer-scheme-dark.png)
 
-Both galleries show dark-mode designer previews; the actual dashboard
-appearance also depends on the selected size, state, and Homey theme. To create
-or edit a custom design or scheme, see the [Widget designer](Widget-Designer).
+Both galleries use 350px-wide dark-mode designer previews. Each preview
+retains the widget's rounded corners and is separated from the others for
+clarity. The actual dashboard appearance also depends on the selected size,
+state, and Homey theme. To create or edit a custom design or scheme, see the
+[Widget designer](Widget-Designer).
