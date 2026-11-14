@@ -46,6 +46,13 @@ theme, or both as a compact TWF. Copy the TWF or the prepared forum post.
 Built-in items must first be copied and saved. The community catalog will
 be available once its forum topic has been configured.
 
+The forum post copy also places a PNG containing three preview grids on the
+clipboard: one each for stopwatches, timers and transitions. Each grid shows
+the Compact, Normal and Large sizes in running, paused and stopped states.
+If only a design or theme is included, the previews use the default counterpart.
+The browser and forum editor must support pasting clipboard images. If image
+copying is unavailable, you can still copy the TWF or the post text manually.
+
 To import, paste a Chronograph TWF and read it. Review the visual preview,
 choose which included items to save, and adjust their names if desired.
 When an item is not included, choose a local design or theme for the preview.
