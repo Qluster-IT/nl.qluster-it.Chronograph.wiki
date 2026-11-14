@@ -28,6 +28,10 @@ another item or editing mode with unsaved changes asks whether to discard
 those changes. Save first to keep them. Your browser may also warn when you
 leave settings with unsaved changes.
 
+Use **Designer help** above the layout editor to collapse or expand its
+instructions. The choice is saved immediately and remembered when you reopen
+settings.
+
 ## Import and export
 
 Select a custom design or theme and choose **Export** to download it as a
@@ -43,18 +47,31 @@ import asks whether to discard it.
 
 Open **Templates** from the Widgets tab to share a saved custom design,
 theme, or both as a compact TWF. Copy the TWF or the prepared forum post.
-Built-in items must first be copied and saved. The community catalog will
-be available once its forum topic has been configured.
+Built-in items must first be copied and saved.
+The prepared forum post uses English labels and placeholder text; design and
+theme names are kept as entered.
 
 Selecting a design or theme immediately shows a normal-sized timer preview;
 the default design or theme is used for an unselected counterpart.
 
-The forum post copy also places a PNG containing three preview grids on the
-clipboard: one each for stopwatches, timers and transitions. Each grid shows
-the Compact, Normal and Large sizes in running, paused and stopped states.
-If only a design or theme is included, the previews use the default counterpart.
-The browser and forum editor must support pasting clipboard images. If image
-copying is unavailable, you can still copy the TWF or the post text manually.
+Creating the TWF also prepares a PNG containing three preview grids: one each
+for stopwatches, timers and transitions. Each grid shows the Compact, Normal
+and Large sizes in running, paused and stopped states. If only a design or
+theme is included, the previews use the default counterpart.
+
+When the previews are ready, choose **Copy post and image**, then **Post on
+Forum**. In the forum reply composer, switch to the rich-text editor and paste
+once. Wait for the image upload to finish before posting. The forum uploads the
+image itself; no Homey address is included. The Markdown editor does not handle
+the image in this combined paste. Clipboard support depends on the browser;
+if copying fails, you can still copy the TWF separately. **Post on Forum**
+opens the topic; it does not submit a post.
+
+The Widget Exchange(r) reads shared templates from its
+[community topic](https://community.homey.app/t/162213). Search or sort the
+list, select a title to view its description and uploaded preview images, mark
+favorites with the star, and import a template for review. Post templates to the topic yourself; the catalog is
+empty until templates are posted. Refresh it to load new posts.
 
 To import, paste a Chronograph TWF and read it. Review the visual preview,
 choose which included items to save, and adjust their names if desired.
