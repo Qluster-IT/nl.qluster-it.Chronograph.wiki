@@ -46,6 +46,9 @@ theme, or both as a compact TWF. Copy the TWF or the prepared forum post.
 Built-in items must first be copied and saved. The community catalog will
 be available once its forum topic has been configured.
 
+Selecting a design or theme immediately shows a normal-sized timer preview;
+the default design or theme is used for an unselected counterpart.
+
 The forum post copy also places a PNG containing three preview grids on the
 clipboard: one each for stopwatches, timers and transitions. Each grid shows
 the Compact, Normal and Large sizes in running, paused and stopped states.
