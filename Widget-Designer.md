@@ -59,9 +59,11 @@ for stopwatches, timers and transitions. Each grid shows the Compact, Normal
 and Large sizes in running, paused and stopped states. If only a design or
 theme is included, the previews use the default counterpart.
 
-When the previews are ready, choose **Copy post and image**, then **Post on
-Forum**. In the forum reply composer, switch to the rich-text editor and paste
-once. Wait for the image upload to finish before posting. The forum uploads the
+When the previews are ready, the app attempts to copy the post and image
+automatically. If copying fails, choose **Copy post and image** to retry. Once
+copied, choose **Post on Forum**. In the forum reply composer, select the **A**
+on the right of the editor switch to use the rich-text editor and paste once.
+Wait for the image upload to finish before posting. The forum uploads the
 image itself; no Homey address is included. The Markdown editor does not handle
 the image in this combined paste. Clipboard support depends on the browser;
 if copying fails, you can still copy the TWF separately. **Post on Forum**
