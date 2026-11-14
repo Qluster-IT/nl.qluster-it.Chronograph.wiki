@@ -72,8 +72,9 @@ if copying fails, you can still copy the TWF separately. **Post on Forum**
 opens the topic; it does not submit a post.
 
 The Widget Exchange(r) reads shared templates from its
-[community topic](https://community.homey.app/t/162213). Search or sort the
-list, select a title to view its description and uploaded preview images, mark
+[community topic](https://community.homey.app/t/162213). The list shows the first
+uploaded preview image for each template. Search or sort the list, select a title
+to view its description and all uploaded preview images, mark
 favorites with the star, and import a template for review. Post templates to the topic yourself; the catalog is
 empty until templates are posted. Refresh it to load new posts.
 
