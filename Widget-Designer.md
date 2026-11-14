@@ -3,46 +3,58 @@
 [Home](Home) · [App settings](App-Settings) · [Widgets](Widgets)
 
 The **Widgets** tab in Chronograph app settings lets you build reusable
-designs and color schemes. A design controls the arrangement of elements;
-a scheme controls their colors. They are separate, so you can mix and match
+designs and themes. A design controls the arrangement of elements;
+a theme controls their colors. They are separate, so you can mix and match
 them on individual dashboard widgets.
 
 ## Create and save your own
 
 1. Open **Chronograph app settings → Widgets**.
-2. Select **Design Styles** or **Color Schemes**.
+2. Select **Design Styles** or **Themes**.
 3. Select a built-in preset and copy it, or create a custom item.
 4. Give your custom item a meaningful name, adjust it and inspect the preview.
 5. Press **Save** to persist changes.
-6. In each dashboard widget's settings, select your design and/or scheme.
+6. In each dashboard widget's settings, select your design and/or theme.
 
-Built-in designs and schemes are read-only on Homey. Their preview controls
+Built-in designs and themes are read-only on Homey. Their preview controls
 still work, but editing-only fields are hidden. Built-ins cannot be deleted.
 Deleting a custom item requires confirmation and takes effect immediately;
 it does not save other pending edits. Deleting a design does not delete a
-color scheme, or vice versa.
+theme, or vice versa.
 
 The fixed footer places **Undo** and **Redo** on either side of **Save**.
-Undo and Redo apply to the currently selected design or scheme. Switching to
+Undo and Redo apply to the currently selected design or theme. Switching to
 another item or editing mode with unsaved changes asks whether to discard
 those changes. Save first to keep them. Your browser may also warn when you
 leave settings with unsaved changes.
 
 ## Import and export
 
-Select a custom design or color scheme and choose **Export** to download it as a
+Select a custom design or theme and choose **Export** to download it as a
 JSON file named after the item, including its current edits. Built-in designs and
-schemes cannot be exported; copy one first if needed. Choose **Import**
+themes cannot be exported; copy one first if needed. Choose **Import**
 and select a supported Chronograph JSON file to create a new editable copy.
-Its type is detected automatically; existing designs and schemes are never
+Its type is detected automatically; existing designs and themes are never
 overwritten. Name collisions receive a numbered suffix. Review the imported
 item and press **Save** to keep it. Switching away from an unsaved item during
 import asks whether to discard it.
 
+### Community templates
+
+Open **Templates** from the Widgets tab to share a saved custom design,
+theme, or both as a compact TWF. Copy the TWF or the prepared forum post.
+Built-in items must first be copied and saved. The community catalog will
+be available once its forum topic has been configured.
+
+To import, paste a Chronograph TWF and read it. Review the visual preview,
+choose which included items to save, and adjust their names if desired.
+When an item is not included, choose a local design or theme for the preview.
+Import creates new copies; it does not overwrite existing items.
+
 ## Preview
 
 Select the chronograph **type**, widget **size**, and **state** to inspect
-the design. In design mode, choose a color scheme to preview with it; in color
+the design. In design mode, choose a theme to preview with it; in color
 mode, choose a design. The preview buttons simulate starting, pausing, resuming
 and stopping, and the inputs accept sample values. They do not operate real
 chronographs or save sample values.
@@ -56,7 +68,7 @@ not have a progress bar or duration start form.
 
 Choose **Single widget** or a one-, two-, or three-column multi-widget preview.
 Multi-widget mode shows three sample tiles. Each tile's chronograph type can
-be selected independently; the design, size, state and color scheme are
+be selected independently; the design, size, state and theme are
 shared. For one or two columns, preview row separation as none, widget-style
 cards or a line, and choose the line color. The preview does not change actual
 dashboard widgets or save these preview choices.
@@ -74,17 +86,17 @@ either image to view it at full resolution.
 ### Design styles
 
 Select **Design Styles** to arrange widget elements and choose the preview
-type, size, state, and color scheme. The full grid, including all rows and the
+type, size, state, and theme. The full grid, including all rows and the
 Unused area, is shown below.
 
 [![Complete widget design editor grid in dark mode](images/widgets/widget-designer-design-dark.png)](images/widgets/widget-designer-design-dark.png)
 
-### Color schemes
+### Themes
 
-Select **Color Schemes** to preview and edit colors independently of the
+Select **Themes** to preview and edit colors independently of the
 design. Choose a design and widget type for the preview.
 
-[![Widget color scheme editor in dark mode](images/widgets/widget-designer-colors-dark.png)](images/widgets/widget-designer-colors-dark.png)
+[![Widget theme editor in dark mode](images/widgets/widget-designer-colors-dark.png)](images/widgets/widget-designer-colors-dark.png)
 
 ## Arrange a design
 
@@ -155,11 +167,11 @@ language. Leave it empty to show only the button icon.
 
 Timer and transition designs can include a status bar. Configure its direction,
 timer fill/empty behavior and optional transition step markers in the design;
-set its background and fill colors in the color scheme. The preview uses sample
+set its background and fill colors in the theme. The preview uses sample
 progress. The real widget uses the active chronograph's progress and, for
 transitions, its actual step count. The bar is not displayed on stopwatches.
 
-## Color schemes
+## Themes
 
 Select the widget background or an element to edit its colors. Buttons have
 separate background, border and text/icon colors. Select **None** for a
@@ -170,5 +182,5 @@ sizes. Preview combinations with different designs and states before saving.
 The Cancel button retains its original theme border unless you choose a
 specific border color or **None**.
 
-Choose the built-in **Settings** design and **Settings** color scheme together
+Choose the built-in **Settings** design and **Settings** theme together
 for an appearance inspired by the chronograph list in app settings.
