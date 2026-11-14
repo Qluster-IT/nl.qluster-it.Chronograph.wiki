@@ -56,7 +56,9 @@ the default design or theme is used for an unselected counterpart.
 
 Creating the TWF also prepares a PNG containing three preview grids: one each
 for stopwatches, timers and transitions. Each grid shows the Compact, Normal
-and Large sizes in running, paused and stopped states. If only a design or
+and Large sizes in running, paused and stopped states, with each widget rendered
+at 350 pixels wide. Text can still be truncated if a design allocates too little
+space to it. If only a design or
 theme is included, the previews use the default counterpart.
 
 When the previews are ready, the app attempts to copy the post and image
@@ -75,7 +77,8 @@ list, select a title to view its description and uploaded preview images, mark
 favorites with the star, and import a template for review. Post templates to the topic yourself; the catalog is
 empty until templates are posted. Refresh it to load new posts.
 
-To import, paste a Chronograph TWF and read it. Review the visual preview,
+To import, paste a Chronograph TWF (with or without its code-block fences) and
+read it. Review the visual preview,
 choose which included items to save, and adjust their names if desired.
 When an item is not included, choose a local design or theme for the preview.
 Import creates new copies; it does not overwrite existing items.
