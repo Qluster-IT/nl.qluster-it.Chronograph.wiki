@@ -6,7 +6,7 @@ Conditions are the **And** part of a Flow. Homey can invert a condition when you
 need the opposite result. For named cards, use the same type and name as the
 chronograph you started.
 
-Browse the [Conditions index](Flows/Conditions) for a dedicated page for
+Browse the [Conditions index](Flows-Conditions) for a dedicated page for
 every current condition card.
 
 ## Contents

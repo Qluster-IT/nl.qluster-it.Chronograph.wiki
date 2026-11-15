@@ -6,7 +6,7 @@ Triggers are the **When** part of a Flow. For chronograph-specific triggers,
 choose a name using the picker or name field; supported triggers also accept
 `*` in the name field. See [names and wildcards](Getting-Started#names-and-the-picker).
 
-Browse the [Triggers index](Flows/Triggers) for a dedicated page for every
+Browse the [Triggers index](Flows-Triggers) for a dedicated page for every
 current trigger card.
 
 ## Contents
