@@ -43,13 +43,22 @@ uses **Tiny** designs and separates rows into cards.
 
 ![Six chronographs in one column with the default design](images/widgets/multiple-chronographs-dark.png)
 
+**Screenshot:** Six tiles in one column, using the default design and no row
+separation.
+
 **Two columns — automatic Small design and line separation**
 
 ![Six chronographs in two columns with Small designs and teal row separators](images/widgets/multiple-chronographs-2-columns-dark.png)
 
+**Screenshot:** A two-column layout that selects Small designs for these
+entries and draws teal separators between rows.
+
 **Three columns — automatic Tiny design and card separation**
 
 ![Six chronographs in three columns with Tiny designs and card row separation](images/widgets/multiple-chronographs-3-columns-dark.png)
+
+**Screenshot:** A three-column layout with Tiny designs and each row shown as
+a separate card.
 
 Each entry can use any design and color scheme shown on its type's page:
 [Stopwatch](Stopwatch-Widget), [Timer](Timer-Widget), or
@@ -67,12 +76,18 @@ Timer: **Focus / Ocean** and **Settings / Blossom**; and Transition:
 
 ![Six chronographs with different designs and color schemes, separated into cards](images/widgets/multiple-chronographs-mixed-1-dark.png)
 
+**Screenshot:** Cards separation with a different design and color scheme for
+each stopwatch, timer and transition.
+
 The second example mixes full-width, two-column, and one-column entries in a
 three-column layout. It shows the default design at full width, automatic
 **Small** and **Tiny** designs for narrower entries, and orange row-separation
 lines.
 
 ![Six chronographs with mixed column spans, automatic designs, and orange row-separation lines](images/widgets/multiple-chronographs-mixed-2-dark.png)
+
+**Screenshot:** Mixed column spans in a three-column layout, with automatic
+Small and Tiny designs and orange row separators.
 
 ## Add and configure
 

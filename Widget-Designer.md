@@ -7,6 +7,19 @@ designs and themes. A design controls the arrangement of elements;
 a theme controls their colors. They are separate, so you can mix and match
 them on individual dashboard widgets.
 
+## Contents
+
+- [Create and save your own](#create-and-save-your-own)
+- [Import and export](#import-and-export)
+- [Community templates](#community-templates)
+- [Preview](#preview)
+- [Design styles](#design-styles)
+- [Themes](#themes)
+- [Arrange a design](#arrange-a-design)
+- [Button appearance](#button-appearance)
+- [Status bar](#status-bar)
+- [Theme colors](#themes-1)
+
 ## Create and save your own
 
 1. Open **Chronograph app settings → Widgets**.
@@ -124,12 +137,18 @@ Unused area, is shown below.
 
 [![Complete widget design editor grid in dark mode](images/widgets/widget-designer-design-dark.png)](images/widgets/widget-designer-design-dark.png)
 
+**Screenshot:** The complete design editor, including the row and column
+layout grid and the Unused area. Select an element before moving it.
+
 ### Themes
 
 Select **Themes** to preview and edit colors independently of the
 design. Choose a design and widget type for the preview.
 
 [![Widget theme editor in dark mode](images/widgets/widget-designer-colors-dark.png)](images/widgets/widget-designer-colors-dark.png)
+
+**Screenshot:** The theme editor with its preview and color controls. The
+selected widget design determines how these colors appear.
 
 ## Arrange a design
 

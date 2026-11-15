@@ -8,9 +8,12 @@ dashboard widget.
 | I want to… | Start here |
 | --- | --- |
 | Understand the three chronograph types | [Getting started](Getting-Started) |
+| Create a timer, stopwatch or transition | [Getting started](Getting-Started) |
+| Follow a complete Flow example | [Examples](Examples) |
 | React when something starts, finishes or reaches a point | [Flow triggers](Flow-Triggers) |
 | Test whether something is running or has passed a duration | [Flow conditions](Flow-Conditions) |
 | Start, pause, adjust, resume or stop a chronograph | [Flow actions](Flow-Actions) |
+| Browse every current Flow card | [Flows](Flows) |
 | Calculate a duration using MathJS expressions and Flow tokens | [Math expressions](Math-Expressions) |
 | Use Better Logic Library code in supported Flow fields | [BLL coding](BLL-Coding) |
 | Monitor chronographs or change app settings | [App settings](App-Settings) |
@@ -18,6 +21,7 @@ dashboard widget.
 | Add and configure a dashboard widget | [Widgets](Widgets) |
 | Create a widget design or color scheme | [Widget designer](Widget-Designer) |
 | Integrate with scripts or another Homey app | [API reference](API) |
+| Fix a problem with a Flow, device or widget | [Troubleshooting](Troubleshooting) |
 
 ## What can I build?
 
@@ -45,5 +49,5 @@ For dashboard widgets, this app requires Homey software **12.3.0 or later**;
 widgets are not supported on Homey Cloud. Card names can differ in other
 languages and between app versions.
 
-> This manual describes the app features in the current development version.
-> Some features may not yet be available in the version installed on your Homey.
+> This manual follows the current Chronograph app source. Features available to
+> you may differ depending on the app version installed on your Homey.

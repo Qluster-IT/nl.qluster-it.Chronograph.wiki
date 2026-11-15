@@ -6,6 +6,17 @@ Triggers are the **When** part of a Flow. For chronograph-specific triggers,
 choose a name using the picker or name field; supported triggers also accept
 `*` in the name field. See [names and wildcards](Getting-Started#names-and-the-picker).
 
+Browse the [Triggers index](Flows/Triggers) for a dedicated page for every
+current trigger card.
+
+## Contents
+
+- [Every interval](#every-interval)
+- [Lifecycle triggers](#lifecycle-triggers)
+- [Duration and step triggers](#duration-and-step-triggers)
+- [Transition steps and tokens](#transition-steps-and-tokens)
+- [Other trigger tokens](#other-trigger-tokens)
+
 ## Every interval
 
 Use **Every interval** to start a Flow repeatedly without creating a timer,

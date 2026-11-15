@@ -1,6 +1,20 @@
 # Getting started
 
-[Home](Home) · [Flow actions](Flow-Actions) · [Devices](Devices) · [Widgets](Widgets)
+[Home](Home) · [Flows](Flows) · [Devices](Devices) · [Widgets](Widgets)
+
+## Before you start
+
+Install Chronograph on Homey. You can create named chronographs with Flow
+cards; there is no separate setup step. For dashboard widgets, you need Homey
+software **12.3.0 or later**. Widgets are not supported on Homey Cloud.
+
+## Contents
+
+- [Choose the right chronograph](#choose-the-right-chronograph)
+- [Your first timer](#your-first-timer)
+- [Names and the picker](#names-and-the-picker)
+- [Time, pausing and restart](#time-pausing-and-restart)
+- [Duration expressions](#duration-expressions)
 
 ## Choose the right chronograph
 

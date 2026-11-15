@@ -5,6 +5,12 @@
 Open the Chronograph app's settings from Homey's app settings. The screen has
 three tabs: **Chronographs**, **Widgets**, and **General**.
 
+## Contents
+
+- [Chronographs](#chronographs)
+- [Widgets](#widgets)
+- [General](#general)
+
 ## Chronographs
 
 The page groups stopwatches, timers and transitions separately. Running or
@@ -44,7 +50,8 @@ for the editor and [widgets](Widgets) for dashboard setup.
 ## General
 
 **Amount of Decimals** sets the number of decimal places for converted duration
-values returned by **Get the duration** Flow actions. Choose from 0 to 10.
+values returned by **Get the duration** Flow actions. The default is `2`;
+choose from `0` to `10`.
 This setting does not change how a chronograph measures time or the widget's
 separate **Show milliseconds** option.
 

@@ -7,6 +7,16 @@ stopwatches, timers and transitions. Calls address a chronograph by its **type
 and name**. A timer and stopwatch can have the same name without being the
 same chronograph.
 
+## Contents
+
+- [Calling from HomeyScript](#calling-from-homeyscript)
+- [Calling from another Homey app](#calling-from-another-homey-app)
+- [App API reference](#app-api-reference)
+- [Start request](#start-request)
+- [Pause, resume and stop](#pause-resume-and-stop)
+- [Response fields](#response-fields)
+- [Realtime events](#realtime-events)
+
 > **Breaking change:** individual app API endpoints now use names instead of
 > IDs. Generic individual endpoints also require a type. Update existing
 > HomeyScript and other integrations; the old ID-based paths no longer work.

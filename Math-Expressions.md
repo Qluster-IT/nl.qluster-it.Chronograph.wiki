@@ -7,6 +7,14 @@ only a number, enter an expression in a supported duration field. Chronograph
 uses a restricted subset of [MathJS](https://mathjs.org/) syntax; not every
 MathJS function or feature is available.
 
+## Contents
+
+- [Where to use expressions](#where-to-use-expressions)
+- [Arithmetic](#arithmetic)
+- [Functions](#functions)
+- [Flow examples](#flow-examples)
+- [Troubleshooting](#troubleshooting)
+
 ## Where to use expressions
 
 Use the **duration** field of these current action cards:

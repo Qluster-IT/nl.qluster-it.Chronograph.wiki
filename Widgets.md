@@ -8,6 +8,15 @@ widgets for monitoring and controlling a selected chronograph. Homey software
 Widgets are separate from optional [Chronograph devices](Devices); neither
 needs the other to monitor the same named chronograph.
 
+## Contents
+
+- [Add a widget](#add-a-widget)
+- [Multiple Chronographs](#multiple-chronographs)
+- [Controls](#controls)
+- [Widget settings](#widget-settings)
+- [Start-form defaults](#start-form-defaults)
+- [Troubleshooting](#troubleshooting)
+
 For type-specific design and color previews, see the
 [Stopwatch](Stopwatch-Widget), [Timer](Timer-Widget), and
 [Transition](Transition-Widget) guides.

@@ -20,6 +20,9 @@ Settings color scheme. See the [Widget designer](Widget-Designer).
 
 ![Transition widget built-in designs in dark mode](images/widgets/transition-design-dark.png)
 
+**Screenshot:** The six built-in layouts shown in the designer's Normal-size,
+Running preview with the Default color scheme.
+
 ## Built-in color schemes
 
 Color schemes change the accent colors without changing the layout. The
@@ -28,6 +31,8 @@ gallery shows the **Default**, **Ocean**, **Forest**, **Sunset**, **Twilight**,
 design. The Settings color scheme pairs well with the Settings design.
 
 ![Transition widget built-in color schemes in dark mode](images/widgets/transition-scheme-dark.png)
+
+**Screenshot:** The built-in color schemes previewed with the Default design.
 
 Both galleries use 350px-wide dark-mode designer previews. Each preview
 retains the widget's rounded corners and is separated from the others for

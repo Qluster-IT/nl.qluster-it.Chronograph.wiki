@@ -12,6 +12,18 @@ one, and a widget can display the same named chronograph independently.
 The device, widget and Flow cards refer to the same underlying instance when
 their type and name match.
 
+## Choose a device type
+
+| Device | What it shows | Guide |
+| --- | --- | --- |
+| **Stopwatch** | Elapsed time while an activity is running. | [Stopwatch device](Devices/Stopwatch) |
+| **Timer** | Time remaining in a countdown. | [Timer device](Devices/Timer) |
+| **Transition** | Elapsed time for a transition. Use a Flow to apply its values to another device. | [Transition device](Devices/Transition) |
+
+These are virtual Homey devices, not physical equipment. They have no
+per-device settings. All three expose the same controls; the displayed
+duration depends on the selected type.
+
 ## Add a device
 
 1. Create a Flow with a **Start or replace** or **Start or resume** action for
@@ -60,6 +72,10 @@ its Flow. After that, the device can reuse the retained start arguments. If no
 start arguments are available, the device's start control cannot create an
 instance. To use different values, start it with a Flow or use the
 [widget start form](Widgets#start-form-defaults), where available.
+
+For type-specific behavior and examples, see the
+[Stopwatch](Devices/Stopwatch), [Timer](Devices/Timer), and
+[Transition](Devices/Transition) guides.
 
 ## Example: kitchen fan timer
 

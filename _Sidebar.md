@@ -2,22 +2,23 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
-- Flow cards
-  - [Triggers](Flow-Triggers)
-  - [Conditions](Flow-Conditions)
-  - [Actions](Flow-Actions)
-  - [Math expressions](Math-Expressions)
-  - [BLL coding](BLL-Coding)
-- [App settings](App-Settings)
+- [Flows](Flows)
+  - [Triggers](Flows/Triggers)
+  - [Conditions](Flows/Conditions)
+  - [Actions](Flows/Actions)
+- [Examples](Examples)
+- [Troubleshooting](Troubleshooting)
 - [Devices](Devices)
+  - [Stopwatch](Devices/Stopwatch)
+  - [Timer](Devices/Timer)
+  - [Transition](Devices/Transition)
+- [App settings](App-Settings)
 - [Widgets](Widgets)
-  - [Stopwatch widget](Stopwatch-Widget)
-  - [Timer widget](Timer-Widget)
-  - [Transition widget](Transition-Widget)
-  - [Multiple Chronographs](Multiple-Chronographs-Widget)
 - [Widget designer](Widget-Designer)
+
+## Related guides
+
+- [Math expressions](Math-Expressions)
+- [BLL coding](BLL-Coding)
 - [API reference](API)
-
-## For developers
-
 - [Chronograph NPM package](https://www.npmjs.com/package/chronograph-npm)
