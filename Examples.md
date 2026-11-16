@@ -9,20 +9,50 @@ before testing it.
 ## Contents
 
 - [Before you start](#before-you-start)
-- [Restart a timer when motion is detected](#restart-a-timer-when-motion-is-detected)
-- [Gradually dim a light](#gradually-dim-a-light)
 - [Notify when a stopwatch reaches 30 minutes](#notify-when-a-stopwatch-reaches-30-minutes)
+- [Restart a timer when motion is detected](#restart-a-timer-when-motion-is-detected)
 - [Pause and continue a timer without resetting it](#pause-and-continue-a-timer-without-resetting-it)
+- [Gradually dim a light](#gradually-dim-a-light)
 
 ## Before you start
 
 - Install Chronograph on Homey.
-- In the examples below, `Hall light`, `Kitchen fan` and
+- In the examples below, `Workout`, `Hall light`, `Oven` and
   `Living room dim` are sample names; choose your own fixed names.
 - For a transition, the target device must accept a numeric value in the range
   you use. Many dim-level cards use `0` to `1`, but check your device's card.
 - A chronograph exists only after its start Flow runs. The name picker may
   need the Flow to be saved and enabled first.
+- The screenshots show Chronograph actions from saved example Flows on Homey.
+  Their **When** card is **This Flow is started**, so you can run them manually.
+  The sensor, light and notification cards described below are examples to
+  adapt to your own devices; they are not shown in these screenshots.
+
+## Notify when a stopwatch reaches 30 minutes
+
+**Prerequisites:** Chronograph and a Homey notification action.
+
+1. Create and enable a Flow:
+   - **When:** your chosen event, such as starting an activity.
+   - **Then:** Chronograph → **Start or replace stopwatch**; Name `Workout`.
+2. Create and enable another Flow:
+   - **When:** Chronograph → **Stopwatch reached a duration**; Name
+     `Workout`, Duration `30`, Unit `minutes`.
+   - **Then:** send a notification such as `Workout has reached 30 minutes`.
+3. Start the first Flow and wait for the threshold, or test with a shorter
+   duration first.
+
+![Homey Flow action starting the Workout stopwatch](images/example-start-stopwatch.png)
+
+*The saved example starts or replaces the stopwatch named `Workout`.*
+
+**Expected result:** the notification Flow runs when the stopwatch crosses
+30 minutes. The threshold is attached when the stopwatch starts, so save the
+enabled threshold Flow before starting a new stopwatch.
+
+**Card connections:** the threshold trigger needs no token connection for the
+fixed notification text. If your message should include the chronograph name,
+connect the trigger's **Name** token to the notification text.
 
 ## Restart a timer when motion is detected
 
@@ -41,6 +71,10 @@ with on/off actions, and Chronograph.
    - **Then:** turn the light off.
 3. Test it: trigger motion, wait about one minute, then trigger motion again.
 
+![Homey Flow action starting the Hall light timer for two minutes](images/example-start-hall-timer.png)
+
+*The saved example starts or replaces `Hall light` with a two-minute countdown.*
+
 **Expected result:** the second motion replaces the first countdown. The light
 turns off about two minutes after the last motion, not two minutes after the
 first one.
@@ -53,6 +87,18 @@ If your sensor already has a suitable “no activity for…” trigger, compare 
 with a separate countdown before deciding which approach is simpler. This
 pattern matches the scenario in the
 [community timer-retrigger discussion](https://community.homey.app/t/chronograph-app-retrigger-timer/94936).
+
+## Pause and continue a timer without resetting it
+
+**Prerequisites:** Chronograph and a timer named `Oven`.
+
+1. Start `Oven` with **Start or replace timer**, Duration `20`, Unit `minutes`.
+2. In the Flow where you need to pause it, add **Pause timer** for `Oven`.
+3. When you are ready to continue, add **Resume timer** for `Oven`.
+
+**Expected result:** pausing freezes the remaining time; resuming continues
+from that point. The separate **Start or resume timer** action can create the
+timer if it is absent, but it does not reset an already-running timer.
 
 ## Gradually dim a light
 
@@ -70,6 +116,10 @@ to `1`, and Chronograph.
      `Living room dim`, From `0`, To `1`, Steps `11`, Duration `5`,
      Unit `minutes`.
 3. Save and enable both Flows, then start the transition.
+
+![Homey Flow action starting the Living room dim transition from zero to one](images/example-start-transition.png)
+
+*The saved example starts `Living room dim` with 11 steps over five minutes.*
 
 **Token mapping:** `Transition reached a step` → **Transitionvalue** →
 light's dim-level argument. The **First step** and **Last step** flags are
@@ -90,40 +140,6 @@ Test a short duration first.
 The exact-name picker and token use are important when adapting older forum
 examples; see the
 [transition dimming discussion](https://community.homey.app/t/dimmen-in-der-chronograph-app-funktioniert-nicht/112217).
-
-## Notify when a stopwatch reaches 30 minutes
-
-**Prerequisites:** Chronograph and a Homey notification action.
-
-1. Create and enable a Flow:
-   - **When:** your chosen event, such as starting an activity.
-   - **Then:** Chronograph → **Start or replace stopwatch**; Name `Workout`.
-2. Create and enable another Flow:
-   - **When:** Chronograph → **Stopwatch reached a duration**; Name
-     `Workout`, Duration `30`, Unit `minutes`.
-   - **Then:** send a notification such as `Workout has reached 30 minutes`.
-3. Start the first Flow and wait for the threshold, or test with a shorter
-   duration first.
-
-**Expected result:** the notification Flow runs when the stopwatch crosses
-30 minutes. The threshold is attached when the stopwatch starts, so save the
-enabled threshold Flow before starting a new stopwatch.
-
-**Card connections:** the threshold trigger needs no token connection for the
-fixed notification text. If your message should include the chronograph name,
-connect the trigger's **Name** token to the notification text.
-
-## Pause and continue a timer without resetting it
-
-**Prerequisites:** Chronograph and a timer named `Oven`.
-
-1. Start `Oven` with **Start or replace timer**, Duration `20`, Unit `minutes`.
-2. In the Flow where you need to pause it, add **Pause timer** for `Oven`.
-3. When you are ready to continue, add **Resume timer** for `Oven`.
-
-**Expected result:** pausing freezes the remaining time; resuming continues
-from that point. The separate **Start or resume timer** action can create the
-timer if it is absent, but it does not reset an already-running timer.
 
 For more options, see the [Flow-card indexes](Flows) and
 [troubleshooting](Troubleshooting).
