@@ -29,16 +29,30 @@ listen for its steps and use the emitted value in the device action.
 
 ## Your first timer
 
-1. Create a Flow and choose the event that should begin the countdown, such as a button press.
-2. Add Chronograph's **Start or replace timer** action.
-3. Give it a name, such as `Kitchen fan`, and set the duration to `10` minutes.
-4. Save and enable the Flow, then test it.
-5. Create another Flow with **Timer is finished**, using the same name, and add
-   an action such as switching off the fan.
+Try a 15-second countdown without a physical device. This example uses an
+Advanced Flow and Homey's Timeline notifications.
 
-Check the timer under **Chronograph app settings → Chronographs**. To display it
-as a Homey device or on a dashboard, add a timer device or widget for the same
-name. See [Devices](Devices) and [Widgets](Widgets).
+1. Connect a **Start** card to Chronograph's **Start or replace timer**.
+   Choose or enter the name `Wiki demo timer`, set the duration to `15`, and
+   choose `seconds`.
+2. Add **Timer is started** and **Timer is finished** triggers for the same
+   name. Connect each to a Timeline **Create a notification** action, with
+   different messages.
+3. Save and enable the Advanced Flow, then start it. Check Timeline for the
+   start message and, about 15 seconds later, the finish message.
+
+![Advanced Flow with a 15-second timer and two Timeline notification branches](images/example-advanced-timer.png)
+
+*The start action and the two timer event branches are part of one Advanced Flow.*
+
+See the [complete timer example](Examples#try-a-timer-with-an-advanced-flow)
+for the exact messages and connections. You can also use separate regular
+Flows for the start and event branches.
+
+While the timer runs, check it under **Chronograph app settings →
+Chronographs**. To display it as a Homey device or on a dashboard, add a
+timer device or widget for the same name. See [Devices](Devices) and
+[Widgets](Widgets).
 
 ## Names and the picker
 

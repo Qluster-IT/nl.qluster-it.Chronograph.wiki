@@ -31,7 +31,7 @@ duration depends on the selected type.
    enable the Flow.
 2. In Homey, choose **Add device**, select Chronograph, and choose
    **Stopwatch**, **Timer**, or **Transition**.
-3. Select the corresponding name in the list and complete the add-device steps.
+3. Select the corresponding name in the list and choose **Continue**.
    The displayed name may be formatted for readability.
 4. Run the Flow to start the chronograph. Open the added device to monitor and
    control it.
@@ -66,6 +66,16 @@ apply transition values to another device, use a
 - **Start / Stop** stops an existing instance. Starting uses the arguments
   retained from the last start observed by that device; the device does not
   offer a form to enter a new duration or transition values.
+
+In Homey's web interface, select the device tile to open its details. Use the
+button-shaped tab at the bottom of the panel to show **Pause / Resume** and
+**Start / Stop**, and the gauge-shaped tab to show **Started** and **Duration**.
+The tile also offers a quick **Pause / Resume** control.
+
+![Workout stopwatch device showing Pause / Resume and Start / Stop controls](images/device-workout-controls.png)
+
+*The control tab of the `Workout` stopwatch device. The other tab shows its
+status and duration.*
 
 For a reliable first start, add the device and then start the chronograph using
 its Flow. After that, the device can reuse the retained start arguments. If no

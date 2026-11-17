@@ -29,11 +29,10 @@ This card does not provide output tokens.
 ## Behavior and limitations
 
 - Starting the same timer name replaces its active instance. Timer duration must be positive.
-- Starting the same type and name replaces the active instance. A timer requires a positive duration; a transition accepts a non-negative duration and at least two steps.
 
 ## Example
 
-Create a Flow triggered by motion, then set Name to `Hall light`, Duration to `2`, and Unit to `minutes`. **Expected result:** the timer starts for two minutes; another run replaces its countdown.
+Create a Flow triggered by motion, then set Name to `Hall light`, Duration to `2`, and Unit to `minutes`. **Expected result:** the timer starts for two minutes; another run replaces its countdown. For a short example without a sensor, see [Try a timer with an Advanced Flow](Examples#try-a-timer-with-an-advanced-flow).
 
 ## Related pages
 

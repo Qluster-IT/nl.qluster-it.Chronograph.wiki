@@ -10,6 +10,7 @@ them on individual dashboard widgets.
 ## Contents
 
 - [Create and save your own](#create-and-save-your-own)
+- [Try the designer preview](#try-the-designer-preview)
 - [Import and export](#import-and-export)
 - [Community templates](#community-templates)
 - [Preview](#preview)
@@ -45,6 +46,21 @@ Use **Designer help** above the layout editor to collapse or expand its
 instructions. The choice is saved immediately and remembered when you reopen
 settings.
 
+## Try the designer preview
+
+1. Open **Chronograph app settings → Widgets** and choose **Design styles**.
+2. Select the built-in **Small** design. Choose the **Default** theme,
+   **Timers**, **Running**, **Single widget**, and **Normal** size in the
+   preview controls.
+3. Try another state or size and compare the layout. To change the design
+   itself, choose **Copy**, name the copy, edit it and save it.
+4. Choose the saved design in a dashboard widget's settings.
+
+![Designer preview showing the Small design for a running timer](images/widgets/widget-designer-preview.png)
+
+*The Small design is selected in the live settings screen. The timer is a
+preview: it does not start or control a real chronograph.*
+
 ## Import and export
 
 Select a custom design or theme and choose **Export** to download it as a
@@ -58,44 +74,79 @@ import asks whether to discard it.
 
 ### Community templates
 
-Open **Templates** from the Widgets tab to share a saved custom design,
-theme, or both as a compact TWF. Copy the TWF or the prepared forum post.
-Built-in items must first be copied and saved.
+**Templates** opens the Widget Exchange(r), where you can share a design,
+theme, or both as a compact text format called **TWF**. This is separate from
+the individual JSON import and export in the designer.
+
+#### Export a template
+
+1. Save your custom design and/or theme in the designer. To share a built-in
+   item, copy and save it first.
+2. Open **Templates → Export**. Select the saved design, theme, or both.
+   Leave an item at **None** if you do not want to include it.
+3. Check the preview and choose **Create TWF**. You can copy just the TWF
+   or use the prepared forum post and preview images.
+
+![Template export screen with the saved Control Deck design and its preview](images/widgets/template-export.png)
+
+*A saved custom design is selected for export without a theme. The preview
+uses the default theme for the missing counterpart.*
+
 The prepared forum post uses English labels and placeholder text; design and
 theme names are kept as entered.
 
 Selecting a design or theme immediately shows a normal-sized timer preview;
 the default design or theme is used for an unselected counterpart.
 
-Creating the TWF also prepares a PNG containing three preview grids: one each
-for stopwatches, timers and transitions. Each grid shows the Compact, Normal
-and Large sizes in running, paused and stopped states, with each widget rendered
-at 350 pixels wide. Text can still be truncated if a design allocates too little
-space to it. If only a design or
-theme is included, the previews use the default counterpart.
+Creating the TWF also prepares three PNG preview grids: one each for
+stopwatches, timers and transitions. Each grid shows the Compact, Normal and
+Large sizes in running, paused and stopped states, with each widget rendered
+at 350 pixels wide. Text can still be truncated if a design allocates too
+little space to it. If only a design or theme is included, the previews use
+the default counterpart.
 
 When the previews are ready, the app attempts to copy the post and image
 automatically. If copying fails, choose **Copy post and image** to retry. Once
 copied, choose **Post on Forum**. In the forum reply composer, select the **A**
 on the right of the editor switch to use the rich-text editor and paste once.
-Wait for the image upload to finish before posting. The forum uploads the
-image itself; no Homey address is included. The Markdown editor does not handle
-the image in this combined paste. Clipboard support depends on the browser;
+Wait for the image uploads to finish before posting. The forum uploads the
+images; no Homey address is included. The Markdown editor does not handle
+the images in this combined paste. Clipboard support depends on the browser;
 if copying fails, you can still copy the TWF separately. **Post on Forum**
 opens the topic; it does not submit a post.
 
-The Widget Exchange(r) reads shared templates from its
-[community topic](https://community.homey.app/t/162213). The list shows the first
-uploaded preview image for each template. Search or sort the list, select a title
-to view its description and all uploaded preview images, mark
-favorites with the star, and import a template for review. Post templates to the topic yourself; the catalog is
-empty until templates are posted. Refresh it to load new posts.
+#### Browse community templates
 
-To import, paste a Chronograph TWF (with or without its code-block fences) and
-read it. Review the visual preview,
-choose which included items to save, and adjust their names if desired.
-When an item is not included, choose a local design or theme for the preview.
-Import creates new copies; it does not overwrite existing items.
+The Widget Exchange(r) reads shared templates from its
+[community topic](https://community.homey.app/t/162213). Open **Templates →
+Templates** to search or sort the list. Use the eye button to show or hide
+rendered timer previews, and the star to mark a favorite. Select a title to
+view the description and uploaded images, import the template for review, or
+open its forum post. Refresh the list to load new posts.
+
+![Template catalog with two community designs and their rendered timer previews](images/widgets/template-catalog.png)
+
+*The catalog with previews enabled. Entries and their previews depend on what
+has been shared in the community topic.*
+
+#### Import and review
+
+1. Open **Templates → Import**, paste a Chronograph TWF with or without its
+   code-block fences, and choose **Read template**. Alternatively, choose
+   **Import** on a catalog entry.
+2. Check the preview, choose the included design and/or theme to import, and
+   adjust their names if you like. Use the size, type and state selectors to
+   inspect different combinations. If an item is not included, select a
+   local design or theme as its preview counterpart.
+3. Choose **Save** to create the selected copies. Existing items are not
+   overwritten; a name already in use gets a numbered suffix.
+4. Select the imported design and/or theme in a dashboard widget's settings.
+
+![Template import review with an automatically suffixed design name and a timer preview](images/widgets/template-import-review.png)
+
+*The imported design is ready for review, not yet saved. `Control Deck (2)`
+avoids a collision with an existing design; the default theme is used for
+the preview.*
 
 ## Preview
 
@@ -123,11 +174,10 @@ Selecting the widget, a row, a column or an element highlights it in the
 preview when it is visible. In a multi-widget preview, the selection is
 highlighted in each tile where it appears.
 
-The designer separates layout editing from color editing. These dark-mode
-screenshots were captured in a 500-pixel-wide browser viewport and enlarged to
-1000 pixels for Wiki display. The design screenshot shows the complete row and
-column grid; the color screenshot shows the preview and color controls. Open
-either image to view it at full resolution.
+The designer separates layout editing from color editing. The following
+dark-mode illustrations use the local preview, not live Homey settings. They
+were captured in a 500-pixel-wide browser viewport and enlarged to 1000 pixels
+for Wiki display. Open either image to view it at full resolution.
 
 ### Design styles
 

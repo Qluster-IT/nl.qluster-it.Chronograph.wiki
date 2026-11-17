@@ -33,6 +33,11 @@ The **Duration** capability shows elapsed time in seconds, not the current
 transition value. The **Started** indicator remains on while the transition
 is paused. When it reaches its target duration, it finishes and is removed.
 
+![Living room dim transition device showing Started and 19.8 seconds elapsed](images/device-transition-living-room.png)
+
+*The paused `Living room dim` transition shows 19.8 seconds elapsed, not its
+current transition value. **Started** remains Yes while it is paused.*
+
 To apply step values to another device, create a separate Flow using
 [Transition reached a step](Flows-Triggers-transition_split). Connect its
 **Transitionvalue** token to an input the target device accepts. The transition
@@ -103,3 +108,5 @@ numeric range and how quickly its driver applies updates.
 
 For shared pairing and control details, see [Devices](Devices). For other
 transition behavior, see [Flow triggers](Flow-Triggers#transition-steps-and-tokens).
+To see step values without a light, try the
+[Timeline example](Examples#see-transition-values-in-timeline).

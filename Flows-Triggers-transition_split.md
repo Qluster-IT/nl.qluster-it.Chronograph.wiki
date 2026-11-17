@@ -36,7 +36,7 @@ Enter a name in **Name** or choose one in **Pick**. The picker takes precedence 
 
 ## Example
 
-**Before you start:** save and enable a Flow using the same fixed transition name before starting it. Set Name to `Living room dim`, then connect **Transitionvalue** to the light dim-level argument. **Expected result:** the Flow receives a value at the start, intermediate steps, and the end; the light changes only if its action accepts that value range.
+**Before you start:** save and enable a Flow using the same fixed transition name before starting it. Set Name to `Living room dim`, then connect **Transitionvalue** to the light dim-level argument. **Expected result:** the Flow receives a value at the start, intermediate steps, and the end; the light changes only if its action accepts that value range. You can first [send the values to Timeline](Examples#see-transition-values-in-timeline) without a light.
 
 ## Related pages
 

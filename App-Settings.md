@@ -2,8 +2,9 @@
 
 [Home](Home) · [Widgets](Widgets) · [Widget designer](Widget-Designer)
 
-Open the Chronograph app's settings from Homey's app settings. The screen has
-three tabs: **Chronographs**, **Widgets**, and **General**.
+In Homey's web interface, open **Settings → Apps → Chronograph → Configure**.
+The screen has three tabs: **Chronographs**, **Widgets**, and **General**.
+The route may look different in the Homey mobile app.
 
 ## Contents
 
@@ -45,7 +46,8 @@ design size; see the [widget designer](Widget-Designer) for details.
 
 The preview's buttons and inputs simulate a chronograph; they do not control
 your real stopwatches, timers or transitions. See the [widget designer](Widget-Designer)
-for the editor and [widgets](Widgets) for dashboard setup.
+for the editor and [widgets](Widgets) for dashboard setup. Open **Templates**
+to [share, browse or import community designs and themes](Widget-Designer#community-templates).
 
 ## General
 
@@ -54,6 +56,11 @@ values returned by **Get the duration** Flow actions. The default is `2`;
 choose from `0` to `10`.
 This setting does not change how a chronograph measures time or the widget's
 separate **Show milliseconds** option.
+
+![General settings tab showing Amount of Decimals set to 2](images/app-settings-general.png)
+
+*The General tab with the default of two decimal places. Save becomes
+available after changing the setting.*
 
 Use **Save** to persist settings changes. Preview interactions are not real
 chronograph actions.

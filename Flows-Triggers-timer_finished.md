@@ -32,7 +32,7 @@ Enter a name in **Name** or choose one in **Pick**. The picker takes precedence 
 
 ## Example
 
-**Before you start:** create a timer or transition with a finite duration. Set Name to `Kitchen fan` and connect this trigger to the device action to perform at completion. **Expected result:** the action runs when the named countdown or transition completes naturally.
+**Before you start:** create a timer with a finite duration. Set Name to `Kitchen fan` and connect this trigger to the device action to perform at completion. **Expected result:** the action runs when the named countdown completes naturally. See the [timer notification example](Examples#try-a-timer-with-an-advanced-flow) for a complete Advanced Flow.
 
 ## Related pages
 

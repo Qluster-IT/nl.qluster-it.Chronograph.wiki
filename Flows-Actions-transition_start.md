@@ -32,11 +32,10 @@ This card does not provide output tokens.
 ## Behavior and limitations
 
 - Starting the same transition name replaces its active instance. Duration must be non-negative and the step count at least 2; short transitions may use fewer effective steps.
-- Starting the same type and name replaces the active instance. A timer requires a positive duration; a transition accepts a non-negative duration and at least two steps.
 
 ## Example
 
-Set Name to `Living room dim`, From to `0`, To to `1`, Steps to `11`, Duration to `5`, and Unit to `minutes`. **Expected result:** a five-minute transition emits values from 0 to 1; connect its step trigger to a compatible light action to see the change.
+Set Name to `Living room dim`, From to `0`, To to `1`, Steps to `11`, Duration to `5`, and Unit to `minutes`. **Expected result:** a five-minute transition emits values from 0 to 1; connect its step trigger to a compatible light action to see the change. To see the values without a light, try the [Timeline example](Examples#see-transition-values-in-timeline).
 
 ## Related pages
 

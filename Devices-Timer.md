@@ -32,6 +32,11 @@ while the timer is running and stays at the remaining value while paused. The
 **Started** indicator means the timer exists; it remains on while paused.
 When the countdown reaches zero, the timer finishes and is removed.
 
+![Hall light timer device showing Started and 98.8 seconds remaining](images/device-timer-hall-light.png)
+
+*The `Hall light` timer is paused with 98.8 seconds remaining. **Started**
+remains Yes until the instance is stopped or finishes.*
+
 ## Controls
 
 - **Pause / Resume** freezes the countdown or continues it from the remaining
@@ -98,4 +103,4 @@ finished; use a separate [Timer is stopped](Flows-Triggers-timer_stopped)
 Flow if early stopping should also turn off the fan.
 
 For shared pairing and control details, see [Devices](Devices). For more
-reproducible Flows, see [Examples](Examples).
+reproducible Flows, try the [15-second timer with Timeline notifications](Examples#try-a-timer-with-an-advanced-flow).
