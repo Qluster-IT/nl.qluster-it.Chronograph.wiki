@@ -32,10 +32,10 @@ the stopwatch is running and stays at its last value while paused. The
 **Started** indicator means the stopwatch exists; it remains on while paused.
 Stopping removes the active stopwatch.
 
-![Workout stopwatch device showing Started and an elapsed duration of 96.8 seconds](images/device-stopwatch-workout.png)
+![Illustration explaining elapsed seconds, pausing and the Started indicator on a stopwatch device](images/stopwatch-device-status.svg)
 
-*The `Workout` stopwatch is paused. Its elapsed duration stays at 96.8
-seconds, while **Started** remains Yes.*
+*Device-behavior illustration, not a Homey screen. Pausing freezes elapsed
+seconds; **Started** remains Yes until the stopwatch is stopped.*
 
 ## Controls
 

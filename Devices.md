@@ -26,6 +26,10 @@ duration depends on the selected type.
 
 ## Add a device
 
+[![Save a Flow with a fixed type and name; Add a Chronograph device of that type; Select the same configured name; Start from the Flow before using controls](images/pair-chronograph.svg)](images/pair-chronograph.svg)
+
+*Connection illustration: link a device to a saved name. Follow the steps below for the exact fields and checks.*
+
 1. Create a Flow with a **Start or replace** or **Start or resume** action for
    the desired type. Enter a fixed name, such as `Kitchen fan`, then save and
    enable the Flow.
@@ -72,10 +76,10 @@ button-shaped tab at the bottom of the panel to show **Pause / Resume** and
 **Start / Stop**, and the gauge-shaped tab to show **Started** and **Duration**.
 The tile also offers a quick **Pause / Resume** control.
 
-![Workout stopwatch device showing Pause / Resume and Start / Stop controls](images/device-workout-controls.png)
+![Illustration explaining the Pause / Resume and Start / Stop controls and the status tab](images/device-controls.svg)
 
-*The control tab of the `Workout` stopwatch device. The other tab shows its
-status and duration.*
+*Control illustration, not a Homey screen. The control tab changes the
+chronograph; the other tab shows its status and duration.*
 
 For a reliable first start, add the device and then start the chronograph using
 its Flow. After that, the device can reuse the retained start arguments. If no

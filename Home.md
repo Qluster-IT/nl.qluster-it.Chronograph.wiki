@@ -1,5 +1,9 @@
 # Chronograph manual
 
+[![Stopwatch: measure elapsed time; Timer: count down to a finish event; Transition: pass each step value to a device; Use Flows, optional devices or widgets](images/chronograph-overview.svg)](images/chronograph-overview.svg)
+
+*Connection illustration: three ways to follow time. Follow the steps below for the exact fields and checks.*
+
 Chronograph adds named stopwatches, timers and transitions to Homey. Use them in
 Flows to schedule actions, measure elapsed time, or gradually change a value.
 You can monitor and control them from app settings, a Homey device, or a

@@ -71,6 +71,10 @@ functions such as `sqrt` are not part of the supported subset.
 
 ## Flow examples
 
+[![Choose a supported duration field; Enter MathJS arithmetic or a Flow token; Select the duration unit separately; Start the timer and check its duration](images/math-duration.svg)](images/math-duration.svg)
+
+*Connection illustration: calculate, then start. Follow the steps below for the exact fields and checks.*
+
 ### A random countdown
 
 1. Add **Start or replace timer**, name it `Random light`, and choose **minutes**.

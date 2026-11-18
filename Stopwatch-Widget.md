@@ -9,33 +9,37 @@ no duration start form or progress bar.
 
 ## Built-in designs
 
-Choose a design independently of the color scheme. The gallery compares six
+Choose a design independently of the theme. The gallery compares six
 built-in designs intended for **Normal**-size widgets in the designer's
-**Running** state, using the Default color scheme: **Default**, **Centered**,
+**Running** state, using the Default theme: **Default**, **Centered**,
 **Dashboard**, **Focus**, **Vertical**, and **Settings**. The Settings design
 is inspired by the chronograph list in app settings and pairs well with the
-Settings color scheme. See the [Widget designer](Widget-Designer).
+Settings theme. See the [Widget designer](Widget-Designer).
 
-![Stopwatch widget built-in designs in dark mode](images/widgets/stopwatch-design-dark.png)
+![Stopwatch widget built-in designs in Light mode](images/widgets/stopwatch-design-light.png)
 
 **Screenshot:** The six built-in layouts shown in the designer's Normal-size,
-Running preview with the Default color scheme.
+Running preview with the Default theme.
 
-## Built-in color schemes
+<a id="built-in-color-schemes"></a>
+## Built-in themes
 
-Color schemes change the accent colors without changing the layout. The
+Themes change the accent colors without changing the layout. The
 gallery shows the **Default**, **Ocean**, **Forest**, **Sunset**, **Twilight**,
 **Blossom**, **Sky**, **Amber**, and **Settings** schemes with the **Default**
-design. The Settings color scheme pairs well with the Settings design.
+design. The Settings theme pairs well with the Settings design.
 For the **WidgetKeeper** design and theme, see the
-[light and dark previews](Widget-Designer#widgetkeeper-design-and-theme).
+[Light-mode preview](Widget-Designer#widgetkeeper-design-and-theme).
 
-![Stopwatch widget built-in color schemes in dark mode](images/widgets/stopwatch-scheme-dark.png)
+![Stopwatch widget built-in themes in Light mode](images/widgets/stopwatch-scheme-light.png)
 
-**Screenshot:** The built-in color schemes previewed with the Default design.
+**Screenshot:** The built-in themes previewed with the Default design.
 
-Both galleries use 350px-wide dark-mode designer previews. Each preview
+Both galleries show HP2023's live Light-mode designer previews, not
+running chronographs. Each widget was rendered at 350 pixels wide before
+capture. The galleries stack separate previews to keep labels readable on
+a phone. Open an image to inspect it at full size. Each preview
 retains the widget's rounded corners and is separated from the others for
 clarity. The actual dashboard appearance also depends on the selected size,
-state, and Homey theme. To create or edit a custom design or scheme, see the
+state, and Homey theme. To create or edit a custom design or theme, see the
 [Widget designer](Widget-Designer).

@@ -24,10 +24,14 @@ There is also a guide to the [Multiple Chronographs widget](Multiple-Chronograph
 
 ## Add a widget
 
+[![Save a Flow with a fixed chronograph name; Add Stopwatch, Timer or Transition widget; Select the same type and name; Save settings, then start from a Flow](images/widget-setup.svg)](images/widget-setup.svg)
+
+*Connection illustration: add a dashboard widget. Follow the steps below for the exact fields and checks.*
+
 1. Create and save an enabled Flow containing the chronograph name you want to use.
 2. Add the appropriate Chronograph widget to your Homey dashboard.
 3. Open its settings and select the stopwatch, timer or transition by name.
-4. Choose a layout and, optionally, a design, color scheme and icon. Save the widget settings.
+4. Choose a layout and, optionally, a design, theme and icon. Save the widget settings.
 5. Start the chronograph with your Flow or use the widget's start control.
 
 The widget name must correspond to the same **type and name** used in the Flow.
@@ -59,10 +63,9 @@ elements can align with a stopwatch displayed alongside them.
 Each chronograph uses its selected design's height mode independently. A grid
 row is as tall as its tallest chronograph.
 
-Use **Row separation** to leave rows unseparated, display each row as a
-widget-style card, or place a line between rows. In card mode the space between
-the full-width cards is transparent. **Line color** chooses the line's color
-and applies only when line separation is selected.
+Use **Row separation** to leave rows unseparated, display widget-style rows
+or cards, or place a line between rows. Row and card modes also offer Small
+and Tiny spacing. **Line color** applies only to line separation.
 
 Unlike the individual widgets, the multiple widget has no settings for default
 start values. Its start forms use the last saved Flow or API values when
@@ -91,8 +94,8 @@ its label near the field, including when a default value is already filled in.
 | --- | --- |
 | Chronograph | Select the configured name of the widget's type. |
 | Alternative name | Display a shorter or friendlier label. |
-| Design Style | Select a built-in or custom layout; customize button text per size in the [Widget designer](Widget-Designer). |
-| Color Scheme | Select a built-in or custom set of colors independently of the design. |
+| Design | Select a built-in or custom layout; customize button text per size in the [Widget designer](Widget-Designer). |
+| Theme | Select a built-in or custom set of colors independently of the design. |
 | Layout | Choose Compact, Normal, or Larger. Each size can have its own layout. |
 | Icon | Search for a Font Awesome Free icon, or select None. |
 | Show milliseconds | Include milliseconds in the displayed time. |
@@ -106,7 +109,7 @@ Create custom choices in **Chronograph app settings → Widgets** and save them
 before selecting them in the widget.
 
 The built-in **WidgetKeeper** design and theme can also be selected
-independently. See their [light and dark previews](Widget-Designer#widgetkeeper-design-and-theme)
+independently. See the [Light-mode preview](Widget-Designer#widgetkeeper-design-and-theme)
 and the [designer](Widget-Designer#widget-border-and-padding) for custom
 borders, padding and colors.
 

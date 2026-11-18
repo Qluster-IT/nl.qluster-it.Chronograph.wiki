@@ -3,96 +3,79 @@
 [Dashboard widgets](Widgets) · [Stopwatch widget](Stopwatch-Widget) ·
 [Timer widget](Timer-Widget) · [Transition widget](Transition-Widget)
 
-The Multiple Chronographs widget displays up to ten configured stopwatches,
-timers, and transitions in one dashboard widget. Each entry has its own
-name, design, color scheme, size, and controls.
+Show up to ten configured stopwatches, timers and transitions in one
+dashboard widget. Each entry has its own name, design, theme, size and
+controls. An entry's controls affect only that chronograph.
 
 ## Layout and appearance
 
-Choose one to three columns and set the column span for each entry. Entries
-wrap onto the next row when they do not fit. If no design is selected, the
-widget chooses **Default** for an entry spanning the full widget width. In a
-two-column layout, a one-column entry uses **Small**. In a three-column layout,
-a two-column entry uses **Small** and a one-column entry uses **Tiny**. An
-explicitly selected design, including Default, takes precedence.
+Choose one to three columns and set the column span for each entry.
+Entries wrap to the next row when they do not fit. With no design selected,
+a full-width entry uses **Default**. In two columns, a one-column entry uses
+**Small**; in three columns, a two-column entry uses **Small** and a
+one-column entry uses **Tiny**. Selecting a design explicitly overrides
+that automatic choice, including when you select Default.
+
 Small and Tiny reserve space for start fields in Normal and Large layouts;
-Compact can grow when the start form opens.
+Compact can grow when the start form opens. To keep entries aligned when a
+type lacks a Duration or Status bar, enable **Reserve space when hidden**
+for that element in the design size. See [the layout guide](Widget-Designer#arrange-a-design).
 
-To keep elements aligned when a chronograph type lacks a **Duration** or
-**Status bar**, enable **Reserve space when hidden** for that element in the
-design size. See [Widget designer](Widget-Designer#arrange-a-design).
-
-When no layout size is selected, or **Automatic** is selected, an entry uses
-Compact when it spans fewer columns than the widget and Normal when it spans
-the full width. Selecting Compact, Normal, or Larger overrides this choice.
+An automatic layout size uses Compact for entries narrower than the widget
+and Normal for full-width entries. You can override that size. The complete
+widget, not each individual entry, is about 350 pixels wide in the examples.
 An unset column span uses one column.
 
-**Row separation** can be off, show each row as a widget-style card, or draw a
-line between rows. See [Dashboard widgets](Widgets#multiple-chronographs) for
-the complete setting descriptions.
+**Row separation** can be None, widget-style rows, widget-style cards, or
+Line. Row and card modes offer Small and Tiny spacing. Line color applies
+only to Line. Each grid row is as tall as its tallest entry.
 
 ### Example layouts
 
-These dark-mode examples each show six chronographs in this order: Stopwatches,
-then Timers, then Transitions. The one-column layout uses the normal default
-design without row separation. In two columns, the widget automatically uses
-**Small** designs and teal lines between rows. In three columns, it automatically
-uses **Tiny** designs and separates rows into cards.
+These are Light-mode captures of HP2023's live designer previews, not
+running dashboard chronographs. Each shows one Stopwatch, one Timer and one
+Transition, in that order. The preview shares one design across its three
+sample entries; dashboard entries can select designs independently.
 
-**One column — default design**
+**One column — Default design, no row separation**
 
-![Six chronographs in one column with the default design](images/widgets/multiple-chronographs-dark.png)
+![Three sample chronographs in one column, captured at 350 pixels wide](images/widgets/multiple-current-1-light.png)
 
-**Screenshot:** Six tiles in one column, using the default design and no row
-separation.
+*Each chronograph spans the full width of this single-column preview.*
 
-**Two columns — automatic Small design and line separation**
+**Two columns — Small design and line separation**
 
-![Six chronographs in two columns with Small designs and teal row separators](images/widgets/multiple-chronographs-2-columns-dark.png)
+![Stopwatch and Timer on the first row and Transition below in a two-column Small-design preview](images/widgets/multiple-current-2-light.png)
 
-**Screenshot:** A two-column layout that selects Small designs for these
-entries and draws teal separators between rows.
+*The third entry wraps to a new row. The line separates rows.*
 
-**Three columns — automatic Tiny design and card separation**
+**Three columns — Tiny design and card separation**
 
-![Six chronographs in three columns with Tiny designs and card row separation](images/widgets/multiple-chronographs-3-columns-dark.png)
+![Three chronographs across one 350-pixel row using Tiny design and card separation](images/widgets/multiple-current-3-light.png)
 
-**Screenshot:** A three-column layout with Tiny designs and each row shown as
-a separate card.
-
-Each entry can use any design and color scheme shown on its type's page:
-[Stopwatch](Stopwatch-Widget), [Timer](Timer-Widget), or
-[Transition](Transition-Widget).
+*Narrow entries have less space for names. Use short alternative names or
+fewer columns if labels become hard to read.*
 
 ### Mixed designs and color schemes
 
-Each dark-mode example shows two Stopwatches, then two Timers, then two
-Transitions. The first uses **Cards** row separation and a different built-in
-design and color scheme for each entry.
-
-The entries use Stopwatch: **Dashboard / Forest** and **Centered / Amber**;
-Timer: **Focus / Ocean** and **Settings / Blossom**; and Transition:
-**Vertical / Sunset** and **Dashboard / Twilight**.
-
-![Six chronographs with different designs and color schemes, separated into cards](images/widgets/multiple-chronographs-mixed-1-dark.png)
-
-**Screenshot:** Cards separation with a different design and color scheme for
-each stopwatch, timer and transition.
-
-The second example mixes full-width, two-column, and one-column entries in a
-three-column layout. It shows the default design at full width, automatic
-**Small** and **Tiny** designs for narrower entries, and orange row-separation
-lines.
-
-![Six chronographs with mixed column spans, automatic designs, and orange row-separation lines](images/widgets/multiple-chronographs-mixed-2-dark.png)
-
-**Screenshot:** Mixed column spans in a three-column layout, with automatic
-Small and Tiny designs and orange row separators.
+Choose a design and theme separately for each dashboard entry. You can also
+mix full-width and narrower entries by changing their spans. A selected
+design wins over the automatic Small/Tiny choice, so check that it fits the
+space you give it. Compare the type-specific Light-mode galleries:
+[Stopwatch](Stopwatch-Widget), [Timer](Timer-Widget) and
+[Transition](Transition-Widget).
 
 ## Add and configure
 
-Add the **Multiple Chronographs** widget to a Homey dashboard, then select the
-chronographs and configure their columns, spans, designs, color schemes, and
-other display options. See [Dashboard widgets](Widgets#multiple-chronographs)
-for the setup steps and [Widget designer](Widget-Designer) to create custom
-designs or schemes.
+1. Save enabled Flows containing the fixed names you want to display.
+2. Add **Multiple Chronographs** to a Homey dashboard.
+3. Select each chronograph's type and name in its numbered settings.
+4. Choose columns, spans, optional alternative names, designs and themes.
+   Leave unused entries empty.
+5. Save the widget settings. Start a chronograph from its Flow and check the
+   matching entry.
+
+The multi-widget start form uses the last available Flow/API values; it has
+no per-entry default-duration settings. Enter missing values before starting.
+See [start-form defaults](Widgets#start-form-defaults) and
+[the designer](Widget-Designer) for custom layouts.

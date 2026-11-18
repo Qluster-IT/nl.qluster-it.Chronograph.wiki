@@ -35,6 +35,10 @@ not replayed. Timing is best-effort and may be delayed when Homey is busy.
 
 ## Lifecycle triggers
 
+[![Start timer Bathroom fan: 10 minutes; Separate trigger: Timer is finished; Use the same fixed name Bathroom fan; Connect that trigger to fan Turn off](images/fan-finished.svg)](images/fan-finished.svg)
+
+*Connection illustration: turn off a fan after a timer. Follow the steps below for the exact fields and checks.*
+
 | Card | Types | When it fires |
 | --- | --- | --- |
 | **… is started** | Stopwatch, timer, transition | A new chronograph is started. Resuming a paused one does not trigger it. |
@@ -72,16 +76,22 @@ threshold, start a new chronograph to use the updated configuration.
 
 ## Transition steps and tokens
 
-The transition step trigger supplies **name**, elapsed **seconds**, the
-interpolated **value**, and **first** / **last** flags. It fires at the initial
-value, intermediate steps and final value. Use the **value** token in a device
+[![Start transition Living room dim: 0 to 1; Transition reached a step runs its branch; Transitionvalue goes to the dim argument; Check that the light expects 0 to 1](images/transition-token.svg)](images/transition-token.svg)
+
+*Connection illustration: send each step to a light. Follow the steps below for the exact fields and checks.*
+
+The transition step trigger supplies **Name**, elapsed **Duration (s)**, the
+interpolated **Transitionvalue**, and **First step** / **Last step** flags.
+The internal token keys are `name`, `seconds`, `value`, `first` and `last`.
+It fires at the initial value, intermediate steps and final value.
+Use the **Transitionvalue** token in a device
 action that accepts the corresponding numeric range; check that your device
 uses the same scale before using it.
 
 For example:
 
 1. Create a Flow triggered by **Transition reached a step** for `Living room dim`.
-2. Set a compatible light's dim level to the trigger's **value** token. Save and enable the Flow.
+2. Set a compatible light's dim level to the trigger's **Transitionvalue** token. Save and enable the Flow.
 3. In another Flow, start transition `Living room dim`, from `0` to `1`, in
    `10` steps over `5` minutes.
 

@@ -31,7 +31,7 @@ The picker is a convenience, not a separate chronograph setup page. You can
 type a fixed name in the Name field. Avoid a wildcard or a changing token when
 you want a device or widget to refer to one specific chronograph.
 
-The [historical forum discussion about a transition name](https://community.homey.app/t/dimmen-in-der-chronograph-app-funktioniert-nicht/112217)
+The [community forum discussion about a transition name](https://community.homey.app/t/dimmen-in-der-chronograph-app-funktioniert-nicht/112217)
 is an example of a name being shown as “New” while a Flow was being edited.
 Its Homey and app versions are older; use the checks above for the current
 picker behavior.
@@ -97,7 +97,7 @@ condition if you want to test for “not currently running.”
 Chronograph produces the values and runs the trigger; it does not operate a
 light by itself. A [complete dimming example](Examples#gradually-dim-a-light)
 shows the exact token connection. A
-[historical forum report about missing transition steps](https://community.homey.app/t/chronograph-transition-steps-missing/50534)
+[community forum report about missing transition steps](https://community.homey.app/t/chronograph-transition-steps-missing/50534)
 describes one user's older setup; it is not a guarantee that every step will
 be visible on every device.
 

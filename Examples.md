@@ -23,8 +23,10 @@ before testing it.
   `Living room dim` are sample names; choose your own fixed names.
 - For a transition, the target device must accept a numeric value in the range
   you use. Many dim-level cards use `0` to `1`, but check your device's card.
-- A chronograph exists only after its start Flow runs. The name picker may
-  need the Flow to be saved and enabled first.
+- Save and enable a Flow containing a fixed name before selecting it for a
+  device or widget. That configures the name; an active chronograph is
+  created only when its start action runs. Dynamically resolved names do not
+  become configured choices just because they were started.
 - The screenshots show saved examples on Homey. The single-card screenshots
   come from Flows started manually; the sensor, light and notification cards
   described alongside them must be adapted to your own devices.
@@ -116,6 +118,10 @@ pattern matches the scenario in the
 [community timer-retrigger discussion](https://community.homey.app/t/chronograph-app-retrigger-timer/94936).
 
 ## Pause and continue a timer without resetting it
+
+[![Start timer Oven: 20 minutes; Pause timer: freeze remaining time; Resume timer: continue remaining time; Start or replace instead resets the timer](images/pause-resume.svg)](images/pause-resume.svg)
+
+*Connection illustration: pause without a fresh countdown. Follow the steps below for the exact fields and checks.*
 
 **Prerequisites:** Chronograph and a timer named `Oven`.
 

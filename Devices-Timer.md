@@ -32,10 +32,10 @@ while the timer is running and stays at the remaining value while paused. The
 **Started** indicator means the timer exists; it remains on while paused.
 When the countdown reaches zero, the timer finishes and is removed.
 
-![Hall light timer device showing Started and 98.8 seconds remaining](images/device-timer-hall-light.png)
+![Illustration explaining remaining seconds, pausing and finishing on a timer device](images/timer-device-status.svg)
 
-*The `Hall light` timer is paused with 98.8 seconds remaining. **Started**
-remains Yes until the instance is stopped or finishes.*
+*Device-behavior illustration, not a Homey screen. The countdown freezes
+while paused; **Started** remains Yes until the timer stops or finishes.*
 
 ## Controls
 

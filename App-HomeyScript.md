@@ -1,5 +1,9 @@
 # HomeyScript integration
 
+[![Use the Chronograph Homey app object; Call the documented app API route; Check the response and handle errors; Inspect the named chronograph in settings](images/homeyscript-chronograph.svg)](images/homeyscript-chronograph.svg)
+
+*Connection illustration: call chronograph from a script. Follow the steps below for the exact fields and checks.*
+
 [Home](Home) · [API](API)
 
 HomeyScript can read and control Chronograph through Homey's app API. It is an

@@ -28,6 +28,10 @@ Homey's [Web API documentation](https://apps.developer.homey.app/advanced/web-ap
 
 ## Calling from HomeyScript
 
+[![Use the Chronograph Homey app object; Call the documented app API route; Check the response and handle errors; Inspect the named chronograph in settings](images/homeyscript-chronograph.svg)](images/homeyscript-chronograph.svg)
+
+*Connection illustration: call chronograph from a script. Follow the steps below for the exact fields and checks.*
+
 Install HomeyScript and use its HomeyAPI app object. Methods take an options
 object and return promises. The response is already parsed:
 
@@ -69,13 +73,19 @@ Old `apiGet` and `apiDelete` examples are obsolete.
 
 ## Calling from another Homey app
 
+[![Declare the app communication permission; Check app accessibility; Probe /api-ready before requesting timers; Handle startup and restart explicitly](images/app-api-readiness.svg)](images/app-api-readiness.svg)
+
+*Connection illustration: wait for chronograph startup. Follow the steps below for the exact fields and checks.*
+
 Declare `homey:app:nl.fellownet.chronograph` in the calling app's manifest.
 The Homey Apps SDK client uses a path string, unlike HomeyScript's HomeyAPI
 options object:
 
 ```javascript
 const api = this.homey.api.getApiApp('nl.fellownet.chronograph');
-if (!await api.getInstalled()) throw new Error('Chronograph is not installed');
+if (!await api.getInstalled()) throw new Error('Chronograph is not running or accessible');
+const readiness = await api.get('/api-ready');
+if (!readiness.ready) throw new Error('Chronograph is still starting');
 const timers = await api.get('/timers/');
 this.log(timers);
 ```
@@ -83,6 +93,11 @@ this.log(timers);
 The SDK client also provides `post(path, body)`, `put(path, body)`, and
 `delete(path)`. See [Homey's Web API guide](https://apps.developer.homey.app/advanced/web-api)
 for permissions and client details.
+
+App accessibility does not mean startup is complete. This short example
+fails explicitly if initialization is still running. A long-running client
+can subscribe to `api-ready` before probing `/api-ready` and wait with a
+timeout. Recheck accessibility after an app stop or restart.
 
 ## App API reference
 

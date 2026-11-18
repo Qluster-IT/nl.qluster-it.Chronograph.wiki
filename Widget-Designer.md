@@ -15,7 +15,7 @@ them on individual dashboard widgets.
 - [Import and export](#import-and-export)
 - [Community templates](#community-templates)
 - [Preview](#preview)
-- [Design styles](#design-styles)
+- [Designs](#design-styles)
 - [Themes](#themes)
 - [Arrange a design](#arrange-a-design)
 - [Widget border and padding](#widget-border-and-padding)
@@ -26,7 +26,7 @@ them on individual dashboard widgets.
 ## Create and save your own
 
 1. Open **Chronograph app settings → Widgets**.
-2. Select **Design Styles** or **Themes**.
+2. Select **Designs** or **Themes**.
 3. Select a built-in preset and copy it, or create a custom item.
 4. Give your custom item a meaningful name, adjust it and inspect the preview.
 5. Press **Save** to persist changes.
@@ -50,7 +50,7 @@ settings.
 
 ## Try the designer preview
 
-1. Open **Chronograph app settings → Widgets** and choose **Design styles**.
+1. Open **Chronograph app settings → Widgets** and choose **Designs**.
 2. Select the built-in **Small** design. Choose the **Default** theme,
    **Timers**, **Running**, **Light**, **Single widget**, and **Compact**
    size in the preview controls.
@@ -58,10 +58,10 @@ settings.
    itself, choose **Copy**, name the copy, edit it and save it.
 4. Choose the saved design in a dashboard widget's settings.
 
-![Designer preview showing the Small design for a running timer](images/widgets/widget-designer-preview.png)
+![Current Light-mode preview controls for Theme, Chronograph type, State, Preview mode and Multi-widget columns](images/widgets/designer-current-light.png)
 
-*The Small design is selected in the live settings screen. The timer is a
-preview: it does not start or control a real chronograph.*
+*The live settings screen lets you compare themes, types and states in
+Light mode. Preview values do not control a real chronograph.*
 
 ## WidgetKeeper design and theme
 
@@ -70,14 +70,16 @@ layouts intended to sit alongside WidgetKeeper dashboard tiles. Select the
 **WidgetKeeper** theme separately for its blue running-state gradient, or
 combine the design with another theme. Copy either built-in item to customize it.
 
-![WidgetKeeper design and theme in light mode](images/widgets/widgetkeeper-light.png)
-
-![WidgetKeeper design and theme in dark mode](images/widgets/widgetkeeper-dark.png)
+![Current WidgetKeeper design and theme in a 350-pixel Light-mode preview](images/widgets/widgetkeeper-current-light.png)
 
 *The Large running-timer preview, with the WidgetKeeper design and theme,
-in Light and Dark modes. The sample is not a running timer.*
+captured from HP2023 in Light mode. The sample is not a running timer.*
 
 ## Import and export
+
+[![Select a custom item and choose Export; Import its Chronograph JSON file; Review the new copy and any name suffix; Save the imported item to keep it](images/designer-json.svg)](images/designer-json.svg)
+
+*Connection illustration: move one design or theme. Follow the steps below for the exact fields and checks.*
 
 Select a custom design or theme and choose **Export** to download it as a
 JSON file named after the item, including its current edits. Built-in designs and
@@ -193,17 +195,17 @@ preview when it is visible. In a multi-widget preview, the selection is
 highlighted in each tile where it appears.
 
 The designer separates layout editing from color editing. The following
-dark-mode illustrations use the local preview, not live Homey settings. They
-were captured in a 500-pixel-wide browser viewport and enlarged to 1000 pixels
-for Wiki display. Open either image to view it at full resolution.
+Light-mode screenshots show only the relevant controls in HP2023's app
+settings. Open an image to inspect the controls more closely.
 
-### Design styles
+<a id="design-styles"></a>
+### Designs
 
-Select **Design Styles** to arrange widget elements and choose the preview
+Select **Designs** to arrange widget elements and choose the preview
 type, size, state, and theme. The full grid, including all rows and the
 Unused area, is shown below.
 
-[![Complete widget design editor grid in dark mode](images/widgets/widget-designer-design-dark.png)](images/widgets/widget-designer-design-dark.png)
+[![Current widget design grid with rows, columns, elements and Unused area](images/widgets/designer-grid-current-light.png)](images/widgets/designer-grid-current-light.png)
 
 **Screenshot:** The complete design editor, including the row and column
 layout grid and the Unused area. Select an element before moving it.
@@ -213,10 +215,10 @@ layout grid and the Unused area. Select an element before moving it.
 Select **Themes** to preview and edit colors independently of the
 design. Choose a design and widget type for the preview.
 
-[![Widget theme editor in dark mode](images/widgets/widget-designer-colors-dark.png)](images/widgets/widget-designer-colors-dark.png)
+[![Current Widget theme controls for border color, background and fill](images/widgets/designer-colors-current-light.png)](images/widgets/designer-colors-current-light.png)
 
-**Screenshot:** The theme editor with its preview and color controls. The
-selected widget design determines how these colors appear.
+**Screenshot:** Select Widget in a custom theme to see its border, background
+and fill controls. The selected design determines how these colors appear.
 
 ## Arrange a design
 
