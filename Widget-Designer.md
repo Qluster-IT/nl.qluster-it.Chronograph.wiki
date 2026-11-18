@@ -11,12 +11,14 @@ them on individual dashboard widgets.
 
 - [Create and save your own](#create-and-save-your-own)
 - [Try the designer preview](#try-the-designer-preview)
+- [WidgetKeeper design and theme](#widgetkeeper-design-and-theme)
 - [Import and export](#import-and-export)
 - [Community templates](#community-templates)
 - [Preview](#preview)
 - [Design styles](#design-styles)
 - [Themes](#themes)
 - [Arrange a design](#arrange-a-design)
+- [Widget border and padding](#widget-border-and-padding)
 - [Button appearance](#button-appearance)
 - [Status bar](#status-bar)
 - [Theme colors](#themes-1)
@@ -50,8 +52,8 @@ settings.
 
 1. Open **Chronograph app settings → Widgets** and choose **Design styles**.
 2. Select the built-in **Small** design. Choose the **Default** theme,
-   **Timers**, **Running**, **Single widget**, and **Normal** size in the
-   preview controls.
+   **Timers**, **Running**, **Light**, **Single widget**, and **Compact**
+   size in the preview controls.
 3. Try another state or size and compare the layout. To change the design
    itself, choose **Copy**, name the copy, edit it and save it.
 4. Choose the saved design in a dashboard widget's settings.
@@ -60,6 +62,20 @@ settings.
 
 *The Small design is selected in the live settings screen. The timer is a
 preview: it does not start or control a real chronograph.*
+
+## WidgetKeeper design and theme
+
+The built-in **WidgetKeeper** design offers Compact, Normal and Large
+layouts intended to sit alongside WidgetKeeper dashboard tiles. Select the
+**WidgetKeeper** theme separately for its blue running-state gradient, or
+combine the design with another theme. Copy either built-in item to customize it.
+
+![WidgetKeeper design and theme in light mode](images/widgets/widgetkeeper-light.png)
+
+![WidgetKeeper design and theme in dark mode](images/widgets/widgetkeeper-dark.png)
+
+*The Large running-timer preview, with the WidgetKeeper design and theme,
+in Light and Dark modes. The sample is not a running timer.*
 
 ## Import and export
 
@@ -98,15 +114,15 @@ theme names are kept as entered.
 Selecting a design or theme immediately shows a normal-sized timer preview;
 the default design or theme is used for an unselected counterpart.
 
-Creating the TWF also prepares three PNG preview grids: one each for
-stopwatches, timers and transitions. Each grid shows the Compact, Normal and
-Large sizes in running, paused and stopped states, with each widget rendered
-at 350 pixels wide. Text can still be truncated if a design allocates too
-little space to it. If only a design or theme is included, the previews use
-the default counterpart.
+Creating the TWF also prepares six PNG preview grids: stopwatches, timers and
+transitions in Light mode, followed by the same three in Dark mode. Each grid
+shows the Compact, Normal and Large sizes in running, paused and stopped
+states, with each widget rendered at 350 pixels wide. Text can still be
+truncated if a design allocates too little space to it. If only a design or
+theme is included, the previews use the default counterpart.
 
-When the previews are ready, the app attempts to copy the post and image
-automatically. If copying fails, choose **Copy post and image** to retry. Once
+When the previews are ready, the app attempts to copy the post and images
+automatically. If copying fails, choose **Copy post and images** to retry. Once
 copied, choose **Post on Forum**. In the forum reply composer, select the **A**
 on the right of the editor switch to use the rich-text editor and paste once.
 Wait for the image uploads to finish before posting. The forum uploads the
@@ -150,11 +166,13 @@ the preview.*
 
 ## Preview
 
-Select the chronograph **type**, widget **size**, and **state** to inspect
-the design. In design mode, choose a theme to preview with it; in color
-mode, choose a design. The preview buttons simulate starting, pausing, resuming
-and stopping, and the inputs accept sample values. They do not operate real
-chronographs or save sample values.
+Select the chronograph **type**, widget **size**, **state**, and Light or Dark
+**Preview mode** to inspect the design. Preview mode initially follows the
+browser's color scheme and does not change the saved design or theme. In
+design mode, choose a theme to preview with it; in color mode, choose a design.
+The preview buttons simulate starting, pausing, resuming and stopping, and the
+inputs accept sample values. They do not operate real chronographs or save
+sample values.
 
 The size selector stays at the top while scrolling through the designer.
 
@@ -229,16 +247,19 @@ restore it.
 - Fit-to-content columns take their natural width where space permits; other
   columns share remaining width according to their spans. Narrow content may
   be truncated.
+- Set column gaps on a row, element gaps in a column and line height on
+  applicable text elements. Leave an override empty to use its default.
 - Set row alignment, top padding and visibility for inactive, paused, running
   and start-form-open states. A start-form timeout on a visible row can close
   the form automatically; the earliest configured timeout applies.
 - Select an element to set an optional per-size size override. Leave it empty
   to use the app default. Configure start-field rows independently for timers
   and transitions, and optionally allow some elements to shrink on narrow widgets.
-- For a **Duration** or **Status bar** element, enable **Reserve space when
-  hidden** to keep its space in that size's layout when it is hidden or not
-  applicable to the selected type. This helps keep other elements aligned
-  across chronograph types and states.
+- For an **Icon**, **Duration**, **Elapsed duration**, **Total time** or
+  **Status bar** element, enable **Reserve space when hidden** to keep its
+  space in that size's layout when it is hidden or not applicable to the
+  selected type. This helps keep other elements aligned across types and
+  states. A hidden row itself does not reserve space.
 - Set the size's height mode to **Auto**, **Minimum including input fields**,
   or **Minimum excluding input fields**. The latter can grow when the start
   form appears.
@@ -253,6 +274,23 @@ Use **Copy layout from** to copy another size's row count, layout and
 positioning into the selected size. This replaces its layout after
 confirmation, but leaves other size-specific settings, such as button text
 and element sizes, unchanged.
+
+### Widget border and padding
+
+Select **Widget** in a custom design to set the border width and top, right,
+bottom and left padding for each size. **Homey default** keeps the standard
+frame or padding. An explicit border width of `0` removes the app-drawn
+outline and frame rim or shadow; `1`–`20` pixels adds an outline. Existing
+designs with previously saved zero widths retain their Homey frame.
+
+Select **Widget** in a theme to set the outline color, with optional
+state-specific overrides. The outline is drawn inside Homey's native frame;
+the native frame's shadow cannot be restyled by the app.
+
+For a shared multi-widget frame, the largest requested padding on each side
+is used. The shared frame is borderless only when every design in that frame
+requests it. With widget-style card separation, these rules apply separately
+to each row.
 
 ## Button appearance
 
@@ -283,6 +321,11 @@ state; other states inherit those colors unless you override them. Choose
 sizes. Preview combinations with different designs and states before saving.
 The Cancel button retains its original theme border unless you choose a
 specific border color or **None**.
+
+Color selectors also offer a color picker and a HEX value in `#RRGGBB`
+format. Widget backgrounds can use a solid fill or a top-to-bottom gradient;
+other states inherit the base fill unless overridden. **App default** means
+the element's normal appearance, not a global theme accent.
 
 Choose the built-in **Settings** design and **Settings** theme together
 for an appearance inspired by the chronograph list in app settings.

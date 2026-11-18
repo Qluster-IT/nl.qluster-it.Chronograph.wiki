@@ -105,6 +105,11 @@ column-dependent defaults described above.
 Create custom choices in **Chronograph app settings → Widgets** and save them
 before selecting them in the widget.
 
+The built-in **WidgetKeeper** design and theme can also be selected
+independently. See their [light and dark previews](Widget-Designer#widgetkeeper-design-and-theme)
+and the [designer](Widget-Designer#widget-border-and-padding) for custom
+borders, padding and colors.
+
 ## Start-form defaults
 
 For timers and transitions, a default duration of `0` uses the last available

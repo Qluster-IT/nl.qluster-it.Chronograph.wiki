@@ -42,7 +42,9 @@ The fixed footer places **Save** between **Undo** and **Redo**.
 Layouts support 1–10 rows per size. Button shapes can be shared across sizes
 or overridden for an individual size, and color schemes can set button
 borders. Button text and hidden-space reservation are also configured per
-design size; see the [widget designer](Widget-Designer) for details.
+design size. You can preview Light and Dark modes, adjust widget borders and
+padding, and use custom colors and gradients. See the
+[widget designer](Widget-Designer) for details.
 
 The preview's buttons and inputs simulate a chronograph; they do not control
 your real stopwatches, timers or transitions. See the [widget designer](Widget-Designer)

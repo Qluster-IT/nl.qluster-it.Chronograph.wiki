@@ -29,6 +29,8 @@ Color schemes change the accent colors without changing the layout. The
 gallery shows the **Default**, **Ocean**, **Forest**, **Sunset**, **Twilight**,
 **Blossom**, **Sky**, **Amber**, and **Settings** schemes with the **Default**
 design. The Settings color scheme pairs well with the Settings design.
+For the **WidgetKeeper** design and theme, see the
+[light and dark previews](Widget-Designer#widgetkeeper-design-and-theme).
 
 ![Transition widget built-in color schemes in dark mode](images/widgets/transition-scheme-dark.png)
 
