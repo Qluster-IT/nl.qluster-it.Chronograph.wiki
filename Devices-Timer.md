@@ -32,10 +32,10 @@ while the timer is running and stays at the remaining value while paused. The
 **Started** indicator means the timer exists; it remains on while paused.
 When the countdown reaches zero, the timer finishes and is removed.
 
-![Illustration explaining remaining seconds, pausing and finishing on a timer device](images/timer-device-status.svg)
+![Chronograph Flow card example: What it shows](images/timer-device-status-browser.png)
 
-*Device-behavior illustration, not a Homey screen. The countdown freezes
-while paused; **Started** remains Yes until the timer stops or finishes.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+
 
 ## Controls
 

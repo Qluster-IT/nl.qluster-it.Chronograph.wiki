@@ -119,9 +119,9 @@ pattern matches the scenario in the
 
 ## Pause and continue a timer without resetting it
 
-[![Start timer Oven: 20 minutes; Pause timer: freeze remaining time; Resume timer: continue remaining time; Start or replace instead resets the timer](images/pause-resume.svg)](images/pause-resume.svg)
+[![Chronograph Flow card example: Pause and continue a timer without resetting it](images/pause-resume-browser.png)](images/pause-resume-browser.png)
 
-*Connection illustration: pause without a fresh countdown. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 **Prerequisites:** Chronograph and a timer named `Oven`.
 

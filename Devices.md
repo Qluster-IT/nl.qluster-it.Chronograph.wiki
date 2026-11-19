@@ -26,9 +26,9 @@ duration depends on the selected type.
 
 ## Add a device
 
-[![Save a Flow with a fixed type and name; Add a Chronograph device of that type; Select the same configured name; Start from the Flow before using controls](images/pair-chronograph.svg)](images/pair-chronograph.svg)
+[![The actual Chronograph device choices in Homey: Stopwatch, Timer and Transition](images/pair-chronograph-browser.png)](images/pair-chronograph-browser.png)
 
-*Connection illustration: link a device to a saved name. Follow the steps below for the exact fields and checks.*
+*The actual Chronograph device choices in Homey: Stopwatch, Timer and Transition. No device was added.*
 
 1. Create a Flow with a **Start or replace** or **Start or resume** action for
    the desired type. Enter a fixed name, such as `Kitchen fan`, then save and
@@ -76,10 +76,10 @@ button-shaped tab at the bottom of the panel to show **Pause / Resume** and
 **Start / Stop**, and the gauge-shaped tab to show **Started** and **Duration**.
 The tile also offers a quick **Pause / Resume** control.
 
-![Illustration explaining the Pause / Resume and Start / Stop controls and the status tab](images/device-controls.svg)
+![Chronograph Flow card example: Device controls](images/device-controls-browser.png)
 
-*Control illustration, not a Homey screen. The control tab changes the
-chronograph; the other tab shows its status and duration.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+
 
 For a reliable first start, add the device and then start the chronograph using
 its Flow. After that, the device can reuse the retained start arguments. If no

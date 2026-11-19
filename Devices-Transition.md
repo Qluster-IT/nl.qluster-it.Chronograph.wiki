@@ -33,10 +33,10 @@ The **Duration** capability shows elapsed time in seconds, not the current
 transition value. The **Started** indicator remains on while the transition
 is paused. When it reaches its target duration, it finishes and is removed.
 
-![Illustration distinguishing a transition device's elapsed duration from the Flow's Transitionvalue token](images/transition-device-status.svg)
+![Chronograph Flow card example: What it shows](images/transition-device-status-browser.png)
 
-*Device-behavior illustration, not a Homey screen. **Duration** shows elapsed
-time, not the current transition value. **Started** stays Yes while paused.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+
 
 To apply step values to another device, create a separate Flow using
 [Transition reached a step](Flows-Triggers-transition_split). Connect its

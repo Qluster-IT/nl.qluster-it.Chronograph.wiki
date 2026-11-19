@@ -28,9 +28,9 @@ Homey's [Web API documentation](https://apps.developer.homey.app/advanced/web-ap
 
 ## Calling from HomeyScript
 
-[![Use the Chronograph Homey app object; Call the documented app API route; Check the response and handle errors; Inspect the named chronograph in settings](images/homeyscript-chronograph.svg)](images/homeyscript-chronograph.svg)
+[![The actual HomeyScript setup screen on the test Homey](images/homeyscript-chronograph-browser.png)](images/homeyscript-chronograph-browser.png)
 
-*Connection illustration: call chronograph from a script. Follow the steps below for the exact fields and checks.*
+*The actual HomeyScript setup screen on the test Homey. Install HomeyScript before using the code on this page; no script was installed or run for this capture.*
 
 Install HomeyScript and use its HomeyAPI app object. Methods take an options
 object and return promises. The response is already parsed:
@@ -73,9 +73,9 @@ Old `apiGet` and `apiDelete` examples are obsolete.
 
 ## Calling from another Homey app
 
-[![Declare the app communication permission; Check app accessibility; Probe /api-ready before requesting timers; Handle startup and restart explicitly](images/app-api-readiness.svg)](images/app-api-readiness.svg)
+[![The actual app controls in Homey](images/app-api-readiness-browser.png)](images/app-api-readiness-browser.png)
 
-*Connection illustration: wait for chronograph startup. Follow the steps below for the exact fields and checks.*
+*The actual app controls in Homey. Enabled does not guarantee that startup is complete: use the readiness check described on this page.*
 
 Declare `homey:app:nl.fellownet.chronograph` in the calling app's manifest.
 The Homey Apps SDK client uses a path string, unlike HomeyScript's HomeyAPI

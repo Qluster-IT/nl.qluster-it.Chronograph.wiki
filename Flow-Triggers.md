@@ -35,9 +35,9 @@ not replayed. Timing is best-effort and may be delayed when Homey is busy.
 
 ## Lifecycle triggers
 
-[![Start timer Bathroom fan: 10 minutes; Separate trigger: Timer is finished; Use the same fixed name Bathroom fan; Connect that trigger to fan Turn off](images/fan-finished.svg)](images/fan-finished.svg)
+[![Chronograph Flow card example: Lifecycle triggers](images/fan-finished-browser.png)](images/fan-finished-browser.png)
 
-*Connection illustration: turn off a fan after a timer. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 | Card | Types | When it fires |
 | --- | --- | --- |
@@ -76,9 +76,9 @@ threshold, start a new chronograph to use the updated configuration.
 
 ## Transition steps and tokens
 
-[![Start transition Living room dim: 0 to 1; Transition reached a step runs its branch; Transitionvalue goes to the dim argument; Check that the light expects 0 to 1](images/transition-token.svg)](images/transition-token.svg)
+[![Chronograph Flow card example: Transition steps and tokens](images/transition-token-browser.png)](images/transition-token-browser.png)
 
-*Connection illustration: send each step to a light. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The transition step trigger supplies **Name**, elapsed **Duration (s)**, the
 interpolated **Transitionvalue**, and **First step** / **Last step** flags.

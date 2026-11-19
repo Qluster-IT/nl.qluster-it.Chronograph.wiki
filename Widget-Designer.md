@@ -77,9 +77,9 @@ captured from HP2023 in Light mode. The sample is not a running timer.*
 
 ## Import and export
 
-[![Select a custom item and choose Export; Import its Chronograph JSON file; Review the new copy and any name suffix; Save the imported item to keep it](images/designer-json.svg)](images/designer-json.svg)
+[![The actual Chronograph widget designer in Light mode](images/widgets/designer-current-light.png)](images/widgets/designer-current-light.png)
 
-*Connection illustration: move one design or theme. Follow the steps below for the exact fields and checks.*
+*The actual Chronograph widget designer in Light mode. The text explains the separate steps for older JSON designs.*
 
 Select a custom design or theme and choose **Export** to download it as a
 JSON file named after the item, including its current edits. Built-in designs and

@@ -1,8 +1,8 @@
 # HomeyScript integration
 
-[![Use the Chronograph Homey app object; Call the documented app API route; Check the response and handle errors; Inspect the named chronograph in settings](images/homeyscript-chronograph.svg)](images/homeyscript-chronograph.svg)
+[![The actual HomeyScript setup screen on the test Homey](images/homeyscript-chronograph-browser.png)](images/homeyscript-chronograph-browser.png)
 
-*Connection illustration: call chronograph from a script. Follow the steps below for the exact fields and checks.*
+*The actual HomeyScript setup screen on the test Homey. Install HomeyScript before using the code on this page; no script was installed or run for this capture.*
 
 [Home](Home) · [API](API)
 

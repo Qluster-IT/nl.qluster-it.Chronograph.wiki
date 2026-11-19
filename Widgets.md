@@ -24,9 +24,9 @@ There is also a guide to the [Multiple Chronographs widget](Multiple-Chronograph
 
 ## Add a widget
 
-[![Save a Flow with a fixed chronograph name; Add Stopwatch, Timer or Transition widget; Select the same type and name; Save settings, then start from a Flow](images/widget-setup.svg)](images/widget-setup.svg)
+[![A browser capture of the real multiple-widget preview at phone-friendly width](images/widgets/multiple-current-2-light.png)](images/widgets/multiple-current-2-light.png)
 
-*Connection illustration: add a dashboard widget. Follow the steps below for the exact fields and checks.*
+*A browser capture of the real multiple-widget preview at phone-friendly width. Choose the chronographs and layout using the settings described on this page.*
 
 1. Create and save an enabled Flow containing the chronograph name you want to use.
 2. Add the appropriate Chronograph widget to your Homey dashboard.

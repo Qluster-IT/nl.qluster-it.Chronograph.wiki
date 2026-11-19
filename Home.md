@@ -1,8 +1,8 @@
 # Chronograph manual
 
-[![Stopwatch: measure elapsed time; Timer: count down to a finish event; Transition: pass each step value to a device; Use Flows, optional devices or widgets](images/chronograph-overview.svg)](images/chronograph-overview.svg)
+[![Chronograph Flow card example: Chronograph manual](images/chronograph-overview-browser.png)](images/chronograph-overview-browser.png)
 
-*Connection illustration: three ways to follow time. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Chronograph adds named stopwatches, timers and transitions to Homey. Use them in
 Flows to schedule actions, measure elapsed time, or gradually change a value.

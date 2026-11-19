@@ -32,10 +32,10 @@ the stopwatch is running and stays at its last value while paused. The
 **Started** indicator means the stopwatch exists; it remains on while paused.
 Stopping removes the active stopwatch.
 
-![Illustration explaining elapsed seconds, pausing and the Started indicator on a stopwatch device](images/stopwatch-device-status.svg)
+![Chronograph Flow card example: What it shows](images/stopwatch-device-status-browser.png)
 
-*Device-behavior illustration, not a Homey screen. Pausing freezes elapsed
-seconds; **Started** remains Yes until the stopwatch is stopped.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+
 
 ## Controls
 

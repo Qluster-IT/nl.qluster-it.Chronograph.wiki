@@ -16,9 +16,9 @@ supported.
 
 ### Build a timer name
 
-[![Supported Name: Focus {[1 + 1]}; BLL resolves the name to Focus 2; The active instance keeps that name; Save literal names for device pairing](images/bll-name.svg)](images/bll-name.svg)
+[![Chronograph Flow card example: Build a timer name](images/bll-name-browser.png)](images/bll-name-browser.png)
 
-*Connection illustration: build a name once at start. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Enter this in a supported **Name** field:
 
@@ -32,9 +32,9 @@ precedence.
 
 ### Calculate part of a duration
 
-[![Duration: {[3 + 2]} * 2; BLL produces: 5 * 2; MathJS produces: 10; Minutes selected: a 10-minute timer](images/bll-duration.svg)](images/bll-duration.svg)
+[![Chronograph Flow card example: Calculate part of a duration](images/bll-duration-browser.png)](images/bll-duration-browser.png)
 
-*Connection illustration: calculate a timer duration. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Enter this in a supported timer duration field and select **minutes**:
 
@@ -48,9 +48,9 @@ BLL supply a value while MathJS performs the duration calculation.
 
 ### Resolve a split-trigger name
 
-[![Split trigger: Split {[2 + 3]}; Resolved name: Split 5; Start the matching chronograph; Keep the expression stable for matching](images/bll-split.svg)](images/bll-split.svg)
+[![Chronograph Flow card example: Resolve a split-trigger name](images/bll-split-browser.png)](images/bll-split-browser.png)
 
-*Connection illustration: match a split name. Follow the steps below for the exact fields and checks.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 In a supported split-trigger name field, enter:
 
