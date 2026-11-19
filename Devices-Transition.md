@@ -35,7 +35,7 @@ is paused. When it reaches its target duration, it finishes and is removed.
 
 ![Chronograph Flow card example: What it shows](images/transition-device-status-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*The device reports whether the transition exists and its elapsed duration.*
 
 
 To apply step values to another device, create a separate Flow using

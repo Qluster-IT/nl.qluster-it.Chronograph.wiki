@@ -27,8 +27,8 @@ widget, not each individual entry, is about 350 pixels wide in the examples.
 An unset column span uses one column.
 
 **Row separation** can be None, widget-style rows, widget-style cards, or
-Line. Row and card modes offer Small and Tiny spacing. Line color applies
-only to Line. Each grid row is as tall as its tallest entry.
+Line. Row and card modes offer Normal, Small, or Tiny spacing. Line color
+applies only to Line. Each grid row is as tall as its tallest entry.
 
 ### Example layouts
 
@@ -56,7 +56,7 @@ sample entries; dashboard entries can select designs independently.
 *Narrow entries have less space for names. Use short alternative names or
 fewer columns if labels become hard to read.*
 
-### Mixed designs and color schemes
+### Mixed designs and themes
 
 Choose a design and theme separately for each dashboard entry. You can also
 mix full-width and narrower entries by changing their spans. A selected

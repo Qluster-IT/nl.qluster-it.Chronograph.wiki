@@ -73,7 +73,7 @@ functions such as `sqrt` are not part of the supported subset.
 
 [![Chronograph Flow card example: Flow examples](images/math-duration-browser.png)](images/math-duration-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Enter the duration expression in the timer card and choose its unit separately.*
 
 ### A random countdown
 

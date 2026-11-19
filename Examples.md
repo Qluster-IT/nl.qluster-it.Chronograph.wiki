@@ -121,7 +121,7 @@ pattern matches the scenario in the
 
 [![Chronograph Flow card example: Pause and continue a timer without resetting it](images/pause-resume-browser.png)](images/pause-resume-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Pause and Resume target the same timer, so the countdown continues from its remaining time.*
 
 **Prerequisites:** Chronograph and a timer named `Oven`.
 

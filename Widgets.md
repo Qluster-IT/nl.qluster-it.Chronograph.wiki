@@ -43,7 +43,7 @@ enable the relevant Flow and check again.
 
 The **Multiple Chronographs** widget can display up to ten stopwatches, timers
 and transitions together. Select each chronograph in its numbered setting and
-choose its own alternative name, design, color scheme, layout, icon and
+choose its own alternative name, design, theme, layout, icon and
 millisecond display. Empty slots are skipped.
 
 Choose one to three columns for the widget, then set the column span for each
@@ -64,8 +64,8 @@ Each chronograph uses its selected design's height mode independently. A grid
 row is as tall as its tallest chronograph.
 
 Use **Row separation** to leave rows unseparated, display widget-style rows
-or cards, or place a line between rows. Row and card modes also offer Small
-and Tiny spacing. **Line color** applies only to line separation.
+or cards, or place a line between rows. Row and card modes offer Normal,
+Small, or Tiny spacing. **Line color** applies only to line separation.
 
 Unlike the individual widgets, the multiple widget has no settings for default
 start values. Its start forms use the last saved Flow or API values when

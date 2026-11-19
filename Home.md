@@ -1,8 +1,8 @@
 # Chronograph manual
 
-[![Chronograph Flow card example: Chronograph manual](images/chronograph-overview-browser.png)](images/chronograph-overview-browser.png)
+[![Homey Flow cards for starting, controlling and monitoring a named chronograph](images/chronograph-overview-browser.png)](images/chronograph-overview-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Create a chronograph with a Flow, then use its type and name in related cards.*
 
 Chronograph adds named stopwatches, timers and transitions to Homey. Use them in
 Flows to schedule actions, measure elapsed time, or gradually change a value.
@@ -23,7 +23,7 @@ dashboard widget.
 | Monitor chronographs or change app settings | [App settings](App-Settings) |
 | Add a Homey device to monitor and control a chronograph | [Devices](Devices) |
 | Add and configure a dashboard widget | [Widgets](Widgets) |
-| Create a widget design or color scheme | [Widget designer](Widget-Designer) |
+| Create a widget design or theme | [Widget designer](Widget-Designer) |
 | Integrate with scripts or another Homey app | [API reference](API) |
 | Fix a problem with a Flow, device or widget | [Troubleshooting](Troubleshooting) |
 

@@ -26,7 +26,7 @@ Running preview with the Default theme.
 
 Themes change the accent colors without changing the layout. The
 gallery shows the **Default**, **Ocean**, **Forest**, **Sunset**, **Twilight**,
-**Blossom**, **Sky**, **Amber**, and **Settings** schemes with the **Default**
+**Blossom**, **Sky**, **Amber**, and **Settings** themes with the **Default**
 design. The Settings theme pairs well with the Settings design.
 For the **WidgetKeeper** design and theme, see the
 [Light-mode preview](Widget-Designer#widgetkeeper-design-and-theme).

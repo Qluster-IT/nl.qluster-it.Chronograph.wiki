@@ -78,7 +78,7 @@ The tile also offers a quick **Pause / Resume** control.
 
 ![Chronograph Flow card example: Device controls](images/device-controls-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*The device details expose Pause / Resume, Start / Stop, Started and Duration.*
 
 
 For a reliable first start, add the device and then start the chronograph using

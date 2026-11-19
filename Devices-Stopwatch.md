@@ -34,7 +34,7 @@ Stopping removes the active stopwatch.
 
 ![Chronograph Flow card example: What it shows](images/stopwatch-device-status-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*The device reports whether the stopwatch exists and its elapsed duration.*
 
 
 ## Controls

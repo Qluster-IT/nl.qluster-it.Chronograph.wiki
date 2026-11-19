@@ -37,7 +37,7 @@ not replayed. Timing is best-effort and may be delayed when Homey is busy.
 
 [![Chronograph Flow card example: Lifecycle triggers](images/fan-finished-browser.png)](images/fan-finished-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*A finished trigger handles a timer reaching zero; explicitly stopping it is a separate event.*
 
 | Card | Types | When it fires |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ threshold, start a new chronograph to use the updated configuration.
 
 [![Chronograph Flow card example: Transition steps and tokens](images/transition-token-browser.png)](images/transition-token-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*Connect the Transitionvalue token to a device action that accepts the current step value.*
 
 The transition step trigger supplies **Name**, elapsed **Duration (s)**, the
 interpolated **Transitionvalue**, and **First step** / **Last step** flags.

@@ -18,7 +18,7 @@ supported.
 
 [![Chronograph Flow card example: Build a timer name](images/bll-name-browser.png)](images/bll-name-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*The Name field resolves to `Focus 2` before Chronograph uses it.*
 
 Enter this in a supported **Name** field:
 
@@ -34,7 +34,7 @@ precedence.
 
 [![Chronograph Flow card example: Calculate part of a duration](images/bll-duration-browser.png)](images/bll-duration-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*BLL supplies a number that MathJS can use in the timer duration calculation.*
 
 Enter this in a supported timer duration field and select **minutes**:
 
@@ -50,7 +50,7 @@ BLL supply a value while MathJS performs the duration calculation.
 
 [![Chronograph Flow card example: Resolve a split-trigger name](images/bll-split-browser.png)](images/bll-split-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*A split-trigger name can use BLL coding to match a resolved chronograph name.*
 
 In a supported split-trigger name field, enter:
 

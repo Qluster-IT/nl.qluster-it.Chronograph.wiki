@@ -34,7 +34,7 @@ When the countdown reaches zero, the timer finishes and is removed.
 
 ![Chronograph Flow card example: What it shows](images/timer-device-status-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+*The device reports whether the timer exists and its remaining duration.*
 
 
 ## Controls

@@ -92,7 +92,7 @@ import asks whether to discard it.
 
 ### Community templates
 
-**Templates** opens the Widget Exchange(r), where you can share a design,
+**Templates** opens the Widget Exchange, where you can share a design,
 theme, or both as a compact text format called **TWF**. This is separate from
 the individual JSON import and export in the designer.
 
@@ -116,10 +116,11 @@ theme names are kept as entered.
 Selecting a design or theme immediately shows a normal-sized timer preview;
 the default design or theme is used for an unselected counterpart.
 
-Creating the TWF also prepares six PNG preview grids: stopwatches, timers and
-transitions in Light mode, followed by the same three in Dark mode. Each grid
-shows the Compact, Normal and Large sizes in running, paused and stopped
-states, with each widget rendered at 350 pixels wide. Text can still be
+Creating the TWF shows a progress indicator while the app encodes the template
+and renders its previews. It also prepares six preview grids: stopwatches,
+timers and transitions in Light mode, followed by the same three in Dark mode.
+Each grid shows the Compact, Normal and Large sizes in running, paused and
+stopped states, with each widget rendered at 350 pixels wide. Text can still be
 truncated if a design allocates too little space to it. If only a design or
 theme is included, the previews use the default counterpart.
 
@@ -135,12 +136,19 @@ opens the topic; it does not submit a post.
 
 #### Browse community templates
 
-The Widget Exchange(r) reads shared templates from its
+The Widget Exchange reads shared templates from its
 [community topic](https://community.homey.app/t/162213). Open **Templates →
-Templates** to search or sort the list. Use the eye button to show or hide
-rendered timer previews, and the star to mark a favorite. Select a title to
-view the description and uploaded images, import the template for review, or
-open its forum post. Refresh the list to load new posts.
+Templates** to search or sort the list by **Newest**, **Oldest**, **Name**,
+**Likes**, or **Favorites**. The catalog remembers your selected sort order.
+Use the eye button to show or hide rendered timer previews. When previews are
+enabled, opening an entry replaces its thumbnail with the description and
+posted images. Use the star to mark it as a favorite. From the expanded entry,
+you can import the template for review or open its forum post. Refresh the
+list to load new posts.
+
+Select a posted image to open it in the image viewer. Use the zoom buttons,
+Ctrl+mouse-wheel, or touch gestures to zoom. When zoomed in, drag with the
+mouse or pan with touch to inspect the image.
 
 ![Template catalog with two community designs and their rendered timer previews](images/widgets/template-catalog.png)
 
@@ -221,6 +229,11 @@ design. Choose a design and widget type for the preview.
 and fill controls. The selected design determines how these colors appear.
 
 ## Arrange a design
+
+Built-in designs include **Default**, **Centered**, **Dashboard**, **Focus**,
+**Settings**, **Vertical**, **Small**, **Tiny**, **WidgetKeeper**, and
+**Transitions**. Small and Tiny are designed for narrower widgets. The
+Transitions preset adds elapsed and total time to the layout.
 
 Each size has its own layout, organized into 1–10 rows and groups of columns.
 Select **Widget** to choose the number of rows for the current size. Reducing

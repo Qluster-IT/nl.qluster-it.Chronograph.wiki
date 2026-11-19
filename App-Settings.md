@@ -25,13 +25,12 @@ Saving an enabled Flow helps make its names available for selection.
 
 ## Widgets
 
-This tab contains the reusable **design styles** and **color schemes** editor.
-Designs control layout and visibility; color schemes control appearance.
-Built-in choices are read-only on Homey. Copy one to make your own, preview
-it, then save. A design and a color scheme can be chosen independently for
-each widget.
+This tab contains reusable **designs** and **themes**. Designs control layout
+and visibility; themes control appearance. Built-in choices are read-only on
+Homey. Copy one to make your own, preview it, then save. A design and a theme
+can be chosen independently for each widget.
 
-The editor supports per-design and per-scheme **Undo** and **Redo** with
+The editor supports per-design and per-theme **Undo** and **Redo** with
 unsaved-change prompts, JSON import and export for individual items, and
 copying layouts between sizes. Its preview can show three sample tiles in up
 to three columns. In one- or two-column mode, it can also preview row
@@ -40,7 +39,7 @@ the widget, a row, column or visible element highlights it in the preview.
 The fixed footer places **Save** between **Undo** and **Redo**.
 
 Layouts support 1–10 rows per size. Button shapes can be shared across sizes
-or overridden for an individual size, and color schemes can set button
+or overridden for an individual size, and themes can set button
 borders. Button text and hidden-space reservation are also configured per
 design size. You can preview Light and Dark modes, adjust widget borders and
 padding, and use custom colors and gradients. See the
