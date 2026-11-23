@@ -73,9 +73,9 @@ Old `apiGet` and `apiDelete` examples are obsolete.
 
 ## Calling from another Homey app
 
-[![The actual app controls in Homey](images/app-api-readiness-browser.png)](images/app-api-readiness-browser.png)
+[![Chronograph app card showing version 3.1.3 and Enabled status](images/app-api-readiness-browser.png)](images/app-api-readiness-browser.png)
 
-*The actual app controls in Homey. Enabled does not guarantee that startup is complete: use the readiness check described on this page.*
+*The app card shows version 3.1.3 and Enabled; check `/api-ready` to confirm startup is complete.*
 
 Declare `homey:app:nl.fellownet.chronograph` in the calling app's manifest.
 The Homey Apps SDK client uses a path string, unlike HomeyScript's HomeyAPI
