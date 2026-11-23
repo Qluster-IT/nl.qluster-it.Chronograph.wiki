@@ -1,8 +1,8 @@
 # HomeyScript integration
 
-[![The actual HomeyScript setup screen on the test Homey](images/homeyscript-chronograph-browser.png)](images/homeyscript-chronograph-browser.png)
+[![HomeyScript's installation prompt before opening the Chronograph API](images/homeyscript-chronograph-browser.png)](images/homeyscript-chronograph-browser.png)
 
-*The actual HomeyScript setup screen on the test Homey. Install HomeyScript before using the code on this page; no script was installed or run for this capture.*
+*Install HomeyScript before trying the API examples on this page.*
 
 [Home](Home) · [API](API)
 

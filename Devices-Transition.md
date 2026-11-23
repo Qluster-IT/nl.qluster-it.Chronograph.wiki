@@ -33,9 +33,9 @@ The **Duration** capability shows elapsed time in seconds, not the current
 transition value. The **Started** indicator remains on while the transition
 is paused. When it reaches its target duration, it finishes and is removed.
 
-![Chronograph Flow card example: What it shows](images/transition-device-status-browser.png)
+![Flow action to get the elapsed and remaining duration of a transition](images/transition-device-status-browser.png)
 
-*The device reports whether the transition exists and its elapsed duration.*
+*The Flow action retrieves elapsed and remaining duration for the named transition.*
 
 
 To apply step values to another device, create a separate Flow using
@@ -44,6 +44,10 @@ To apply step values to another device, create a separate Flow using
 device does not control that device by itself.
 
 ## Controls
+
+![Transition device Pause / Resume and Start / Stop controls](images/device-transition-controls.png)
+
+*Use the device controls to pause, resume, start or stop the transition.*
 
 - **Pause / Resume** freezes the elapsed time or continues from the paused
   value.

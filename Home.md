@@ -12,7 +12,7 @@ dashboard widget.
 | I want to… | Start here |
 | --- | --- |
 | Understand the three chronograph types | [Getting started](Getting-Started) |
-| Create a timer, stopwatch or transition | [Getting started](Getting-Started) |
+| Create a stopwatch, timer or transition | [Getting started](Getting-Started) |
 | Follow a complete Flow example | [Examples](Examples) |
 | React when something starts, finishes or reaches a point | [Flow triggers](Flow-Triggers) |
 | Test whether something is running or has passed a duration | [Flow conditions](Flow-Conditions) |
@@ -33,6 +33,10 @@ dashboard widget.
 - **A timer:** turn on a fan for 10 minutes and notify yourself when it finishes.
 - **A transition:** gradually change a light's brightness using values produced at each step.
 
+Chronographs are identified by their **type and name**. For example, a stopwatch
+and a timer can both be called `Kitchen` without being the same chronograph.
+They are created by Flow actions; a separate setup step is not required.
+
 ## For Homey app developers
 
 The `chronograph-npm` package helps another Homey app retrieve Chronograph
@@ -41,10 +45,6 @@ data and listen for realtime updates. Install it with
 `homey:app:nl.fellownet.chronograph` permission to your app. See the
 [package on npm](https://www.npmjs.com/package/chronograph-npm) and its
 [documentation and examples](https://github.com/Qluster-IT/nl.qluster-it.ChronographNPM#readme).
-
-Chronographs are identified by their **type and name**. For example, a timer and
-a stopwatch can both be called `Kitchen` without being the same chronograph.
-They are created by Flow actions; a separate setup step is not required.
 
 ## Before you start
 

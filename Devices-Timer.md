@@ -32,12 +32,16 @@ while the timer is running and stays at the remaining value while paused. The
 **Started** indicator means the timer exists; it remains on while paused.
 When the countdown reaches zero, the timer finishes and is removed.
 
-![Chronograph Flow card example: What it shows](images/timer-device-status-browser.png)
+![Timer device status showing Started as No and no duration](images/device-timer-inactive-status.png)
 
-*The device reports whether the timer exists and its remaining duration.*
+*The status panel shows whether the timer exists and its remaining duration.*
 
 
 ## Controls
+
+![Timer device Pause / Resume and Start / Stop controls](images/device-timer-controls.png)
+
+*Use the device controls to pause, resume, start or stop the timer.*
 
 - **Pause / Resume** freezes the countdown or continues it from the remaining
   time.

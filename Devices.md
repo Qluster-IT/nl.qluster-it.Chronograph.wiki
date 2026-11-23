@@ -26,9 +26,9 @@ duration depends on the selected type.
 
 ## Add a device
 
-[![The actual Chronograph device choices in Homey: Stopwatch, Timer and Transition](images/pair-chronograph-browser.png)](images/pair-chronograph-browser.png)
+[![Chronograph pairing offers Stopwatch, Timer and Transition device types](images/pair-chronograph-browser.png)](images/pair-chronograph-browser.png)
 
-*The actual Chronograph device choices in Homey: Stopwatch, Timer and Transition. No device was added.*
+*Choose the type of chronograph you want the device to represent.*
 
 1. Create a Flow with a **Start or replace** or **Start or resume** action for
    the desired type. Enter a fixed name, such as `Kitchen fan`, then save and

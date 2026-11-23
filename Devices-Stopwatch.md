@@ -32,12 +32,16 @@ the stopwatch is running and stays at its last value while paused. The
 **Started** indicator means the stopwatch exists; it remains on while paused.
 Stopping removes the active stopwatch.
 
-![Chronograph Flow card example: What it shows](images/stopwatch-device-status-browser.png)
+![Flow action to get the elapsed duration of the Workout stopwatch](images/stopwatch-device-status-browser.png)
 
-*The device reports whether the stopwatch exists and its elapsed duration.*
+*The Flow action retrieves the elapsed duration of the named stopwatch.*
 
 
 ## Controls
+
+![Stopwatch device Pause / Resume and Start / Stop controls](images/device-stopwatch-controls.png)
+
+*Use the device controls to pause, resume, start or stop the stopwatch.*
 
 - **Pause / Resume** freezes the elapsed time or continues from the paused
   value.
