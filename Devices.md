@@ -26,19 +26,19 @@ duration depends on the selected type.
 
 ## Add a device
 
-[![Chronograph pairing offers Stopwatch, Timer and Transition device types](images/pair-chronograph-browser.png)](images/pair-chronograph-browser.png)
+[![Chronograph device picker with Stopwatch, Timer and Transition options](images/pair-chronograph-browser.png)](images/pair-chronograph-browser.png)
 
-*Choose the type of chronograph you want the device to represent.*
+*Choose the type first; Homey then offers the configured names for that type.*
 
 1. Create a Flow with a **Start or replace** or **Start or resume** action for
    the desired type. Enter a fixed name, such as `Kitchen fan`, then save and
    enable the Flow.
 2. In Homey, choose **Add device**, select Chronograph, and choose
-   **Stopwatch**, **Timer**, or **Transition**.
-3. Select the corresponding name in the list and choose **Continue**.
-   The displayed name may be formatted for readability.
-4. Run the Flow to start the chronograph. Open the added device to monitor and
-   control it.
+   **Stopwatch**, **Timer**, or **Transition**, then choose **Connect**.
+3. Select the corresponding name in the list and choose **Continue**. The
+   displayed name may be formatted for readability.
+4. Follow Homey's remaining prompts to add the device. Run the Flow to start
+   the chronograph, then open the device to monitor and control it.
 
 The device list is built from names in saved start and start-or-resume cards
 and applicable trigger cards. Use a fixed, specific name for a device, rather

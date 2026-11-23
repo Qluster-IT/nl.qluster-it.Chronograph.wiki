@@ -23,6 +23,10 @@ The page also lists configured names. A configured name is not necessarily
 running: check the active list and status before assuming an instance exists.
 Saving an enabled Flow helps make its names available for selection.
 
+![Chronographs settings showing active stopwatch status and configured names](images/app-settings-chronographs-browser.png)
+
+*Active chronographs and configured names are shown separately.*
+
 ## Widgets
 
 This tab contains reusable **designs** and **themes**. Designs control layout
